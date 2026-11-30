@@ -1,0 +1,434 @@
+{
+  "date": "2026-11-30",
+  "updated_at": "11月30日 10:24",
+  "categories": {
+    "dragons": {
+      "report": {
+        "analyzed_at": "11/30 10:23",
+        "title": "中日の契約更改が本格化、大野や金丸らが大幅昇給",
+        "summary": "直近の中日ドラゴンズは、主力や若手の契約更改が連日行われ、大野雄大や金丸夢斗らが大幅アップでサイン。球団納会では新体制での躍進へ向けた期待が語られた。また、セ・リーグの話題などNPB全体の動きも見られた1週間となった。",
+        "key_players": "大野雄大が4千万円増でサインし新生竜の中心意気込み。金丸夢斗や村松開人、吉田聖弥、松山晋也らも大幅アップ。一方、石川昂弥は増額も岡林勇希は減額、主力層で明暗が分かれた。",
+        "outlook": "工藤新監督の下で迎える来季へ向け、契約更改を終えた選手たちの巻き返しに注目。先発4本柱やリリーフ陣の充実ぶりなど、キャンプインに向けたチームの仕上がりが今後の大きな見どころとなる。"
+      },
+      "news": [
+        {
+          "title": "初の規定投球回！ 中日の“2年目ドラ1左腕”が契約更改 25試合で防御率2点台",
+          "source": "ベースボールチャンネル",
+          "pub_date": "11/29 21:40",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaN3hqTExnMzI5OUk5bmdTdVBjODhaNENXSzFhWmNEb3BOdDFkbGVVYVFRMk9GT2JncDJUM0IyZTRxV294N3o0aTlCV2FOcmVrWWxzWQ?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "中日の2年目ドラ1左腕が初の規定投球回を達成",
+          "points": [
+            "中日の2年目ドラ1左腕が契約更改を行い、25試合に登板して防御率2点台を記録したことを明かした。",
+            "プロ入り後初となる規定投球回に到達し、先発ローテーションの柱として確かな成長を示したシーズンとなった。",
+            "若手左腕の飛躍はチームの投手力強化において非常に大きく、来季以降のエースとしての期待が高まる。"
+          ],
+          "takeaway": "若き左腕が掴んだ初の規定投球回という大きな自信。来季はさらなる高みを目指す姿から目が離せない。",
+          "is_new": true
+        },
+        {
+          "title": "昨季の苦戦から巻き返し！ 中日の“明大出身内野手”が契約更改 115安打＆43打点",
+          "source": "ベースボールチャンネル",
+          "pub_date": "11/29 21:30",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jQnVXTVdla3NnTG5ScVdNWGJPb0ZxR2xJQmhzOEZsUUI0bFJYUHhYb3RfVHNVbmZUanFielFaZEFKdHlGUGNycUZlZk40QUU4NTRwRw?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "中日の明大出身内野手が昨季から見事な巻き返し",
+          "points": [
+            "昨季の苦戦を乗り越えた中日の明大出身内野手が契約更改に臨み、今季の成績を振り返った。",
+            "シーズンを通してチームを支え、115安打と43打点という堂々たる数字を残して見事に巻き返した。",
+            "大学時代から高い実績を誇る実力者が、プロの舞台で確実に対応力を発揮して主軸へと成長している。"
+          ],
+          "takeaway": "苦難を乗り越えて掴んだ確かな手応え。勝負強さを増した若き内野手のさらなる進化に期待がかかる。",
+          "is_new": true
+        },
+        {
+          "title": "中日ドラゴンズ、きょう（11月29日）発表された契約更改選手は…？（ベースボールチャンネル）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "11/29 21:20",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BR0IwRDJDa205SFNydjVhSnRiMjgwMGlHUUxaRFpRc2YyTUJUYzNfSFBDTU9OT0lVTmg2TUpWanRDaG1ZYkRac28zZjluTDZlZTdPZklYMFRoSHlFSmVibV80TlBCTDRBbG5JV0lYcmlpcjdGRUdKZGZDaHNqazQ?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "11月29日に発表された中日の契約更改情報",
+          "points": [
+            "中日ドラゴンズにおいて、11月29日に実施された注目選手たちの契約更改の動向が発表された。",
+            "オフシーズン恒例の更改では、各選手の今季の働きやチームへの貢献度がしっかりと評価されている。",
+            "球団の戦力編成や来季に向けたチームの方向性を占ううえで、非常に重要なニュースとなっている。"
+          ],
+          "takeaway": "プロ野球のオフの風物詩である契約更改。選手たちの査定と来季への意気込みを知る絶好の機会である。",
+          "is_new": true
+        },
+        {
+          "title": "中日ドラゴンズ、11月29日の契約更改は2人 石川昂弥内野手は1200万円増、岡林勇希外野手は3千万円減",
+          "source": "中日新聞Web",
+          "pub_date": "11/29 17:55",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YM3VFejR0RU01UHAyODlNYlNfSmVWblRmWXRWLWw2LXZlbW5yR09PajdidDh5YWlfUmpHWWU0bVZvbjY3SzRHZjVqVWxOVmJwbEFMOQ?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "石川昂弥が1200万円増、岡林勇希が3千万円減で更改",
+          "points": [
+            "中日ドラゴンズは11月29日に2選手の契約更改を行い、その詳細な金額とコメントが公表された。",
+            "石川昂弥内野手は1200万円増のアップ更改となり、今季の奮闘と来季への期待が評価された。",
+            "一方の岡林勇希外野手は3千万円減となり、悔しさをバネに来季の巻き返しを誓うオフとなった。"
+          ],
+          "takeaway": "主軸を担う若手野手2人の対照的な査定結果。それぞれの悔しさと喜びを力に変える来季の活躍に注目したい。",
+          "is_new": true
+        },
+        {
+          "title": "「森下にDHはありません」阪神・藤川監督が森下翔太の提案を“即却下” 来季からはセ・リーグでもDHが導入",
+          "source": "日テレNEWS NNN",
+          "pub_date": "11/28 09:00",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uWDQtTm1DVVFVUmFrVjNGdkhxWjZwRkNsLWZoTHlVWC15QlpJdDZVcnZXVFkxdEx1Tk5CUnBaNmtiZFBNdUo1bUMxcWRHcjE5WnVXZGJDMFFMc0U4RlF4bTRfRUxiQzRuNTZyeldPbWRCemVTVi1DMEVURQ?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "阪神・藤川監督が森下翔太のDH起用提案を即却下",
+          "points": [
+            "来季からセ・リーグでもDH制が導入される中、阪神の森下翔太が自らのDH起用を監督に直訴した。",
+            "しかし新任の藤川監督はこれを即座に却下し、野手としてのさらなる守備面の成長を期待した。",
+            "新制度の導入初年度に向けて、指揮官の明確な育成方針と選手とのコミュニケーションが垣間見える。"
+          ],
+          "takeaway": "新制度の導入に揺れるセ・リーグで、指揮官が示すブレない方針と選手とのユーモア溢れるやり取りが面白い。",
+          "is_new": false
+        },
+        {
+          "title": "阪神・高橋遥人「JERAセ・リーグAWARD年間大賞」授賞式で喜び「満場で本当にうれしい」（スポニチアネックス）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "11/28 00:25",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96UWVFenZUNkNnaHp6UnZ3UFM3OFBmZ1RUX1NpX1RjYXFEd0VpZ2paQ1Jkb2IzVHgtNURWblpBNDNvV2VLcFlNSlRvRmFZakZQVVB3c1hSZ3JPSGFIN1YyTkZDcWc3cFRwY3kxTENCY2JWUE95SEdDcy1UUTFibHM?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "阪神・高橋遥人がJERAセ・リーグAWARD年間大賞を受賞",
+          "points": [
+            "卓越した活躍を見せた阪神の高橋遥人が「JERAセ・リーグAWARD年間大賞」の授賞式に出席した。",
+            "選考委員の満場一致での受賞となり、選手自身も喜びと関係者への感謝の気持ちを言葉にした。",
+            "度重なるケガを乗り越えてマウンドに戻ってきた苦労人の栄誉は、多くのファンの心を打つものとなった。"
+          ],
+          "takeaway": "逆境を乗り越えてつかみ取った栄誉ある大賞。ファンの記憶に残る感動的なストーリーを体現した瞬間である。",
+          "is_new": false
+        }
+      ]
+    },
+    "jets": {
+      "report": {
+        "analyzed_at": "11/30 10:23",
+        "title": "千葉ジェッツがドラフト全体1位指名権を獲得！U18も全国初制覇",
+        "summary": "千葉ジェッツはBリーグドラフトで全体1位指名権を獲得し、U18チームも選手権で初優勝を飾るなどクラブ内外で明るい話題が続いた。B1全体でも各クラブの熱戦が繰り広げられている。",
+        "key_players": "富樫勇樹がDAZNバスケットボールアンバサダーに就任し新番組の配信が開始された。また、U18チャンピオンシップでは深水虎太郎選手がMVPに輝く躍動を見せた。",
+        "outlook": "今後は名古屋Dとのコラボデーや地域密着プロジェクトが予定されており、コート外での盛り上がりも必至。ドラフト戦略や次世代育成の成果にも引き続き注目が集まる。"
+      },
+      "news": [
+        {
+          "title": "【Bリーグドラフト】千葉ジェッツが1位指名権を獲得 川崎ブレイブサンダースが最終25番目 今季は全クラブの倍率を均一",
+          "source": "日テレNEWS NNN",
+          "pub_date": "11/28 06:45",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhS0ZaUXFjV2h1Q1VTd01Hd0w4WUN2Xzl5T19weXdWc3M2cEJBRmpMUW5zdUZSa0s4NjAxSFpXVUw4bjZuMHc1Mk55TUV3Nk5EX1VwTFRWMHJ0bW8zV1E5YVhFTzlGRm9xMHpfOUc3MTRNTG5CRkxZcTEwaw?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "千葉ジェッツがドラフト1位指名権を獲得",
+          "points": [
+            "Bリーグのドラフト会議において、千葉ジェッツが栄えある全体1位の指名権を獲得した。",
+            "今季は全クラブの指名倍率が均一に設定されるという公平な条件のもとで抽選が行われた。",
+            "リーグ全体の戦力均衡と将来のスター発掘を賭けたドラフト制度は、新時代の編成戦略として大きな注目を集める。"
+          ],
+          "takeaway": "未来の日本バスケットボール界を背負う逸材をどのチームが射止めるのか、球団の編成手腕と戦略の駆け引きが存分に味わえる一瞬です。",
+          "is_new": false
+        },
+        {
+          "title": "千葉ジェッツU18の学業・競技両立のため「わせがく高等学校」と連携協定締結",
+          "source": "千葉ジェッツ",
+          "pub_date": "11/27 17:00",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pTlVoOWhrWTNQSG51OTZ5dzliQ2RWNU1LZTZPRjRPWnJSc1JIYkJ1dDk5bGt2cTRXZ25PTWx1MnFtVjBfOVpfTy0ySW8zeVpVc2hz?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "千葉ジェッツU18が通信制高校と連携協定",
+          "points": [
+            "千葉ジェッツU18の選手たちが学業と競技をしっかりと両立できるよう、わせがく高等学校と連携協定を締結した。",
+            "トップアスリートを目指す若い世代に対し、柔軟な学習環境を提供しキャリア形成を多角的にサポートする。",
+            "育成年代の環境整備は、日本のバスケットボール界全体の競技力底上げにおいて極めて重要な基盤となる。"
+          ],
+          "takeaway": "コート上の躍動だけでなく、文武両道を支える手厚い育成体制があるからこそ、人間的にも優れた次世代のスター選手が育ちます。",
+          "is_new": false
+        },
+        {
+          "title": "「インフロニア B.LEAGUE U18 CHAMPIONSHIP 2026」 大会結果のお知らせ ～千葉ジェッツ U18が初優勝！MVPは深水 虎太郎選手",
+          "source": "B.LEAGUE（Bリーグ）",
+          "pub_date": "11/25 18:18",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zYVlSUzBCRmFfYnB3a0ExeU5LYWl6RFdLUklfQmtvQS1ieTV5dXJGSGhXZWt0bFJQVzdsSkxfT1BDV05UMDNHUlR2ZFJmUVRiMzgwRktDRQ?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "千葉ジェッツU18が大会初優勝を達成",
+          "points": [
+            "インフロニア B.LEAGUE U18 CHAMPIONSHIP 2026において、千葉ジェッツU18が頂点に立ち初優勝を飾った。",
+            "大会を通じてチームを牽引し続けた深水虎太郎選手が、見事にMVP（最優秀選手賞）を受賞した。",
+            "次世代を担うユースチームのハイレベルな戦いは、未来のBリーグを熱くするスター誕生の瞬間としてファンを魅了する。"
+          ],
+          "takeaway": "トップチームの遺伝子を色濃く受け継ぐ若さ溢れるアグレッシブなプレーと、泥臭く勝利を掴み取る姿勢に心揺さぶられます。",
+          "is_new": false
+        },
+        {
+          "title": "富樫勇樹が「DAZNバスケットボールアンバサダー」に就任…新番組が11月26日（木）より配信開始！",
+          "source": "DAZN",
+          "pub_date": "11/25 14:00",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeWtYeTZKMWFoVlIxbU9LQzZzM2g4dGM4U0FfNy1iYkFkdW5aQ1ducEpQQXVESzRHY3JHdTRkUVB1MVctbjNBZXlfZW1zQ0FkVHdUU2xOdm5Hb2lmN3NpUERkV0x6RWk1WWpHNVlTVTRtX2pVS29sZXJuMVoxNnFRS01VanphV0ZnZDlvdjZxTWNmd1ByLVdzNFpxTkxXQWhudlJxQXVpbFFxTm80cmFEeFRfWVpsRzlCX19qWHFscVRyaFRiamlRM3B2SlhkWGRzV3hQYzVJNXppM01Mb2VZQnN5ajhEVDg?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "富樫勇樹がDAZNアンバサダーに就任",
+          "points": [
+            "千葉ジェッツの顔である富樫勇樹選手が「DAZNバスケットボールアンバサダー」に電撃就任した。",
+            "就任に伴い、バスケットボールの魅力を深く掘り下げる新番組が11月26日より配信開始された。",
+            "日本バスケ界を牽引するトッププレイヤーの視点から語られる言葉や番組企画は、競技の普及に大きく貢献する。"
+          ],
+          "takeaway": "コート上の圧倒的なスキルとリーダーシップを持つ富樫選手が、メディアを通じてどんなバスケの深淵や裏側を語るのか見逃せません。",
+          "is_new": false
+        },
+        {
+          "title": "福井ブローウィンズが終盤逆転、ベルテックス静岡下す バスケＢリーグワン第12節",
+          "source": "福井新聞社",
+          "pub_date": "11/29 18:30",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YdnlzZGdBb2l5djZVb0l4Um55SU9QTURfUGU4VjJ5d0VmZ0JvYUVFLUtzbnJ1TUNRRnpBOXFCZ29IWnBOUlhDbmJoWGlaWjg2bGhtVUVZQW5FSWRuTnc?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "福井が終盤に逆転勝ちで静岡を下す",
+          "points": [
+            "バスケットボールBリーグワン第12節において、福井ブローウィンズが終盤の猛攻で試合をひっくり返した。",
+            "激しいシーソーゲームの末にベルテックス静岡を撃破し、勝負強さとチームの総合力を証明した。",
+            "最後まで結末が読めないBリーグ特有のドラマチックな展開は、一瞬たりとも目を離せない緊張感を生み出す。"
+          ],
+          "takeaway": "残り数秒まで勝敗が分からない息詰まる展開と、土壇場での劇的なシュートが決まった瞬間の爆発的な会場の熱気はバスケ観戦の醍醐味です。",
+          "is_new": true
+        },
+        {
+          "title": "山口パッツファイブ３連勝/バスケットボールＢリーグ３部「Ｂリーグ・ネクスト」",
+          "source": "山口新聞 電子版",
+          "pub_date": "11/29 06:00",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiX1BzY0NZY2F1ZWxsV25BWS1qaFJRSXZZM2FBZHhpYkY2ZEJHRTNJbHlFdW9RUlNoeWhNV2QtVDAwQzBkR1pmOGRuY3JWeHJ1M2thb2VaZXhHMHhPMEozLXFuZ2FlRWwzNHc?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "山口パッツファイブが破竹の3連勝",
+          "points": [
+            "バスケットボールBリーグ3部にあたる「Bリーグ・ネクスト」において、山口パッツファイブが白星を重ねて3連勝を飾った。",
+            "下位カテゴリの熱い戦いの中でも着実に結果を残し、上位昇格へ向けてチームの勢いを加速させている。",
+            "全国各地に根付くB3クラブの地道な努力と地域密着の熱狂は、日本のバスケットボールピラミッドを支える重要な土台である。"
+          ],
+          "takeaway": "カテゴリーに関係なく、勝利に向かってひたむきに走る選手たちの泥臭く熱いプレーと、地域が一丸となるアットホームな応援空間が魅力です。",
+          "is_new": false
+        }
+      ]
+    },
+    "motorsport": {
+      "report": {
+        "analyzed_at": "11/30 10:24",
+        "title": "F1カタールGP予選とMotoGP最終戦の動向",
+        "summary": "F1カタールGPではメルセデスが予選1-2を飾りラッセルがポール獲得。アストンマーティン・ホンダは苦戦しつつも来季テストで手ごたえを得る。MotoGPバレンシアGP最終戦ではマルク・マルケスが2位表彰台、小椋藍が6位で年間ランキング5位を獲得した。",
+        "key_players": "F1予選でポールを獲得したラッセルや、苦戦しながらも全力を尽くしたアストンマーティン・ホンダのドライバー陣。MotoGPではラストレースで2位となったマルク・マルケスと、年間ランキング5位を確定させた小椋藍が光る走りを見せた。",
+        "outlook": "F1カタールGP決勝でのメルセデスの優位性維持や、ホンダの来季に向けたさらなるアップデートの効果に注目。また、MotoGPのシーズンが終了し、各チームの来季に向けた体制やテストでの新たな動きから目が離せない。"
+      },
+      "news": [
+        {
+          "title": "「F1参戦を想定していなかった隠れた名車」ポルシェに3度の表彰台をもたらした「718/2」の知られざる背景（MotorFan）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "11/30 08:35",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92MUQ5UkI0eGNPbDF5bTNHZWNVMHQwbWZnQzNVRkduS29PbjZYUnlNM1lRbEdTWUxlRGwzUXp5V1VDb2x6V3FUcEtLeE90cGNWQnpzQzVBUkt2V20wdTF3Slk3NTVDNlQyRE42eU9OWlJwN29ld0Z5QjJEeWNRZlU?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "ポルシェ「718/2」の歴史的背景",
+          "points": [
+            "F1参戦を本来想定していなかったポルシェが、歴史的な名車718/2で3度の表彰台を獲得した。",
+            "当時のモータースポーツのレギュレーション変更や開発の苦闘を経て、F1の舞台に挑んだ。",
+            "市販車ベースから専用マシンへの進化など、黎明期のモータースポーツが持つ開発ドラマが味わえる。"
+          ],
+          "takeaway": "レギュレーションの隙間を突いて最高峰の舞台へと挑んだ、職人たちの挑戦の歴史に思いを馳せられる名車エピソードです。",
+          "is_new": true
+        },
+        {
+          "title": "【MotoGP順位表】マルク・マルケスがラストレースで2位表彰台 優勝はラウール・フェルナンデス 小椋藍は6位フィニッシュで年間ランキング5位を獲得（2026年11月29日掲載）",
+          "source": "日テレNEWS NNN",
+          "pub_date": "11/30 06:00",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UMTh6N2Q3RWRfV2R0U00tcVIzc3ptRHlvTWxSUHM3cVdPSUF0eENkSGU2d1FDWWt0bVdCTW1KcVV1ZzhoUzJOeGM5b1AyX05ocXVSVkVRNjhCRGd1YmRNXzNSeTYtazJ6Ty1FYkhjX3hmUHRKUDFOQzhROA?oc=5",
+          "sub_tag": "🏍️ MotoGP",
+          "sub_type": "normal",
+          "headline": "MotoGP最終戦でマルケス2位＆小椋藍年間5位",
+          "points": [
+            "マルク・マルケスがラストレースで2位表彰台を獲得し、有終の美を飾る力強い走りを見せた。",
+            "レースを制したのはラウール・フェルナンデスであり、激しいトップ争いが繰り広げられた。",
+            "日本人ライダーの小椋藍が6位でフィニッシュし、見事に年間ランキング5位の座を手にした。"
+          ],
+          "takeaway": "世界最高峰の二輪ロードレースでしのぎを削るライダーたちの意地と、日本人選手の年間上位進出という快挙を同時に目撃できる熱戦です。",
+          "is_new": true
+        },
+        {
+          "title": "「もうひとつ上の順位にいられたらよかった」「FP3の時点でまだ余裕があった」／F1第22戦予選トップ10コメント（2）",
+          "source": "autosport web",
+          "pub_date": "11/29 19:10",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ENVo3RjlTTnlGTHJmVkN2MUpEX3JwekpOMGRIUk9ibWZIRE0xb2JUNU01bTNNM0ZvajBjNWRzUUNablhKY284?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "F1予選トップ10ドライバーの悔恨と手応え",
+          "points": [
+            "F1第22戦の予選を走り終えたトップ10ドライバーたちが、それぞれのセッションを振り返った。",
+            "FP3時点での手応えや、マシンセッティングの微調整が結果を大きく左右したことが語られている。",
+            "「もうひとつ上の順位にいられた」というコメントから、僅差のタイムアタックにおける悔しさが伝わる。"
+          ],
+          "takeaway": "コンマ数秒を削り合う予選の裏側で、トップドライバーたちが抱くシビアな自己評価と極限の心理状態がリアルに伝わってきます。",
+          "is_new": true
+        },
+        {
+          "title": "「持っているものをすべて引き出せた」「様々なことを試したが何も機能せず」／F1第22戦予選トップ10コメント（1）",
+          "source": "autosport web",
+          "pub_date": "11/29 19:09",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5lMU9hUEhXWTJaZjNsY29sYy01Q05KcTFfTmZQbkZvNk9LTzk4bWlXcmFtbkZ3U05aTHdGRTJ1RnBzRWhKQzVN?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "F1予選トップ10ドライバーが明かす悲喜こもごも",
+          "points": [
+            "F1第22戦の予選で激闘を戦い抜いた上位ドライバーたちが、それぞれのセッションを回顧した。",
+            "マシンから持てる力をすべて引き出せたという満足感の声がある一方で、セットアップの迷いもあった。",
+            "様々な試みが全く機能しなかった苦闘など、一筋縄ではいかないF1の厳しさが浮き彫りになっている。"
+          ],
+          "takeaway": "同じマシンやチームであっても状況によって明暗が分かれる、F1の奥深さとドライバーたちの率直な本音が垣間見えます。",
+          "is_new": true
+        },
+        {
+          "title": "アストンマーティン・ホンダのクラック「速さがなかった」予選で上位に届かずも両ドライバーを評価「今夜、2人はできることをすべてやった」／F1カタールGP（TopNews）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "11/29 19:06",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LV2NUN2I3X0dBQlZURDVCOTZWbFJ0SnB5bkdNVnBaUlFCbVFlTV9IbFlsRDNMVTgzdk1mOUphLUktOWw0ZzBuajlCM0dZWGJpbm1FeXVSdWhOU1BadnFEZXpLa0x5ckNSMGZDdjdGdk1JcDVJYlBFT21paXJJUG8?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "アストンマーティン・ホンダは予選で苦戦",
+          "points": [
+            "F1カタールGPの予選において、アストンマーティン・ホンダはマシンに十分な速さを欠き上位に届かなかった。",
+            "チーム代表のクラックは速さがなかったことを認めつつも、両ドライバーの全力を尽くした走りを高く評価した。",
+            "限られたパッケージの中で最大限の結果を引き出そうと奮闘するチームの緊迫した状況が伝えられている。"
+          ],
+          "takeaway": "厳しいコンディションやマシンの性能差に直面しながらも、人事を尽くして戦うエンジニアやドライバーのプロ意識が胸を打ちます。",
+          "is_new": true
+        },
+        {
+          "title": "マルク・マルケス、スプリントを終えラストレースへ心境語る「明日はもっと難しくなる。最後の1周のことは考えたくない」／バレンシアGP",
+          "source": "autosport web",
+          "pub_date": "11/29 18:25",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1BcHVJYU8ta3FpWEVJYzZMeWNNRk94R2JYaFUtREdudDFBOUlOSDFGbzk3QkRDNzd1UGFWOWtLMHhERWVvUjRqS3hB?oc=5",
+          "sub_tag": "🏍️ MotoGP",
+          "sub_type": "normal",
+          "headline": "マルク・マルケスがラストレース前の心境を吐露",
+          "points": [
+            "バレンシアGPのスプリントレースを終えたマルク・マルケスが、最後の決勝レースに向けた胸の内を語った。",
+            "「明日はもっと難しくなる」と警戒感を示しつつ、節目のレースに対する複雑な心境を覗かせている。",
+            "「最後の1周のことは考えたくない」という言葉から、長年戦った環境を離れる重みが伝わってくる。"
+          ],
+          "takeaway": "数々の伝説を作ってきた王者が、大きな転換点を前にして見せる人間らしい葛藤と、レースへの純粋な向き合い方に注目です。",
+          "is_new": true
+        }
+      ]
+    },
+    "world": {
+      "report": {
+        "analyzed_at": "11/30 10:24",
+        "title": "バルセロナ圧勝劇から格闘技・ラグビー熱戦まで世界的ハイライト総括",
+        "summary": "直近1週間はサッカー欧州でバルセロナが1試合平均4ゴールの驚異的大勝を飾ったほか、テニス、ゴルフ、ラグビー日本代表、さらにボクシングやUFCなど多様な競技で熱戦と次戦への布石が展開された。",
+        "key_players": "サッカーではラフィーニャが圧巻のハットトリックを達成。テニスでアルカラスに挑むハチャノフの闘志や、ラグビー日本代表の共同主将・SH斎藤らのコメントが注目を集めた。",
+        "outlook": "来年3月開催の噂があるUFC日本大会への出場をアピールした岩﨑大河の動向や、ボクシング界での次戦に向けたビッグマネー報道など、格闘技戦線の今後の展開から目が離せない。"
+      },
+      "news": [
+        {
+          "title": "【ハンドボール】女子日本代表「おりひめジャパン」 中国に28-21で勝利 第21回女子アジア選手権 予選ラウンド 第3戦",
+          "source": "PR TIMES",
+          "pub_date": "11/27 21:50",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40Unp2WEtNUlQ1VzJxM0JYQVZsTzU0NTRGR2wtTGZzYWlWeEZSRWRqM1BqeVVSVnZSQ3UwekJKNFctbUpYNGxFVWNKR2wyZTFuVmppd0tpMkU3Nl93STRBV3l3eVM5LThSdXc?oc=5",
+          "sub_tag": "🌏 地域熱狂：欧州ハンド＆フロアボール",
+          "sub_type": "unique",
+          "headline": "おりひめジャパンが中国を下しアジア選手権で快勝",
+          "points": [
+            "女子日本代表チーム「おりひめジャパン」が第21回女子アジア選手権の予選ラウンド第3戦で中国と対戦しました。",
+            "試合は28対21のスコアで日本が中国に勝利を収め、予選ラウンドでの確実な強さを示しています。",
+            "欧州ではアリーナを満員にするほど人気の空中戦が魅力の競技であり、激しいぶつかり合いと華麗なシュートが見所です。"
+          ],
+          "takeaway": "欧州でアリーナを熱狂させる空中戦の迫力と、日本代表おりひめジャパンのスピード感あふれる連携プレーに注目です。",
+          "is_new": false
+        },
+        {
+          "title": "カレン・ハチャノフ、カルロス・アルカラスに0勝7敗の悔しさを吐露「それが僕を突き動かす」",
+          "source": "TennisTemple",
+          "pub_date": "11/29 19:55",
+          "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPZDFmeVVhdEhtUndLT2VRNV84aERCZ2hLOWRvVVNYQ3QtaVRSeEZkVzdnWFQ2VHJQTVhzSEtxUmdxQ3lGRTBCdVpfN3R0ckRoazJ6aDkwaWotbTMxd0RMRWNKbm1HdEsyQXJIU0I5elJpaGJMWXY2dHJzbFpoOG1LSnpUcEo2eEs3WUxMdmxLN0dFUDZHYkNkMDBLS2RvaXZMdHkwLTAtczRsWXVJdS15bEpYVDNwX2RkN1VWOUhiWmhsc21HWXA0TXVFOFZSWVJXNVRueV85Rl9NZmpsRkFrV19mdGN2MFpTRW5DTzZUVlh6TXpnZVhvcWNCTGNGbk9MVzRaMF9GT19JZUpmcmNBbFA0SGsyaEpqVXNmLXFvMGRheEhhRHA2U0FUVWMtb3FFTGkxbldjQ3oyYkxIWkRPR3NmcFNPZWZ6SlFBazZ6aktuSnVHQmVWclpHRHF0ZnZBUE1oZWlRZnFOSm1NTGZPRTg3cHlTd3B4Qk9wd2ZrM3A0MEdnNDN1SWpNZWpFekFGSk5CQnQwc3pVZVhHX3dpOTFXYUc5eVlZVnozb2JKSGMzdUt0R1d1YWhOWVdrbzhJamw0N2Z2MkdoTGJiVXFmZjBFamx5MTNyajYxSkRtSVVDNkJuZ3dGOHlhNkhTZXJRQ005aWR3Vk41dHhYeTJPQW5ackNaQXVYMGZCYW9R?oc=5",
+          "sub_tag": "🎾⛳ 世界テニス・ゴルフ",
+          "sub_type": "frontier",
+          "headline": "ハチャノフがアルカラスへの雪辱を誓う",
+          "points": [
+            "カレン・ハチャノフがカルロス・アルカラスに対してこれまで0勝7敗と一度も勝てていない悔しさを率直に吐露しました。",
+            "圧倒的な実力を持つライバルに対するこの強烈な悔しさが、さらなる高みを目指すモチベーションになっていると語っています。",
+            "世界のトッププロたちがしのぎを削るテニス界において、メンタルの強さと雪辱を期す執念が次の対戦への期待を高めます。"
+          ],
+          "takeaway": "トップ選手が抱く悔しさと飽くなき向上心が、次回の直接対決でどのようなドラマを生み出すのかという心理戦に注目です。",
+          "is_new": true
+        },
+        {
+          "title": "【ラグビー日本代表】26年全試合先発の共同主将・SH斎藤「学びをどうつなげるかが大事」（スポニチアネックス）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "11/29 23:28",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wT2N3QlBMQXNWdTRpcmJnRHp0cm1xQ3ZfemR6NXhqa3Iwckloa0ZSalJxWW00aV9QdjF1Z3QxMjh4THNoOFVFY1ppdlNSQ3E4RllvSEoyTnQxODV5SVFBT3dnWlg4Ul82b3plTHBoMVVRc1lncld0ek5MRHlWeDQ?oc=5",
+          "sub_tag": "🏉🏐 ラグビー・バレー",
+          "sub_type": "frontier",
+          "headline": "共同主将のSH斎藤がこれまでの学びの継承を強調",
+          "points": [
+            "ラグビー日本代表で2026年の全試合に先発出場した共同主将のSH斎藤が今後のチームづくりについて言及しました。",
+            "これまでの国際舞台での経験や学びをどのように次のチーム活動へつなげていくかが極めて重要であると語っています。",
+            "チームの司令塔であるスクラムハーフとしての豊富な経験と責任感が、次期体制の基盤として大きな期待を集めています。"
+          ],
+          "takeaway": "世界最高峰の舞台で戦い抜いた主将が、チームにどのような教訓をもたらし次世代の勝利へ繋げるのかが見所です。",
+          "is_new": true
+        },
+        {
+          "title": "世界王者の岩﨑大河が「UFC、もう1回チャンスくれよ」と来年3月開催の噂のUFC日本大会への出場をアピール【修斗】",
+          "source": "TOKYO HEADLINE",
+          "pub_date": "11/30 01:15",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZZVRfU0hzQk1JcG9kQWtkUHZlRWlka3hYMGhuZDU3Wk9aVkhNemZOYkdFX2Fpd2FWYlctSVdUa2ZDamdodDNQR21FUnVIZw?oc=5",
+          "sub_tag": "🥊🥋 UFC・世界格闘技",
+          "sub_type": "frontier",
+          "headline": "世界王者の岩﨑大河がUFC日本大会への出場を熱望",
+          "points": [
+            "修斗の世界王者である岩﨑大河が、2026年3月に開催の噂があるUFC日本大会に向けて熱いアピールを行いました。",
+            "「もう1回チャンスくれよ」と世界最高峰の舞台であるUFCへの参戦と再挑戦を強く希望するコメントを残しています。",
+            "世界中から猛者が集う総合格闘技の最高峰UFCと、国内トップファイターたちの意地が交錯する熱い戦いが注目されています。"
+          ],
+          "takeaway": "世界王者が大舞台にかける強い執念と、日本大会の噂されるケージの中で繰り広げられる世界最高峰の激突に胸が熱くなります。",
+          "is_new": true
+        },
+        {
+          "title": "バルセロナ、ラフィーニャの圧巻ハットトリックなど5発大勝！ 14試合56得点で驚異の1試合平均4ゴール、レアルとの勝ち点差は「6」に",
+          "source": "フットボールチャンネル",
+          "pub_date": "11/30 05:56",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ER084enU5aEQ1OTJ3VkhMSzNUWWRNVHdyTjlmSHRWejBGa0hRdVg0THZoMm9NWGtPaGg4d29XMmZCanZMMkZ6bDVyYWExWTNMVFpESnVTNjBSNXlFVDY5cUpVcHQ?oc=5",
+          "sub_tag": "⚽ 欧州サッカー",
+          "sub_type": "normal",
+          "headline": "バルセロナがラフィーニャのハットトリックで5発大勝",
+          "points": [
+            "バルセロナが試合を行い、ラフィーニャの圧巻のハットトリックを含む5得点を挙げて大勝を飾りました。",
+            "今季14試合で早くも56得点を記録し、驚異的な1試合平均4ゴールという圧倒的な攻撃力を誇示しています。",
+            "この勝利により宿敵レアル・マドリードとの勝ち点差を6に縮め、優勝争いがさらにし烈さを増す展開となっています。"
+          ],
+          "takeaway": "欧州サッカーの最高峰で炸裂する驚異的な得点力と、伝統あるライバル同士の熾烈な優勝争いから目が離せません。",
+          "is_new": true
+        },
+        {
+          "title": "「大谷翔平の３冠王を阻んだ男」がヤンキースと契約合意、３年７２億円…米報道（スポーツ報知）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "11/30 07:10",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sZ05ZbGFvWHpncU9JNG1NSWNYcDJ5MEstTnJQU1kzZGVWdk1rUkdpa1V3alVwZEZxRXFPZUhVeDZxTkJpRks1WEg1a0FMNFcxcmdQWDFRSDJrc0FGTW9EcmlPdkdOTFg1c3hUUnZFVURxT1dGeVZxc2c2U25EQUU?oc=5",
+          "sub_tag": "⚾ MLB・米野球",
+          "sub_type": "normal",
+          "headline": "大谷の3冠王を阻んだ男がヤンキースと大型契約",
+          "points": [
+            "昨季は大谷翔平選手の3冠王を阻んだ実績を持つ実力派選手が、名門ニューヨーク・ヤンキースと契約合意に至りました。",
+            "契約内容は3年総額72億円規模という破格の条件であり、米国内の複数のメディアによって報じられています。",
+            "世界最高峰のMLBにおいて、新たなメガクラブで彼がどのような打撃とパフォーマンスを発揮するのか大きな注目が集まっています。"
+          ],
+          "takeaway": "メジャーリーグを揺るがす大型移籍の行方と、新たなスターが伝統のピンストライプのユニフォームで魅せる一打に注目です。",
+          "is_new": true
+        }
+      ]
+    }
+  }
+}
