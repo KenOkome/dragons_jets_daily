@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-11-30",
-  "total_days": 70,
+  "latest_date": "2026-12-01",
+  "total_days": 71,
   "dates": [
+    {
+      "date": "2026-12-01",
+      "updated_at": "12月01日 17:58",
+      "label": "12/1",
+      "summary_title": "中日が早すぎる全選手契約更改完了、新体制への期待と改革"
+    },
     {
       "date": "2026-11-30",
       "updated_at": "11月30日 10:24",
