@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-01",
-  "total_days": 71,
+  "latest_date": "2026-12-03",
+  "total_days": 72,
   "dates": [
+    {
+      "date": "2026-12-03",
+      "updated_at": "12月03日 00:40",
+      "label": "12/3",
+      "summary_title": "中日新体制と契約更改完了、マラー残留決定"
+    },
     {
       "date": "2026-12-01",
       "updated_at": "12月01日 17:58",

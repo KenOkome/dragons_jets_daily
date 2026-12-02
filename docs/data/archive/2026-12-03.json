@@ -1,0 +1,434 @@
+{
+  "date": "2026-12-03",
+  "updated_at": "12月03日 00:40",
+  "categories": {
+    "dragons": {
+      "report": {
+        "analyzed_at": "12/03 00:39",
+        "title": "中日新体制と契約更改完了、マラー残留決定",
+        "summary": "中日はマラー投手の残留が決定し、早々に全選手の契約更改を完了。工藤新監督への期待とチーム改革の行方に大きな注目が集まる中、NPB全体でも契約更改や自由契約公示が活発に行われている。",
+        "key_players": "今季7勝＆打撃でも活躍したマラーの残留が決定。契約更改では金丸夢斗が2700万円増、村松開人が2400万円増でサインし、チームを支える若手の活躍が光った。",
+        "outlook": "工藤新体制のもとでの戦略的采配や基礎練習の徹底が、低迷からのチーム改革の鍵となるか。ファンやOBからの様々な意見がある中、来季の巻き返しに向けた新チームの本格始動に注目が集まる。"
+      },
+      "news": [
+        {
+          "title": "【ヤフコメで話題】「工藤監督の戦略的采配に期待」「基礎練習の徹底がチーム改革の鍵」 - 中日ドラゴンズ新体制への注目",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/02 17:28",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83R2tRV0xxM05QUDQzU2VkVkJoOUxOQnhPLXplN3lvd25nV3Y2UzJvZmV0M25ocFNGZHphRlRQSmpxUjkxTzRFeTRRQzlHOTdmVFJRVjBQbnBqT2xxV3VNckc4VW41dmVrT3JmNlhyR2RXUjJZWEJpNEU2NVlCRUE?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "新体制の中日ドラゴンズへ期待の声",
+          "points": [
+            "Yahoo!ニュースのコメント欄において、新体制となる中日ドラゴンズへの様々な意見や期待が寄せられている。",
+            "ファンや識者の間では、工藤監督による戦略的な采配や、チーム改革の鍵となる基礎練習の徹底に大きな注目が集まっている。",
+            "長年低迷するチームを変えることができるのか、ファンの間でも期待と現実的な視点が入り交じる話題となっている。"
+          ],
+          "takeaway": "新監督のもとでチームがどう生まれ変わるのか、ファンやメディアの熱い視線が注がれている注目のトピックです。",
+          "is_new": true
+        },
+        {
+          "title": "中日・マラー投手の残留が決定 今季７勝、打撃でも活躍",
+          "source": "中日新聞Web",
+          "pub_date": "12/02 13:00",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yU3pMQmtwaEZZLUZZSVBBemxmSEhfckhwQkhtam5oN3cxSEJ1dXFsYkFqSUNGS3JvNDZaMWt0ai1iTW5Ec3ZjbWxXbk1ERkVfcmNiZA?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "中日マラー投手の残留が決定",
+          "points": [
+            "中日ドラゴンズは、今季チームで7勝を挙げ、さらに打撃でも存在感を発揮したマラー投手の残留を正式に決定した。",
+            "投手としての勝ち星だけでなく打撃での貢献度も高かったため、来季の戦力維持および向上に向けて非常に重要なニュースとなる。",
+            "投打の二刀流的な活躍でファンを沸かせた助っ人ボスの残留は、新体制のチームにとっても大きなプラス材料となる。"
+          ],
+          "takeaway": "投打でチームを支えた主力の残留は、来季の巻き返しを狙うドラゴンズにとって心強い朗報と言えます。",
+          "is_new": true
+        },
+        {
+          "title": "工藤公康の監督就任で中日は“本当に変わる”のか？「変わらないでしょうね、劇的には」中日OBが嘆いた“文化”「ドベなのにお客さんが…普通ありえない」（Number Web）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/02 11:51",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wckN0LVVQUTdQRDlJX1Vjd09YOHI5bURCOGFGaTAtX2V3Qi1WS1NqWWVkVzJXVUl1U3RpNTNUUFdNbkM5UVFRWkN6TFE1X0dvbndReUpvTE90TGxBam1XYjB3RUlmZWhKT2FCUXhlLVlIb1ZOZk9xVE1JWmdtQzA?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "工藤新監督就任で変わる中日",
+          "points": [
+            "Number Webの報道で、工藤公康の新監督就任により中日ドラゴンズが本当に変わるのかという疑問が投げかけられている。",
+            "中日OBからは劇的な変化には懐疑的な声も上がり、長年続くチームの文化や観客動員に関するシビアな指摘がなされた。",
+            "勝てない時期が続いても球場に足を運ぶファンの熱量がある一方で、組織としての根本的な変革の難しさが浮き彫りになっている。"
+          ],
+          "takeaway": "外部からの新監督招聘で長年の低迷から脱却できるのか、球団の根深い体質改善の行方に注目が集まっています。",
+          "is_new": true
+        },
+        {
+          "title": "12月2日(水) 中日ドラゴンズ『自由契約選手』公示一覧 新たな自由契約公示は無し",
+          "source": "ドラ要素＠のもとけ",
+          "pub_date": "12/02 10:45",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DbmttenJGR1pHYzVLNW9Sc1AzU0EwSmZsbm93WHNHcHBna2RiRm00c3ptMlFtREtNX05OWWcxemNhOTZiMElyUzE2TnpBNzdXazNWcVdBQVllQQ?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "12月2日の中日自由契約公示は無し",
+          "points": [
+            "12月2日に公示された自由契約選手一覧において、中日ドラゴンズからの新たな自由契約選手の公示は無かった。",
+            "他球団で大幅な人員整理や自由契約の発表がある中、この日のドラゴンズ関連での動きは特に見られなかった。",
+            "今後のオフシーズンの動向や、他球団を戦力外となった選手たちの獲得調査などの動きに引き続き注目が集まる。"
+          ],
+          "takeaway": "この日の公示自体はありませんでしたが、今後の補強戦略や編成の動きを見極める上で重要なタイミングとなります。",
+          "is_new": true
+        },
+        {
+          "title": "【阪神】湯浅京己、中川勇斗、山田脩也ら12人が自由契約に 投手、外野手が４人、捕手は３人",
+          "source": "日刊スポーツ",
+          "pub_date": "12/02 12:10",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWDNXNVdON0NkN1RuWGtmMk1EU3VzMktVMENaeWt5OHQtSTE1OFRMeUZFS1Nhd2NZVkx4VXJuVW9fa0tVdGthYWZCM09reFRmeEVidzI5aGpwMlpEQkhxUTNhZVUwY2d6V3duT2xwNkhZUUsxUjZDNDFtelVZSHZHYXVuUnNtUWNSZ3hKbzJQTQ?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "阪神が計12選手を自由契約に",
+          "points": [
+            "阪神タイガースは湯浅京己、中川勇斗、山田脩也らを含む計12選手に対して自由契約とすることを公示した。",
+            "内訳としては投手と外野手がそれぞれ4人、捕手が3人含まれており、チームの若返りや編成見直しの一環とみられる。",
+            "実績のある選手や将来を期待されていた若手も含まれており、他球団への移籍や今後の動向に大きな関心が寄せられている。"
+          ],
+          "takeaway": "各球団が来季へ向けたチーム編成の大きな舵を切る中で、実績ある選手たちの新天地での活躍に期待が高まります。",
+          "is_new": true
+        },
+        {
+          "title": "セ・リーグ新人王の巨人・竹丸和幸は約250%増 4100万円でサイン「しっかり評価していただけた」 （サンケイスポーツ）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/02 11:40",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ESmVoYmdfd0JKTzdBcF9rSE5sczJWM19LM2VYbEdKb3VOY2JCLXVobkR4amFabWxaMm1DeDgwelpTbDhxZGJaU3RLTUx0ejZsQzNXWTdncDljd2ZWdVA5WS1YWkRxZEJKWHpsX2FSekJKZk5POTR2Y1RwUDNiZm8?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "巨人・竹丸和幸が約250%増で契約",
+          "points": [
+            "セ・リーグの新人王に輝いた巨人の竹丸和幸が契約更改に臨み、約250%増となる推定4100万円でサインした。",
+            "今季の圧倒的な活躍とタイトル獲得が球団側から高く評価され、大幅な昇給を勝ち取る形となった。",
+            "本人も「しっかり評価していただけた」とコメントしており、来季はさらなる飛躍とマークが厳しくなる中での真価が問われる。"
+          ],
+          "takeaway": "ルーキーイヤーから圧倒的な実績を残してシンデレラボーイとなった選手の、来季のさらなる進化から目が離せません。",
+          "is_new": true
+        }
+      ]
+    },
+    "jets": {
+      "report": {
+        "analyzed_at": "12/03 00:39",
+        "title": "千葉ジェッツU18初優勝とドラフト全体1位獲得の快挙",
+        "summary": "千葉ジェッツはU18がチャピオンシップで悲願の初優勝を飾り、Bリーグドラフトで全体1位指名権を獲得するなど話題が続いた。また日本代表では渡邊雄太らがW杯出場決定を通過点と語り、チームの成長を実感させている。",
+        "key_players": "U18でMVPに輝いた深水虎太郎選手をはじめ、世代を問わず育成・未来への投資が結実している。日本代表では渡邊雄太らがチームの進化を証明し、富樫勇樹のプレー動画などもファンから高い注目を集めている。",
+        "outlook": "12月5日には船橋アリーナでの茨城戦が控え、ららアリーナではない点に注意が必要だ。Bプレミア2026-27に向けたスケジュールや会場情報、ドラフト戦略の行方など、クラブの次なる一手に熱い視線が注がれている。"
+      },
+      "news": [
+        {
+          "title": "日本代表の渡邊雄太「強くなったな」W杯出場決定は通過点「満足している人はいない」",
+          "source": "バスケットボールキング",
+          "pub_date": "12/02 19:55",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KcmI2dmZoUG1mVllJMW9uZ3kzZTFKamFHZHppcVRzc19sQ05hNHJXaFZIWjVNTEtWbF9WVlhBb25pai1zZjIyWDFUSHdnQWN0dnBKd3BtZU12SWstdG5WN3VVRmhnWGJR?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "W杯出場決定も渡邊雄太は通過点と強調",
+          "points": [
+            "日本代表の渡邊雄太選手がW杯出場決定後にチームの成長を実感しつつも満足していないと語った。",
+            "日本バスケットボール界が世界を相手にさらなる高みを目指す姿勢を改めて示すコメントとなった。",
+            "バスケットボールの世界大会では圧倒的な体格差を誇る海外強豪と互角に渡り合うスピードと戦術の高度さが大きな見所である。"
+          ],
+          "takeaway": "世界の強豪を相手に日本代表がどこまで勝ち上がっていけるのか、選手たちの飽くなき挑戦から目が離せない。",
+          "is_new": true
+        },
+        {
+          "title": "【千葉ジェッツ】試合日程・ライブ中継予定（テレビ放送・ネット配信）・対戦結果｜Bプレミア2026-27",
+          "source": "Sporting News JP",
+          "pub_date": "12/01 14:10",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSC1JNm01NlRDMVZwM2phVFpPQkZSd0JkNTdkbEhOeWxzSXZHNGNQbHpybHVsQlpRMENaR2tybmhXSXRsSy1RSnVwNGR3c3BKenZUczJsTzcycWtUZlVFSEo2WHZYUFg3ekh4MDE4cWhCLUxZd3p1cV9VQ1lGckF3VjdBa0loNlduVTZuc3pNOWZUeVlKQnlhTlVKU0l6aTg?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "Bプレミア2026-27の試合日程と中継情報",
+          "points": [
+            "Bプレミア2026-27シーズンに向けた千葉ジェッツの試合日程やテレビ放送・ネット配信の情報を網羅している。",
+            "新リーグとしての注目が集まる中、ファンが試合を確実に観戦するためのスケジュール確認に欠かせない内容である。",
+            "プロバスケットボールの国内最高峰リーグは毎週末各地で熱戦が繰り広げられ、エンターテインメント性が非常に高い。"
+          ],
+          "takeaway": "新時代の幕開けとなるBプレミアを現地やライブ中継で余すところなく楽しむために、事前のスケジュールチェックが重要だ。",
+          "is_new": false
+        },
+        {
+          "title": "千葉ジェッツ×茨城の12/5は船橋アリーナ｜ららアリーナではない、一般入場10:40・船橋日大前駅から徒歩8分",
+          "source": "ジモはる",
+          "pub_date": "11/30 18:50",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SbmVweUpvTUJBMHBna09JVlZXcnFTZVJpVTNsZGtBTWs1Y0t5d092aVhNMms3MndsWXdNVy1yUkZQNmlfdWNxckQtX3pvNWRaN2ZNRFNFZldObWVlb2Rwcms3c0I3WFFrR0NHQkdB?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "12/5の千葉対茨城戦は船橋アリーナで開催",
+          "points": [
+            "12月5日に開催される千葉ジェッツ対茨城ロボッツ戦の会場が、いつものららアリーナではなく船橋アリーナとなる。",
+            "当日は一般入場が10時40分から開始され、最寄りの船橋日大前駅から徒歩8分でアクセスできる。",
+            "Bリーグの試合会場は各クラブが趣向を凝らした演出を行い、アリーナ全体が一体となる熱狂的な空間を作り出している。"
+          ],
+          "takeaway": "会場の変更やアクセス情報を事前にしっかり把握して、当日は現地で選手たちへ熱いブーストを送ろう。",
+          "is_new": false
+        },
+        {
+          "title": "「インフロニア B.LEAGUE U18 CHAMPIONSHIP 2026」千葉J U18が悲願の初優勝！横浜BC U18が3位に[バスケ]",
+          "source": "Yahoo!ニュース",
+          "pub_date": "11/26 11:02",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa0dfNlBOZHZoTzJ6TDFFWndCS21JTjNNZUo3UTFOeFlPMzJyNWRVdkdhaGdRaldRNkxzVzFkUWNkQ09zUlhkNmlQNWc0aHl2VmJiUlpvWV94THpCNHR0azAtbElzSzZNc2gxblB5aG54UzJxLUxfMU8wbFNmNTBCa2xwemhJY0Q1NG9MTUlB?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "千葉J U18がU18選手権で悲願の初優勝",
+          "points": [
+            "インフロニア B.LEAGUE U18 CHAMPIONSHIP 2026にて千葉ジェッツU18が悲願の初優勝を飾った。",
+            "大会では横浜BC U18が3位に入るなど、将来のBリーグを担う若い世代のレベルの高さが証明された。",
+            "バスケットボールのユース育成カテゴリーでは、トップチーム同様の洗練された戦術と将来性豊かな才能のぶつかり合いが楽しめる。"
+          ],
+          "takeaway": "未来の日本代表やBリーグのスター候補たちが繰り広げる、エネルギッシュで情熱あふれる若手たちの戦いに注目したい。",
+          "is_new": false
+        },
+        {
+          "title": "\"りそにゃ\"の「B.LEAGUE マスコット大運動会 2027」ウォームアップサポーター就任について",
+          "source": "PR TIMES",
+          "pub_date": "12/02 20:00",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MeVg5dzZ6OG9RdE9NZzZ5R3pYblVXX3NMZEJBcDdGUWdfQVpDNnBDTC1ZSTNUSmF3S1dNZ0tCb2xJN1NGam04WWhNYUJlQjVraXRQcmQzakpNYXROUEg5VEdCVU9fVi1lNkE?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "りそにゃがマスコット大運動会のサポーターに就任",
+          "points": [
+            "りそなグループのマスコットキャラクターである\"りそにゃ\"が「B.LEAGUE マスコット大運動会 2027」のウォームアップサポーターに就任した。",
+            "Bリーグ全体の盛り上げを図る一環として、各クラブのマスコットが一堂に会するイベントに向けたコラボが発表された。",
+            "スポーツにおけるマスコット文化は、競技の勝敗を超えてファン同士や地域を笑顔で繋ぐ重要なエンターテインメント要素である。"
+          ],
+          "takeaway": "試合中とは一味違うコミカルで愛らしいマスコットたちの真剣勝負や、会場を和ませるファンサービスを存分に楽しもう。",
+          "is_new": true
+        },
+        {
+          "title": "プロバスケットボールチーム「宇都宮ブレックス」とオフィシャルスポンサー契約を締結。SDGsプロジェクト「BREX with（ブレックス ウィズ）」にも参画しコラボ商品を発売",
+          "source": "時事ドットコム",
+          "pub_date": "12/02 13:46",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhT1REVXlKcUNwdC1BNl9uMUpMbFhqcDBfbkZJTnM4RV9xWTE3T0kwQjl4WndyLWZ4cWhNY3NLanJwUFNSOTZEc2dyR3ZLaWQwalJBY2I1NTRqcElvcUhXXzBYRzdKb1hmZWY0?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "宇都宮ブレックスとオフィシャルスポンサー契約締結",
+          "points": [
+            "宇都宮ブレックスと企業がオフィシャルスポンサー契約を締結し、SDGsプロジェクト「BREX with」への参画とコラボ商品の発売が発表された。",
+            "地域社会への貢献や持続可能な開発目標を見据えた取り組みを通じて、スポーツチームと企業が一体となった地域密着型の活動が展開される。",
+            "Bリーグの各クラブは地域に根ざした社会貢献活動を積極的に行い、ファンや地域住民と共に社会的価値を創造している。"
+          ],
+          "takeaway": "コート上の熱いプレーだけでなく、地域社会や環境問題にアプローチするプロスポーツチームの新たな社会的価値に注目だ。",
+          "is_new": true
+        }
+      ]
+    },
+    "motorsport": {
+      "report": {
+        "analyzed_at": "12/03 00:39",
+        "title": "F1カタールGPの熱戦とMotoGP最終戦の動向",
+        "summary": "F1カタールGPではメルセデスの圧倒的な速さやコース改修を求める声が上がり、MotoGP最終戦バレンシアではアプリリアの二冠や小椋藍のランキング5位確定など白熱の展開が繰り広げられた。",
+        "key_players": "F1新王者アントネッリは耐久レース参戦へ意欲を示し、フェルスタッペンは個人2位を確定。MotoGPではラウル・フェルナンデスが勝利を飾り、小椋藍が6位でシーズンを締めくくった。",
+        "outlook": "F1は最終戦アブダビGPに向けたマクラーレンとレッドブルの3位争いが注目される。また、来季に向けた各チームのテストやレギュレーション変更を巡る動向からも目が離せない。"
+      },
+      "news": [
+        {
+          "title": "ハミルトン「コースを改修するか、ここでレースをしないか」 ノリスも改修を要求、欧州紙も退屈な展開と酷評／F1カタールGP",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/02 23:29",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53LWRPeElEV2o0amZLSURNbXQyOGlpOUVxTlRMSVZiUkNwbVRqOG1JUkRrUGR0bUtXWkpNUWpJSTF3Z0R0anBLV1ppSjE5QWxGVkJRX2wxUDR5QXdFTHlTbVVKTVdYdnBEd0kzNGpCLTZ4UWFZSE9Ra0lmYmxIUTA?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "F1カタールGPの展開にドライバーが苦言",
+          "points": [
+            "ハミルトンやノリスらトップドライバーがカタールGPのコースレイアウトの改修を強く要求した。",
+            "欧州メディアからもレース展開が退屈であったと酷評される事態となり、大きな議論を呼んでいる。",
+            "時速300km超で駆け抜けるF1において、コースの特性がパッシングの難易度やレースの面白さに直結する。"
+          ],
+          "takeaway": "最高峰のドライビングテクニックを引き出すコース設計がいかに重要か、ドライバーの生の声からレースの裏側が深く理解できます。",
+          "is_new": true
+        },
+        {
+          "title": "2026年F1第23戦アブダビGP TV放送＆タイムスケジュール",
+          "source": "autosport web",
+          "pub_date": "12/02 19:28",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBZekREdlJoMnlkdHdBV2lMQmtSanJ1Qm9hWXpyQWg3TkVhMnluQXRuYjdsODlxQjRRZTM2MWI0dkRnd3ZmNEg4?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "2026年アブダビGPの放送・日程が発表",
+          "points": [
+            "2026年シーズン終盤を飾る第23戦アブダビGPのテレビ放送およびタイムスケジュールが公開された。",
+            "シーズン最終戦の舞台となる伝統のヤス・マリーナ・サーキットでのスケジュール確認が可能となっている。",
+            "F1は世界中を転戦する過酷なスポーツであり、正確なタイムスケジュール把握がファンの観戦には欠かせない。"
+          ],
+          "takeaway": "シーズン最終戦の興奮を逃さずリアルタイムで楽しむために、事前のスケジュールチェックと放送体制の確認が不可欠です。",
+          "is_new": true
+        },
+        {
+          "title": "アプリリアが2026年MotoGPコンストラクターズ王者に！チームタイトルと合わせ見事「二冠」を達成（モーサイ）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/02 12:02",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CZm82OW9JNTVnM1pONUkyZklsLXBhbjd4VHNfNlEtcFNZcjNnN0xyVjQ0UEVmdFcwX0hfbUxOckJXVEx5d0RYMTVOYm9GLXQ2VmhPRG5DdWtRd2hpODZHczFjYmQ1NjZ0WmZPVzFDNlNtNEsyaTFQX3NoTW9tSEk?oc=5",
+          "sub_tag": "🏍️ MotoGP",
+          "sub_type": "normal",
+          "headline": "アプリリアがMotoGPで圧倒的な二冠達成",
+          "points": [
+            "アプリリアが2026年シーズンのMotoGPでコンストラクターズ王者とチームタイトルの二冠を見事達成した。",
+            "シーズンを通して安定したマシンの速さとチーム力を発揮し、ライバル陣営を退けて頂点に立った。",
+            "MotoGPは最高時速350kmに達する二輪の最高峰レースで、コンストラクターズ王座はメーカーの技術力の証明となる。"
+          ],
+          "takeaway": "マシンの性能とライダーの技量が限界ギリギリで融合する二輪最高峰の戦いで、メーカーが栄冠を掴む瞬間のドラマが味わえます。",
+          "is_new": true
+        },
+        {
+          "title": "F1新王者アントネッリ、フェルスタッペンと耐久レースで共闘へ意欲 「まずは大ボスのトトを説得しなければ」（TopNews）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/02 11:21",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XdjdtcVEtM0NSUmhCcXBNZXlSRmZFM09sdlN4T0RDSnpEUEllcU9RcTBlVERrdVRiNXBWRHNPT2twek1sckJkZkVvaklJTjVONnAwMDdoaXJMX1lQNXkyaXBmSklWcl9wNEU0a24wY0lfbkZudVVnUndvaFpWa0k?oc=5",
+          "sub_tag": "🏁 WEC・耐久",
+          "sub_type": "normal",
+          "headline": "F1新王者アントネッリが耐久レース参戦に意欲",
+          "points": [
+            "F1の新王者となったアントネッリが、フェルスタッペンとの耐久レースでの共闘に強い意欲を示した。",
+            "実現に向けてはメルセデスのトト・ウォルフ代表を説得する必要があると言及し、周囲の注目を集めている。",
+            "F1ドライバーが異カテゴリーの過酷な耐久レースへ挑戦することは、モータースポーツ界全体で大きな話題となる。"
+          ],
+          "takeaway": "異なるカテゴリーの頂点に立つスター同士がタッグを組む可能性に、モータースポーツファンの期待が一気に高まります。",
+          "is_new": true
+        },
+        {
+          "title": "チーム離脱のブリビオへ勝利を贈ったラウル・フェルナンデス「今季僕らが成し遂げたことを誇りに思う」／MotoGP第22戦バレンシアGP（オートスポーツweb）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/01 14:01",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1UkFGaWN1MUpGX0lvZGIweE5oc0ptaTAwSURBRTZkSmswanpxd3NWRlFyMzFmZ2QwTXZVM3kwZ0pJWURpaFNnaUxDSE16VTBub3l2bFd1V3p0QWlMdFBCNjg1Ni10bGdJNXJRaXhXWmxjY0RzVVRWMEo0MlB4cEE?oc=5",
+          "sub_tag": "🏍️ MotoGP",
+          "sub_type": "normal",
+          "headline": "ラウル・フェルナンデスが離脱するブリビオへ勝利",
+          "points": [
+            "MotoGP第22戦バレンシアGPで、ラウル・フェルナンデスがチームを離れるブリビオへ勝利を捧げた。",
+            "今季チームが成し遂げた数々の成果に対して強い誇りと感謝の気持ちをレース後に語っている。",
+            "チームの絆や人間ドラマが濃く表れるパドックの裏側は、モータースポーツの大きな感動の源泉となっている。"
+          ],
+          "takeaway": "勝利の裏にあるチームスタッフとの熱い絆や別れのドラマを知ることで、MotoGPのレース観戦がより一層感動的なものになります。",
+          "is_new": false
+        },
+        {
+          "title": "ベアマン「あってはならないが、アンダーカットされてしまった」第2スティントでアウディに逆転を許す。選手権争いは2点差",
+          "source": "autosport web",
+          "pub_date": "12/01 13:20",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9fb3NJQ1RoTElGZzMzRmMtdlRtZHpBVW1ELTRMaExzcWdxZlhkOG1ITXVXTzAtSldiOERURE5GYXRqMXBVcmhn?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "ベアマンが戦略に泣き、選手権争いは大接戦へ",
+          "points": [
+            "ベアマンがピット戦略のアンダーカットによってアウディに逆転を許し、悔しい結果となった。",
+            "この結果を受けてチャンピオンシップのポイント差はわずか2点となり、激しいタイトル争いに拍車がかかった。",
+            "F1ではコース上のバトルだけでなく、ピットインのタイミングを競う頭脳戦が勝敗の行方を大きく左右する。"
+          ],
+          "takeaway": "コンマ数秒を争うピット戦略の妙と、わずか2点差に迫った緊迫のチャンピオンシップの行方から目が離せません。",
+          "is_new": false
+        }
+      ]
+    },
+    "world": {
+      "report": {
+        "analyzed_at": "12/03 00:39",
+        "title": "世界スポーツ激動の1週間：MLBロックアウトや各競技の熱戦を総括",
+        "summary": "MLBがロックアウトに突入しサラリーキャップ制導入が焦点となる中、テニスではイタリアがスペインを破り4連覇を達成。さらにバスケやカバディ、格闘技、ラグビーなど世界中で多彩な熱戦が繰り広げられた1週間となった。",
+        "key_players": "テニスでスペインを撃破したイタリア連覇の立役者たちや、NBAで1勝9敗から快進撃をみせるブルズのブゼリス、サッカーで逆転ゴールを演出した南野拓実、ボクシング界で対戦が期待される井上尚弥らが大きな注目を集めた。",
+        "outlook": "MLBの労使交渉やサラリーキャップ制を巡る動向に注目が集まるほか、アジア競技大会でのカバディインド代表の快進撃、ロサンゼルス五輪を見据えたラクロスや各種目での日本勢・世界スターたちのさらなる活躍から目が離せない。"
+      },
+      "news": [
+        {
+          "title": "アジア大会2026：インドが韓国を63-31で圧倒しカバディ2連勝",
+          "source": "DD News",
+          "pub_date": "12/02 17:41",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGNsSnBpTzNydHNlRURKa2d2dnZ3OGs3alA0U0JTX2cxNHA0bFkxZVEtRXhRZ01tYVRIdGdNUkxrSFo1dlVVR0FaZ3FKeGx1dVM4eEtyaFBmYkJjLW9Hc21IUHRFOGtOVjJ2NHVEZ1B5bXd2VkRsNFJLQ0tkelhWVmc3Xy0zcjBwWEtvcEMwQWZfOWp1ZVVlU3RDS2kydU92Z1JXMTZ4LVo?oc=5",
+          "sub_tag": "🌏 地域熱狂：カバディ(インド国技)",
+          "sub_type": "unique",
+          "headline": "インドが韓国に大勝して2連勝を達成",
+          "points": [
+            "アジア大会のカバディ競技で、強豪インドが韓国を63対31のスコアで圧倒し、連勝を飾った。",
+            "カバディはインドの国技であり、国内のプロリーグ（PKL）では数億人のファンが熱狂する大人気スポーツである。",
+            "「無呼吸で敵陣へ乗り込み、タッチして自陣へ戻る」という鬼ごっこや格闘技の要素が融合したスリリングなルールが特徴である。"
+          ],
+          "takeaway": "一瞬の隙も許さず敵陣を切り込み、捕らえられずに帰還する緊張感あふれる攻防戦は、見る者を一気に引き込む独特の面白さがある。",
+          "is_new": true
+        },
+        {
+          "title": "井上尚弥vsバム、600万ドルで戦うべきか 元2階級制覇王者ブラッドリーが「今こそ受けろ」と語った理由",
+          "source": "ボクシングアート",
+          "pub_date": "12/02 22:44",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WdktNVVpiMVI1ZGZtTUEwZEJ0TnRzVlR6SjhaVUxibkdwaU5IQVZZRDJTdTlVS2FLb2tiV2lSNmx4X1ljeEtNMFNKeUhjdW9NYW1PNzZJb2k1Z01jOURPOG9VekZud3l4?oc=5",
+          "sub_tag": "🥊🥋 UFC・世界格闘技",
+          "sub_type": "frontier",
+          "headline": "ブラッドリーが井上尚弥に対戦を推奨",
+          "points": [
+            "元2階級制覇王者のブラッドリーが、井上尚弥とバムの対戦について600万ドルの価値があると語った。",
+            "ボクシング界のビッグマッチとして期待されるこのカードを受けるべき理由について言及している。",
+            "トップファイター同士の対戦がボクシングファンや業界に与える影響や、今後の階級戦線への期待が高まっている。"
+          ],
+          "takeaway": "世界最高峰の技術とプライドがぶつかり合う夢のカードが実現に向かうのか、トップ選手たちの動向から目が離せない。",
+          "is_new": true
+        },
+        {
+          "title": "「勝てるとは思わなかった」ビナギ会長、アルカラス擁するスペイン撃破でイタリア4連覇の裏側を語る",
+          "source": "TennisTemple",
+          "pub_date": "12/03 00:26",
+          "link": "https://news.google.com/rss/articles/CBMi1ARBVV95cUxNazY2cjY4Zmd0UTVQbC10dVA5Tkc3Z0NVN1A5RGVvaTRBOVJPRTVfLWJjZVFVbzBHOTByWlJRWDBzY0dtbkREZjlmMFBESTVXR250QUFPVUxhcE5jenNGLUZGRXdieWxESUpQbU9yYkI4MmNlQzFtUXUtQTE4NUhBbVJuSHlGa2d0VnRGTjAzRzhfN3kwTnlwckY1R0t1NW1UT3V5QTFQTjB0TGlFaXRYZ3dlUE1ZS2hZdmJDVjN3Z3dNYjFvRmRfbVNjNmJIcmF3d181ZG4yVXVzNGxuVFNaU05SaUdOSTBQdldGWkowUnZHM0FoTE5GbGZRWW1QWGo2bElGTjZOalRNSWZjd2phSGx1Z08zUExDa1NNUkg4eGw1YWIxQURTaVk1MUFtRzY3MlZhU25ST0tUUDJwVTlyX3VVWVFaZy1RdUNJSE5vRFVQaTdTVmZ1SUhyWFVDdVVYVHRmUEE4SzJMNzBmV3AwRGFLZHkwdGd3OXFMQ2VZNlJMRWVYUXFrTFI4THFJeDF1clk0MkszREJmS0Vwd3pCdm9NcXdwT1kwNjh5OXI5eXlTR29KRVlwYl95bGhJSmNnQVFYVHY1SmM3Z3NMNnBNamNhQnE3UTl6U3h2dnFFRDNob1dVdWJTT1FxY0FuSTlQYmdxWmdJSnJLUU45REdxT0dpUnkxZi1vbjlaWU1Pb2tHRzk1MlkwZTFDckdtSHFueUhNaGcxeXVOOFRoWk9NTHVSdGRSOW92YmkxS2ZjWW9LZHFIUEFHVzZyUzMtUVlhNlFMVA?oc=5",
+          "sub_tag": "🎾⛳ 世界テニス・ゴルフ",
+          "sub_type": "frontier",
+          "headline": "イタリアがスペインを下し大会4連覇を達成",
+          "points": [
+            "強力なアルカラスを擁するスペイン代表を撃破し、イタリアが大会4連覇を成し遂げた。",
+            "ビナギ会長自身も勝利への驚きと喜びを語り、チームの団結力が勝因の裏側にあることを明かした。",
+            "テニスの国別対抗戦における劇的な勝利と、イタリアテニス界の快進撃が世界的な注目を集めている。"
+          ],
+          "takeaway": "個人競技の印象が強いテニスにおいて、国を背負って戦う選手たちの熱い一体感と劇的な番狂わせの瞬間を堪能できる。",
+          "is_new": true
+        },
+        {
+          "title": "NTTジャパンラグビー リーグワン2026-27 日本ラグビー公式アプリ「JAPAN RUGBY APP」新機能リリースのお知らせ",
+          "source": "ジャパンラグビーリーグワン",
+          "pub_date": "12/02 14:21",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1RdXpCX3dnUzZMZXJfcUJ1Mk1wMWNScWlZbGlOU2U1UE5SWlBqSVdiQUQ5b1lVcGJWeUtlN3JUdkE5dmlfbFE?oc=5",
+          "sub_tag": "🏉🏐 ラグビー・バレー",
+          "sub_type": "frontier",
+          "headline": "リーグワン公式アプリが新機能をリリース",
+          "points": [
+            "NTTジャパンラグビー リーグワン2026-27に向けて、公式アプリの新機能がリリースされた。",
+            "ファンに向けたサービス向上を図り、試合観戦や情報入手の利便性を高めるアップデートとなっている。",
+            "ラグビーファンの観戦体験をより豊かにするための新しいデジタル施策として展開されている。"
+          ],
+          "takeaway": "進化する公式アプリを活用することで、試合の最新情報やチームの裏側をより深く、手軽に楽しめるようになる。",
+          "is_new": true
+        },
+        {
+          "title": "ＭＬＢ、ロックアウト突入決定 コミッショナー正式発表「残念」「２７年シーズンに支障なく合意できるように尽力」…球団格差によるサラリーキャップ制導入が焦点（スポーツ報知）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/02 09:13",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtMkVGbm9TbDhhS1BlOHhFaVl0M1NPdG5lTHhOaG5UQXJIdGtMTWZYQ0lybWlxdTJrcXoxeGNET3VaREtrbDVPWWMtSVIwQkVZN0x1V1pVaTVoQi1UZk1IdUVLYWFFUFlQTjR4NGpqc0cyRTlqdHZzRlkySTdYUFk?oc=5",
+          "sub_tag": "⚾ MLB・米野球",
+          "sub_type": "normal",
+          "headline": "MLBがロックアウトに突入することを正式発表",
+          "points": [
+            "MLBコミッショナーがロックアウトの突入を正式に発表し、27年シーズンへの影響回避に尽力すると述べた。",
+            "球団間の経済格差を背景としたサラリーキャップ制の導入が今回の労使交渉における最大の焦点となっている。",
+            "今後の労使交渉の行方や、メジャーリーグのシーズン運営に向けた動向に世界中の野球ファンが注目している。"
+          ],
+          "takeaway": "グラウンド外での労使交渉や制度改革が、メジャーリーグの未来や各球団の補強戦略にどのような影響を与えるかが注目される。",
+          "is_new": true
+        },
+        {
+          "title": "【NBA】1勝9敗から一転して快進撃を続けるブルズがニックスに17点差の逆転勝利、ブゼリスが語る変化「一体感が増している」",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/02 18:13",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ncHF4OE9qQ3FwSGZob0VFMmttMmNOS3owSkJtNnZ4MDlrOTZKeHV0S3FaQ1VRVlQ2cXlYNjhPRmF3OUdIMVlLUW43LW9ucUVJdWR0eGxGaGFadzlpN2NrWXJNSE03Z1VMb2VfZVJYcmY1MmpZLWMxNXo3dFl4cU0?oc=5",
+          "sub_tag": "🏀 NBA・米バスケ",
+          "sub_type": "normal",
+          "headline": "ブルズがニックスに17点差を逆転し快勝",
+          "points": [
+            "シーズン序盤の1勝9敗という苦境から一転し、ブルズがニックス戦で17点差をひっくり返す逆転勝利を飾った。",
+            "チームの若手であるブゼリスが快進撃の要因としてチーム全体の一体感が増していることを語っている。",
+            "NBAの長いシーズン中でチームが劇的に立て直していく過程と、選手の成長ぶりが浮き彫りになっている。"
+          ],
+          "takeaway": "劣勢から驚異的な粘りで形勢を逆転するバスケットボールならではのスピード感と、チームの結束力が生むドラマを楽しめる。",
+          "is_new": true
+        }
+      ]
+    }
+  }
+}
