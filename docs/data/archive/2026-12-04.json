@@ -1,0 +1,434 @@
+{
+  "date": "2026-12-04",
+  "updated_at": "12月04日 05:12",
+  "categories": {
+    "dragons": {
+      "report": {
+        "analyzed_at": "12/04 05:11",
+        "title": "中日は新体制の始動と社会貢献活動、NPBはFAや年間大賞が話題に",
+        "summary": "中日ドラゴンズは異例の全選手契約更改完了や新入団選手の見学が行われ、マラー投手の残留も決定。また大島選手や金丸投手らの病院訪問や七尾市での野球教室など社会貢献活動も活発。NPB全体では中川選手のFA移籍やサヨナラ賞年間大賞などが注目を集めた。",
+        "key_players": "マラー投手の残留決定や、ドラフト1位の宮原投手がバンテリンドームを見学し意気込みを語った。大島選手や金丸投手は名古屋市内の病院を訪問し子どもたちと交流するなど、ピッチ外での活動も光る。",
+        "outlook": "工藤新監督の就任や新体制に対するファンの期待と課題整理に注目が集まる中、新人選手たちの本格的な合流やチーム改革の行方、各球団のストーブリーグの動向から目が離せない。"
+      },
+      "news": [
+        {
+          "title": "ドラゴンズ大島選手や金丸投手ら5選手が名古屋市内の病院訪問　入院している子どもたちと交流",
+          "source": "名古屋テレビ【メ～テレ】",
+          "pub_date": "12/03 19:25",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FQm5CRmhjczFMM01yeURseWttck1RNGhTckhfbDdSTlJtbDRMdUhWMzZyZU9IZENtby1aLXUwRTl1Y1VkQWIwdnRvT0x6bE91d2R2aGh2T1RWakNaUGlZc1ptU2zSAWRBVV95cUxNRUJuQkZoY3MxTDNNcnlEbHlrbXJNUTRoU3JIX2w3Uk5SbWw0THVIVjM2cmVPSGRDbW8tWi11MEU5dWNVZEFiMHZ0b09MemxPdXdkdmhodk9UVmpDWlBpWXNabVNs?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "中日選手らが病院を訪問し子供たちと交流",
+          "points": [
+            "大島選手や金丸投手ら中日ドラゴンズの5選手が名古屋市内の病院を訪れた。",
+            "入院している子どもたちと直接ふれあい、元気を届ける温かい交流を行った。",
+            "プロ野球選手としての社会的責任を果たし、地域社会との絆を深める恒例の活動である。"
+          ],
+          "takeaway": "グラウンドを離れた選手たちの優しい素顔や、子どもたちに寄り添う温かいふれあいに心温まるニュースです。",
+          "is_new": true
+        },
+        {
+          "title": "ドラゴンズ新入団8選手が本拠地・バンテリンドームを見学　1位指名・宮原投手「早くこの場所でやりたい」",
+          "source": "名古屋テレビ【メ～テレ】",
+          "pub_date": "12/03 19:21",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxclFsLV9RaFU2czZ3UnY2aF9ia0pmcW1fSUNPaGhJUEhYUFJPbDBKUlI5NThhZUhPOUNPSjlSUm8tX0RGcWd2NnFOSUVJOGZKR19TX3FaeUo1cWtvVTZqQnhlVmLSAWRBVV95cUxQcXJRbC1fUWhVNnM2d1J2NmhfYmtKZnFtX0lDT2hoSVBIWFBST2wwSlJSOTU4YWVITzlDT0o5UlJvLV9ERnFndjZxTklFSThmSkdfU19xWnlKNXFrb1U2akJ4ZVZi?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "中日新入団8選手が本拠地を見学",
+          "points": [
+            "中日ドラゴンズの新入団8選手が本拠地バンテリンドームを初めて見学した。",
+            "ドラフト1位指名の宮原投手らがプロの舞台への第一歩を踏みしめた。",
+            "選手たちがプロとしての決意を新たにし、新シーズンへの期待を高める重要な一日となった。"
+          ],
+          "takeaway": "未来のスターたちがプロの舞台に立ち、胸を高鳴らせるフレッシュな姿から新シーズンの希望が感じられます。",
+          "is_new": true
+        },
+        {
+          "title": "【ヤフコメで話題】「工藤監督の就任で中日ドラゴンズの変革に期待」「采配や選手育成への影響を注視」 - 新体制へのファンの見方と課題整理",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/03 07:32",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1RVY0XzltQnkzN1NXaV84QWtnUkhQV3lxQ1ctdXVZUFUtcHVwYnBaTDlLQ3poWFRYcGxXN3dVTHIzWGhGcDJsamc0aUt6UHNNbFF0SFpWRGxJaEVZZHdxRWlNQjRURlJsaTRUdzJLTlM5VmpEUFd3R3Ffdlo1d3M?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "工藤新体制に対するファンの期待と注目",
+          "points": [
+            "ヤフコメにおいて工藤監督の就任に伴う中日ドラゴンズの変革に大きな期待が集まっている。",
+            "新監督の采配や若手選手の育成方針がチームに与える影響についてファンが議論している。",
+            "長年低迷からの脱却を目指すチームの舵取りと、今後の具体的な強化策に熱い視線が注がれている。"
+          ],
+          "takeaway": "新しい指揮官の下でドラゴンズがどう生まれ変わるのか、ファンの高い関心とチーム再建への強い期待がうかがえます。",
+          "is_new": true
+        },
+        {
+          "title": "中日ドラゴンズ選手会「能登に心を寄せ続けたい」 石川・七尾市で12月5日に野球教室、子どもたちと交流",
+          "source": "中日新聞Web",
+          "pub_date": "12/03 02:04",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZMUNYaWpTV2RsWnQzVm5xb2FXTWNVS3BYTzBPWHVsNVF3OV9udEdjN2FtWE1xX1B2QlF6U0lDT09HNzBNcVpoYkVLUWdPeHU0dEIxVg?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "中日選手会が石川県七尾市で野球教室を開催",
+          "points": [
+            "中日ドラゴンズ選手会が被災地支援として石川県七尾市を訪問する意向を示した。",
+            "12月5日に現地で子どもたちを対象とした野球教室を開催し交流を深める。",
+            "被災地に継続して心を寄せ、スポーツを通じて子どもたちに笑顔と勇気を届ける取り組みである。"
+          ],
+          "takeaway": "被災地に寄り添い続ける選手たちの温かい気持ちと、野球を通じて地域を元気づける素晴らしい社会貢献活動です。",
+          "is_new": true
+        },
+        {
+          "title": "「スカパー！ドラマティック・サヨナラ賞」年間大賞が決定 セは巨人・坂本の通算300号 パはロッテ・山口、唐川引退試合での劇的バックスクリーン直撃弾が受賞",
+          "source": "日テレNEWS NNN",
+          "pub_date": "12/03 13:42",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IQ1RiQjRyVTVnaW9CWTkxcTlEZG5ZVkZDbXhuSkp1ZTJ6LUtCdGlVLTNlVzJHRTYxbk5OY1RwUVR0clFvdUtEM2tCQWNJYUJhNVZvN3dRbjljLU8yX1daT2JPWnFYdkh5ZlBGQWwwQWdaUFhuazlmcWItZw?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "今季の劇的弾！サヨナラ賞年間大賞が決定",
+          "points": [
+            "2025年の「スカパー！ドラマティック・サヨナラ賞」年間大賞が発表された。",
+            "セ・リーグは巨人・坂本選手の通算300号という記念すべき一発が受賞した。",
+            "パ・リーグはロッテ・山口、唐川引退試合での劇的なバックスクリーン直撃弾が選出された。"
+          ],
+          "takeaway": "シーズン終盤や節目に飛び出した、記憶に残る劇的かつドラマチックな一打の興奮を改めて振り返ることができます。",
+          "is_new": true
+        },
+        {
+          "title": "【オリックス】阪神にＦＡ移籍の中川圭太が取材対応「今年ダメだったら本当に終わってしまうと…」一番の思い出は２２年のリーグ優勝",
+          "source": "パ・リーグ.com",
+          "pub_date": "12/03 13:09",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04VWhxSlZIYmY4SmxoVDZWOUJMaXFSQlFPZWFxX3VIellDdzI3TFRfSGtFa2JMZW5HcGdNMEdIbXk3WDJfeEhKT3EzU1gwNXRa0gFWQVVfeXFMT3E1OHZQR1VhaEkyY3ZTcEZnR0V0U1lCU2QzZ0lUSlIxYkFSMXVpOWliWk8zSjhhSk9DdjZ5Y0NiY0JuS0owc3owZ3JYMkhsWGxPMkJ1VEE?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "阪神FA移籍の中川圭太が取材で心境を吐露",
+          "points": [
+            "オリックスから阪神にFA移籍した中川圭太選手が移籍後初めて取材に応じた。",
+            "「今年ダメだったら本当に終わってしまう」という強い危機感を持って臨んだシーズンを振り返った。",
+            "自身の一番の思い出として2022年のリーグ優勝を挙げ、新たな挑戦への決意を語った。"
+          ],
+          "takeaway": "強い覚悟を持って新たなステージへ挑む選手の率直な心境と、チームの栄光を支えた当時の熱い思い出が伝わります。",
+          "is_new": true
+        }
+      ]
+    },
+    "jets": {
+      "report": {
+        "analyzed_at": "12/04 05:12",
+        "title": "千葉ジェッツがU18初優勝＆ドラフト1位指名権獲得",
+        "summary": "直近1週間、千葉ジェッツはU18チャンピオンシップで初優勝を飾り、Bリーグドラフトで全体1位指名権を獲得するなど話題が続いた。また、日本代表のW杯出場決定や、Bプレミア2026-27に向けた動きも活発化している。",
+        "key_players": "U18でMVPに輝いた深水虎太郎選手がチームを初優勝へ導いた。また、日本代表では渡邊雄太選手がW杯出場決定を受け、チームの成長を実感しつつさらなる高みを見据えた発言をしている。",
+        "outlook": "12月5日には船橋アリーナでの茨城ロボッツ戦が控え、北習志野駅からの直通ノンストップバスも運行される。新アリーナ構想やBプレミアに向けた編成の動きも含め、現地観戦と今後のチーム強化の両面から目が離せない。"
+      },
+      "news": [
+        {
+          "title": "【試合情報】12/5 千葉ジェッツvs.茨城ロボッツ [Resona Group B.LEAGUE 2026-27 SEASON]",
+          "source": "千葉ジェッツ",
+          "pub_date": "12/04 01:38",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1d3hzQkk2bDJKTzBHQXF2eGptUmNreE9MMmVTOWhDWkViNVd6eVJNYkx4R2JuQUVkaGE2LTl5WEpMYjhkTHR0Mk5aRkZsMEU?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "12/5 千葉ジェッツvs.茨城ロボッツ [Resona G",
+          "points": [
+            "「千葉ジェッツ」より、12/5 千葉ジェッツvs.茨城ロボッツ [Resona Group B.LEAGUE 2026-27 SEASON]に関する最新動向が報じられました。",
+            "詳細抜粋：千葉ジェッツ...",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "✈️ 千葉ジェッツの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "12/5（土）千葉ジェッツの船橋アリーナでの試合にあわせ、京成バスが北習志野駅から直通ノンストップバス「船橋アリーナ線」を運行",
+          "source": "船橋つうしん",
+          "pub_date": "12/03 10:06",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4QW15MlNuR1hkNGFqV205b3hkVDZXU3pMU0xaWHQ1Tzh4YnZMelhtU2RrVU52MFlVcENqVU01MUM5UjczTDZGS0lfSHJ1X0NZX2c?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "12/5（土）千葉ジェッツの船橋アリーナでの試合にあわせ、京",
+          "points": [
+            "「船橋つうしん」より、12/5（土）千葉ジェッツの船橋アリーナでの試合にあわせ、京成バスが北習志野駅から直通ノンストップバス「船橋アリーナ線」を運行に関する最新動向が報じられました。",
+            "記事内では「船橋アリーナ線」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "✈️ 千葉ジェッツの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "日本代表の渡邊雄太「強くなったな」W杯出場決定は通過点「満足している人はいない」",
+          "source": "バスケットボールキング",
+          "pub_date": "12/02 19:55",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KcmI2dmZoUG1mVllJMW9uZ3kzZTFKamFHZHppcVRzc19sQ05hNHJXaFZIWjVNTEtWbF9WVlhBb25pai1zZjIyWDFUSHdnQWN0dnBKd3BtZU12SWstdG5WN3VVRmhnWGJR?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "日本代表の渡邊雄太「強くなったな」W杯出場決定は通過点「満足",
+          "points": [
+            "「バスケットボールキング」より、日本代表の渡邊雄太「強くなったな」W杯出場決定は通過点「満足している人はいない」に関する最新動向が報じられました。",
+            "記事内では「強くなったな」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "✈️ 千葉ジェッツの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": false
+        },
+        {
+          "title": "【千葉ジェッツ】試合日程・ライブ中継予定（テレビ放送・ネット配信）・対戦結果｜Bプレミア2026-27",
+          "source": "Sporting News JP",
+          "pub_date": "12/01 14:10",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSC1JNm01NlRDMVZwM2phVFpPQkZSd0JkNTdkbEhOeWxzSXZHNGNQbHpybHVsQlpRMENaR2tybmhXSXRsSy1RSnVwNGR3c3BKenZUczJsTzcycWtUZlVFSEo2WHZYUFg3ekh4MDE4cWhCLUxZd3p1cV9VQ1lGckF3VjdBa0loNlduVTZuc3pNOWZUeVlKQnlhTlVKU0l6aTg?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "試合日程・ライブ中継予定（テレビ放送・ネット配信）・対戦結果",
+          "points": [
+            "「Sporting News JP」より、試合日程・ライブ中継予定（テレビ放送・ネット配信）・対戦結果に関する最新動向が報じられました。",
+            "詳細抜粋：Sporting News JP...",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "✈️ 千葉ジェッツの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": false
+        },
+        {
+          "title": "12/20(日)仙台戦 「ティナ」がやってくる!",
+          "source": "アルバルク東京",
+          "pub_date": "12/03 17:48",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53alV6enVZMXhwdnFOcDBiRlpnc1FyWXVpd3ppbzQ5cGRGeXpfR3BjaXpfbkwwMUZTbUkxUTFtZjRxUTNYVHlMcWwwaVdGVzM0ZG9lTDJLdWUzdTlw?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "12/20(日)仙台戦 「ティナ」がやってくる!",
+          "points": [
+            "「アルバルク東京」より、12/20(日)仙台戦 「ティナ」がやってくる!に関する最新動向が報じられました。",
+            "記事内では「ティナ」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏀 Bリーグ全体トレンドの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "「りそなグループ B.LEAGUE ALL-STAR GAME WEEKEND 2027 IN AICHI - NAGOYA」記念グッズ受注販売のお知らせ",
+          "source": "仙台89ERS",
+          "pub_date": "12/03 16:18",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNcVhZQlBFSzZtbU9CNk5wSU5TSU1UMGk0UDRHelBUazNQRF9tbnhZOEdyUVFrbGtyalM5b3hsUFo1V3NrWmRIc0hILTByck9QWElj?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "「りそなグループ B.LEAGUE ALL-STAR GAM",
+          "points": [
+            "「仙台89ERS」より、「りそなグループ B.LEAGUE ALL-STAR GAME WEEKEND 2027 IN AICHI - NAGOYA」記念グッズ受注販売のお知らせに関する最新動向が報じられました。",
+            "記事内では「りそなグループ B.LEAGUE ALL-STAR GAME WEEKEND 2027 IN AICHI - NAGOYA」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏀 Bリーグ全体トレンドの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        }
+      ]
+    },
+    "motorsport": {
+      "report": {
+        "analyzed_at": "12/04 05:12",
+        "title": "F1連戦の課題とMotoGP王座決定、未来へ向けた動きが活発化",
+        "summary": "直近1週間はF1カタールGPでのコース批判やメルセデスの速さが話題となり、最終戦アブダビへ向けてレッドブルとマクラーレンの争いが注目を集めた。一方、MotoGPではバレンシアGPでアプリリアが二冠を達成し、2027年以降の方向性も協議された。",
+        "key_players": "F1ではハミルトンやノリスがカタールGPのコース改修を要求し、アントネッリが新王者に輝く。MotoGPではラウル・フェルナンデスが最終戦を制し、小椋藍が年間5位を獲得。さらにF1を目指す加藤大翔の2027年F3参戦継続も決定した。",
+        "outlook": "F1は最終戦アブダビGPを残し、マクラーレンとレッドブルの3位争いの行方に注目。MotoGPは2027年以降の新レギュレーションやレース開始時刻の協議が進む中、新たなシーズンに向けた各チームの適応と若手ドライバーの成長が見どころとなる。"
+      },
+      "news": [
+        {
+          "title": "「今後の方向性で完全に一致」MotoGPと全11チームがバレンシアで会議！ 2027年以降のレース開始時刻や観戦体験を協議",
+          "source": "Webikeプラス",
+          "pub_date": "12/03 22:00",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tdEczRmIxTElsX1BVeUNkUWJrXzhYR2wxcFAxODdVTWR5Z3Z0Ujk3RWYteXlqeFp1RGtRc21KdUVtVmYyY1pHTzBIT1ZOR3hxYlE?oc=5",
+          "sub_tag": "🏍️ MotoGP",
+          "sub_type": "normal",
+          "headline": "MotoGPと全11チームが2027年以降の改革へ一致",
+          "points": [
+            "MotoGP運営と全11チームがバレンシアで会議を行い、今後の方向性について完全に一致した。",
+            "2027年以降のレース開始時刻や観戦体験の向上に向けた具体的な協議が実施された。",
+            "二輪最高峰のMotoGPは世界中を転戦し、時速350kmを超える超高速バトルと驚異的なバンク角で観客を魅了するモータースポーツだ。"
+          ],
+          "takeaway": "ファンがより楽しみやすい環境づくりが進められており、2027年以降の新しいレース体験に期待が高まります。",
+          "is_new": true
+        },
+        {
+          "title": "F1を目指す19歳・加藤大翔、2027年もF3参戦継続が決定！ 初年度から優勝、2年目はタイトル争いに期待（TopNews）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/03 21:59",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01My0yRUlBMWRHVDBpcmNEUkFWNVpqQWNHZmc3UDRXNjB6LXJNQURFTHpsOFhLd2c5T2lXejFyZDJNdnJxVzJJblI1SEZLdXBEVnNPWnNBRmVKeXNEUDdRSkVLczZRcG53QlV0b1JDUUd6ejRPUE9pRm81SDZKRDg?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "19歳の加藤大翔が2027年もF3参戦継続へ",
+          "points": [
+            "F1を目指す19歳の加藤大翔選手が、2027年もFIA F3選手権に参戦することが正式に決定した。",
+            "初年度から見事な優勝を飾り、勝負の2年目となるシーズンではタイトル獲得争いへの大きな期待がかかっている。",
+            "F3は未来のF1ドライバーを輩出する重要なステップであり、若手精鋭たちが激しい表彰台争いを繰り広げるカテゴリーだ。"
+          ],
+          "takeaway": "世界最高峰F1への切符を掴むため、日本期待の若き才能が世界の強豪たちを相手にどう飛躍するのか目が離せません。",
+          "is_new": true
+        },
+        {
+          "title": "F1王座獲得から30年 ヴィルヌーヴがポルシェ・スーパーカップにフル参戦へ（TopNews）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/03 21:35",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wempGSzRnMHFyVEVSdTVHWktSNElaeVQtQlR6R2dhWGY5Q1BBa09LUkZmM2wydlRiMGhCNUt1ZWNiLVJkRlIzMjlvLVFWRFN5bVBOamhvNk9lNVlRc0tSa1lHUkFYZWVVcUZHek5QQTFfRXduOTRvdDJZbHJRdDg?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "元F1王者のヴィルヌーヴがポルシェにフル参戦",
+          "points": [
+            "F1王座獲得から30年という記念すべき節目を迎えるジャック・ヴィルヌーヴが、ポルシェ・スーパーカップにフル参戦する。",
+            "ベテランとなった今もなお現役のレース活動に挑み続け、世界中のモータースポーツファンを驚かせている。",
+            "ポルシェ・スーパーカップは完全同仕様の車両で競われるワンメイクレースであり、純粋なドライバーの腕の差が勝敗を分ける。"
+          ],
+          "takeaway": "レジェンドドライバーが最新のマシンとガチンコのワンメイクレースでどんな走りを見せるのか、往年のファン必見です。",
+          "is_new": true
+        },
+        {
+          "title": "ストロールは「ばかげたレース」と酷評 ボルトレトは批判に反論、新王者アントネッリはフェルスタッペンの技術を称賛／追い抜き352回のF1ラスベガスGP（TopNews）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/03 18:35",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43V2dUb3Z4T1BPaDFfNTJiZnRyeFJFMDJfd3VwbEVRNFlCNzYxUXdtWF9JTzJodzdDUDdZSkV0cGgxR1lEZExENm9sb3FBZTYxbmpQa29qZnJKWU9vRlZPNGc1T0VLZWM4RjgyMVVnaDljZEg4NlZkdkd4bGlnRmM?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "追い抜き352回のF1ラスベガスGPを巡り賛否両論",
+          "points": [
+            "合計352回もの追い抜きが生まれたF1ラスベガスGPに対し、ストロールが「ばかげたレース」と酷評した。",
+            "一方でボルトレトは批判に反論し、新王者アントネッリはフェルスタッペンの優れた技術を称賛するなど議論を呼んだ。",
+            "最高峰の技術とドライビングテクニックがぶつかり合うF1では、過密な公道レース特有の難しさと戦略性が常に問われる。"
+          ],
+          "takeaway": "華やかなラスベガスの街並みを舞台にした激戦の裏で、ドライバーたちの本音や熱い議論が交わされるドラマを楽しめます。",
+          "is_new": true
+        },
+        {
+          "title": "オーバーテイクできないカタールのコースをドライバーたちが批判「改修するか、開催をやめるかだ」とハミルトン",
+          "source": "autosport web",
+          "pub_date": "12/03 12:36",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ZY3ZZaFowLU4wY2NsVjhRbDhhU1NUWkF1N2dDS0xxbVRuTkhUWVR5SHFnZEdEOTdack1UQ0JPTEplUl9sYnpn?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "ハミルトンらがカタールGPのコースレイアウトを批判",
+          "points": [
+            "オーバーテイクが極めて困難なカタールのコースに対し、ルイス・ハミルトンらが強い不満を表明した。",
+            "ドライバーたちからは「コースを改修するか、開催をやめるかだ」と改善を求める厳しい声が上がっている。",
+            "F1において抜き所のないサーキットでの戦いは予選順位が勝敗を大きく左右するため、抜きつ抜レスの攻防が制限される。"
+          ],
+          "takeaway": "世界最高峰のドライバーたちが安全性やレースの面白さを真剣に追求する、妥協なき意見表明の重要性が伝わります。",
+          "is_new": true
+        },
+        {
+          "title": "ブレガ、MotoGP本格参戦に向けて好発進。ピレリへの適応力に驚き「みんなが慣れるまで1時間かかると思っていたけど、10分だった」",
+          "source": "autosport web",
+          "pub_date": "12/03 11:29",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42VmRHNFBuazNISHRDMGNKNFFJeGpDVElYRUR4S0p1NDhydHNNSHJqM1gtYnpvb3kzN2RyTTVIc1owWVIyQzFMeS13?oc=5",
+          "sub_tag": "🏍️ MotoGP",
+          "sub_type": "normal",
+          "headline": "ブレガがピレリタイヤへ驚異的な適応力を見せる",
+          "points": [
+            "MotoGP本格参戦を目指すブレガがテストで好発進を切り、ピレリタイヤへの見事な適応力を披露した。",
+            "本人は「みんなが慣れるまで1時間かかると思っていたけど10分だった」と、自身の順応性の高さに驚きを語った。",
+            "二輪レースにおいてタイヤの特性変化を素早く掴んでマシンを操る能力は、勝敗を分ける極めて重要な要素となる。"
+          ],
+          "takeaway": "新しい環境へ瞬時にアジャストするトップライダーの卓越した感覚と、本格参戦に向けた圧倒的なポテンシャルを感じさせます。",
+          "is_new": true
+        }
+      ]
+    },
+    "world": {
+      "report": {
+        "analyzed_at": "12/04 05:12",
+        "title": "直近1週間の世界スポーツ総括レポート",
+        "summary": "NFLサンクスギビングが新記録の4640万視聴を達成し、テニスではイタリアがスペインを撃破。さらにボクシングの井上尚弥を巡る議論や、アジア選手権で中国を下した女子ハンドボール日本代表らの活躍が光る1週間となった。",
+        "key_players": "ボクシングで挑戦者への警戒と対戦待望論が語られる井上尚弥、テニスでイタリアを4連覇に導いたビナギ会長やアルカラス、サッカーで逆転ゴールを演出した南野拓実、ハンドボールアジア選手権で中国を下したおりひめジャパンらが躍動した。",
+        "outlook": "MLBドジャースのFA選手の去就や、新機能がリリースされたラグビーリーグワンの動向に注目。また、ロス五輪に向けたラクロスやピックルボールなど、多様なメジャーおよび地域熱狂競技の展開から目が離せない。"
+      },
+      "news": [
+        {
+          "title": "群馬 vs 松本 : 第20節 をライブ 中継 | DAZN JP",
+          "source": "DAZN",
+          "pub_date": "11/29 14:00",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSVJRdzhVWmRBeU54ck94T0hVTC1WVFc2NkNQRUlxTUpVVy1qVkNPdkcwVDUwUWVWclJJbm5FODAxbGhKSmc1YXlCUEstZG5WdFF5MTVRbHZfV3FSdDRGUzZTbGpndnVMNDdwUVR4ajVJRkJQdERzR1lvX08yTklOVkNpam5GbHBEQXlqWQ?oc=5",
+          "sub_tag": "🌏 地域熱狂：オージーボール(豪州)",
+          "sub_type": "unique",
+          "headline": "DAZNで群馬対松本の第20節がライブ中継",
+          "points": [
+            "DAZN JPにて、群馬対松本の第20節のライブ中継が配信されることが発表された。",
+            "スポーツ配信サービスを通じて、ファンがリアルタイムで試合観戦を楽しめる環境が提供されている。",
+            "オーストラリア国技であるオージーボールは、巨大な楕円形フィールドで空中戦と激しいタックルを繰り広げる現地で圧倒的な観客動員数を誇る熱狂的スポーツである。"
+          ],
+          "takeaway": "ライブ中継を活用すれば、スタジアムに足を運べなくても臨場感あふれる熱戦をリアルタイムで存分に体感できます。",
+          "is_new": false
+        },
+        {
+          "title": "NTTジャパンラグビー リーグワン2026-27 日本ラグビー公式アプリ「JAPAN RUGBY APP」新機能リリースのお知らせ",
+          "source": "ジャパンラグビーリーグワン",
+          "pub_date": "12/04 00:28",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1RdXpCX3dnUzZMZXJfcUJ1Mk1wMWNScWlZbGlOU2U1UE5SWlBqSVdiQUQ5b1lVcGJWeUtlN3JUdkE5dmlfbFE?oc=5",
+          "sub_tag": "🏉🏐 ラグビー・バレー",
+          "sub_type": "frontier",
+          "headline": "ジャパンラグビー リーグワン公式アプリの新機能がリリース",
+          "points": [
+            "NTTジャパンラグビー リーグワン2026-27シーズンに向けた日本ラグビー公式アプリの新機能がリリースされた。",
+            "リーグワン公式アプリのアップデートにより、ファンの観戦体験や情報アクセスの利便性が向上することが期待される。",
+            "ラグビーは屈強な男たちが肉弾戦を繰り広げながら、緻密な戦術と一瞬のパス回しでトライを奪い合う世界的な格闘球技である。"
+          ],
+          "takeaway": "公式アプリの新機能を活用することで、リーグワンの試合観戦がより一層便利でエキサイティングなものになります。",
+          "is_new": true
+        },
+        {
+          "title": "井上尚弥が“バム”に屈する？ V13レジェンド王者が挑戦者の脅威を熱弁「動きがすごく良い」【ボクシング】（THE DIGEST）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/03 12:39",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JcDFSTzdNelNuYVVWQmdPaFF1ZWJwc2x1TW1Bam1pWVctdUw3QXVMYUJhVWVEcWZBTXFWZkVqaGNmOG12WFJ2Tm1tVTVLOU02dUU0dktRUEdHemhxUzhibURydEo2VVlaSGc3N1dDWFVhNWJiRG9ETmlKdGpsQW8?oc=5",
+          "sub_tag": "🥊🥋 UFC・世界格闘技",
+          "sub_type": "frontier",
+          "headline": "レジェンド王者が井上尚弥と挑戦者の対戦を熱弁",
+          "points": [
+            "V13レジェンド王者がボクシングの井上尚弥と挑戦者“バム”の対戦について、挑戦者の動きの良さを絶賛した。",
+            "圧倒的な強さを誇る井上尚弥に対し、挑戦者がどれほどの脅威になるのか格闘技界で大きな注目を集めている。",
+            "ボクシングは高度な技術と一瞬の隙も許さない駆け引き、そしてKOを生む重いパンチが交錯する世界最高峰の打撃格闘技である。"
+          ],
+          "takeaway": "最強王者に挑む挑戦者のポテンシャルをレジェンドがどう評価しているかを知ることで、次戦への期待感が何倍にも膨らみます。",
+          "is_new": true
+        },
+        {
+          "title": "サンクスギビングNFL：1試合平均4,640万視聴者、新記録樹立",
+          "source": "DAZN",
+          "pub_date": "12/03 17:35",
+          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPZHloLXRiVXFTMjhTU213a3BwTXVtUUFwWkppZHBwakR2U0ZYSjVjMEtxN1NnODJNd0dDV0dRQUNyb0JoTWk3QTJ0MjZfX0xHSVFnUVlXdVFhWjRtejFra3ZXS1MzSzhfLTRPUkVkdXlrd3k5VUQ0bVRtX3JpeEpVRG1zSEJoZFJUdlZIYlRPQURENC01Wl9FYVI5WFV2ekZTajRJRUdvVEZmWHpMVjY4T3ZvdHdTekNPLTBGOElPazVmQTlqT0hiOWd3bzJRbGZjZVVybEQ5XzdObkstb2hYV2Jpd1BQREEzWHhBRElsYXZDNkNiMWpjc2ZteWxobmJWZ1plS2ZtU1JLemdXa3FfdHdsX0x2bTgxUG02Vlh0UHBsXzZxdEFxWE9mTUhOUkh5SHBj?oc=5",
+          "sub_tag": "🏈 NFL・米アメフト",
+          "sub_type": "frontier",
+          "headline": "サンクスギビングNFLが1試合平均4,640万人の新記録樹立",
+          "points": [
+            "サンクスギビングに行われたNFLの試合が、1試合平均4,640万人の視聴者数を記録し新記録を樹立した。",
+            "アメリカの国民的祝日である感謝祭の伝統的なスポーツイベントとして、圧倒的な視聴者数を集めることに成功した。",
+            "NFLは米国で圧倒的な人気を誇るアメリカンフットボールの最高峰リーグであり、頭脳戦と猛烈なぶつかり合いが融合した巨大エンターテインメントである。"
+          ],
+          "takeaway": "全米が熱狂する巨大イベントの圧倒的な視聴者数から、アメリカンフットボールが持つケタ違いのスケールとエンタメ性を実感できます。",
+          "is_new": true
+        },
+        {
+          "title": "【ドジャース】未契約のままロックアウト迎えたキケらＦＡ４選手の行方「他球団がためらう」大物とは…（東スポWEB）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/03 13:10",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51NFRPTTEzcHJKVVdMY0F4eGpfR1RnMGwtZlAzT0Z1YWhPQVdKWW4tOEJHOWgzQ0M1T1RnNERSeEQteXZZV2tFZWgzY09uTlN2M1JNSUd0dEFGS1lUXzFzSjVhSGdLMER2dHF5TDJ0WG42REFFT1lkd2RDU0s3clk?oc=5",
+          "sub_tag": "⚾ MLB・米野球",
+          "sub_type": "normal",
+          "headline": "ドジャースで未契約のままロックアウトを迎えたFA選手の動向",
+          "points": [
+            "ドジャースにおいてキケら未契約のままロックアウトを迎えたFA選手4人の去就に注目が集まっている。",
+            "他球団が獲得をためらう大物選手も含まれており、今後の移籍市場の動向に大きな影響を与える可能性がある。",
+            "MLBは世界中から超一流が集まるアメリカのプロ野球最高峰リーグであり、オフシーズンの補強や契約交渉もファンを熱狂させる。"
+          ],
+          "takeaway": "ロックアウトとFA選手の去就がチーム編成にどう影響するのか、メジャーリーグのストーブリーグならではの緊迫感を味わえます。",
+          "is_new": true
+        },
+        {
+          "title": "【FANCLUB】1/3（日）信州ブレイブウォリアーズ戦「キッズデー」開催のお知らせ",
+          "source": "神戸ストークス",
+          "pub_date": "12/03 12:52",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2aXlDc3k0Tjk3aElkX2tXOVd4UXNxOS1Nai1GQ0gwNVl1ZmRrWG01TWtSdlNmVnV0NVoxQkNWSGxJV1M2MkNna3padzB3SnFIay1sZw?oc=5",
+          "sub_tag": "🏀 NBA・米バスケ",
+          "sub_type": "normal",
+          "headline": "1月3日に信州戦で「キッズデー」開催を発表",
+          "points": [
+            "神戸ストークスは、1月3日の信州ブレイブウォリアーズ戦にて「キッズデー」を開催することを発表した。",
+            "ファンクラブ会員向けおよびファミリー層に向けた特別なイベントを通じて、会場の盛り上がりを演出する。",
+            "バスケットボールは攻守の切り替えが非常に早く、高さとスピードが融合したスリリングな展開が世界中で愛されているスポーツである。"
+          ],
+          "takeaway": "試合観戦だけでなくキッズ向けの企画が用意された特別な一日を、会場の一体感とともに家族みんなで楽しむことができます。",
+          "is_new": true
+        }
+      ]
+    }
+  }
+}

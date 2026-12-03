@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-03",
-  "total_days": 72,
+  "latest_date": "2026-12-04",
+  "total_days": 73,
   "dates": [
+    {
+      "date": "2026-12-04",
+      "updated_at": "12月04日 05:12",
+      "label": "12/4",
+      "summary_title": "中日は新体制の始動と社会貢献活動、NPBはFAや年間大賞が話題に"
+    },
     {
       "date": "2026-12-03",
       "updated_at": "12月03日 00:40",
