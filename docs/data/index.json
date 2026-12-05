@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-04",
-  "total_days": 73,
+  "latest_date": "2026-12-05",
+  "total_days": 74,
   "dates": [
+    {
+      "date": "2026-12-05",
+      "updated_at": "12月05日 10:53",
+      "label": "12/5",
+      "summary_title": "中日新体制の始動と新入団選手会見詳報"
+    },
     {
       "date": "2026-12-04",
       "updated_at": "12月04日 05:12",

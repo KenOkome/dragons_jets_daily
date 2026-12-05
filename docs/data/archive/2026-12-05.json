@@ -1,0 +1,434 @@
+{
+  "date": "2026-12-05",
+  "updated_at": "12月05日 10:53",
+  "categories": {
+    "dragons": {
+      "report": {
+        "analyzed_at": "12/05 10:52",
+        "title": "中日新体制の始動と新入団選手会見詳報",
+        "summary": "中日ドラゴンズは工藤新監督のもとで新入団選手発表やマラー投手の残留が決定し、異例の早期契約更改完了などチーム改革が加速中。NPB全体では球団の歴史資料展示やパ・リーグの話題など多方面で展開している。",
+        "key_players": "ドラ1宮原投手が早くも開幕ローテ入りを宣言。ドラ3前嶋捕手は背番号27で勝てる捕手を目指し、ドラ5西田投手は沢村賞獲得を目標に掲げるなど、新入団8選手のフレッシュな活躍に大きな期待が集まる。",
+        "outlook": "工藤監督の新体制による采配や選手育成の手腕にファンの注目が集まる。本拠地を見学したルーキーたちの成長や、マラー選手ら残留組との融合によるチームの変革と巻き返しに向けた戦いぶりに期待が高まる。"
+      },
+      "news": [
+        {
+          "title": "中日ドラフト3位・前嶋藍「同じ番号…何かのご縁」高校時代に谷繁元信さんが「面白い」と注目 背番号27で目指すは「勝てる捕手」",
+          "source": "中日新聞Web",
+          "pub_date": "12/04 22:46",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNd293bXdXcUVVM3JISG5STXZTWUpMZ05mSG5SSi0tM0c4TGlmQzR4a2QtNHU5TjkwZGJheEpUYTM0bEtDZWpOdHd6Y1JxTjdGMHBGUA?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "ドラ3前嶋が背番号27で勝てる捕手へ意欲",
+          "points": [
+            "中日のドラフト3位ルーキー・前嶋藍捕手が新入団会見に臨み、背番号27を背負うことへの決意を語った。",
+            "高校時代にはレジェンド捕手の谷繁元信さんから「面白い」と注目された高いポテンシャルを持つ。",
+            "球団のレジェンドも認めた才能を秘め、チームを勝利に導く「勝てる捕手」としての飛躍を目指す。"
+          ],
+          "takeaway": "名捕手・谷繁元信さんの眼鏡にかなった前嶋藍選手が、伝説の番号27を背負って正捕手争いにどう食い込むか非常に楽しみだ。",
+          "is_new": true
+        },
+        {
+          "title": "中日ドラフト5位・西田櫂吏、目標に堂々『沢村賞』！最速147キロ左腕が力強く宣言「冷静なんですけど熱い選手だと思っている」【新入団会見】：中日スポーツ・東京中日スポーツ",
+          "source": "中日新聞Web",
+          "pub_date": "12/04 21:43",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OVERwTnQxdUFFLTc3MTRLUTF2Q0YxWnRBRWRvT2Jhd1l4cGVzSzBZU0pkQ2dRRHBQWDdFS2x4ZTMzOUduSXVNcUdpa0k3U2kxdXpVUg?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "ドラ5西田がプロでの沢村賞獲得を堂々宣言",
+          "points": [
+            "中日のドラフト5位で最速147キロを誇る左腕・西田櫂吏が新入団会見でプロの目標として沢村賞を掲げた。",
+            "自身の性格について「冷静なんですけど熱い選手だと思っている」と分析し、闘志を前面に押し出す。",
+            "育成や下位指名からの下剋上を狙う左腕が、先発の最高栄誉である沢村賞をいかに目指すか注目される。"
+          ],
+          "takeaway": "最速147キロのキレ味鋭い投球スタイルと、内に秘めた熱い闘志を武器にプロの世界でどこまで駆け上がるか目が離せない。",
+          "is_new": true
+        },
+        {
+          "title": "中日ドラゴンズ新入団選手会見 工藤新監督は「同期」と歓迎 ドラ1宮原廉投手は開幕ローテ入り宣言（テレビ愛知）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/04 18:57",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4My12SDR0VGFKZjU2UTdoQWw2YVlZTGtPakNGeVlNYTNLNUpGNHBXcWhtTFNSNmpwdVRhYVZhYV9kdDNFRm9jb1VMdEVMREM1eW45MHBIdVFmY3JuNENuWmVNSWJ6N3pYWlJxMVpUYlMtb1IxZmhCYXk5ZG9LZDg?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "新入団会見でドラ1宮原が開幕ローテ入りを宣言",
+          "points": [
+            "中日の新入団選手会見が行われ、工藤新監督が自身と「同期」になる新米選手たちを笑顔で歓迎した。",
+            "ドラフト1位の宮原廉投手が会見の場で堂々と「開幕ローテ入り」を目標として力強く宣言した。",
+            "新体制となったドラゴンズで、若き才能たちが一軍の主謀者となるべく激しいサバイバルレースに挑む。"
+          ],
+          "takeaway": "工藤新監督の就任と共に新たなスタートを切った竜の若き戦士たちが、開幕一軍という最初の関門を突破できるか期待が高まる。",
+          "is_new": true
+        },
+        {
+          "title": "英智さんと吉見一起さんが美濃で講演 「優勝パレード見せたい」「ドラゴンズ100周年へ土壌づくりを」来季へ意気込み語る",
+          "source": "中日新聞Web",
+          "pub_date": "12/04 18:23",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEdFhOWGlnQkdWbkVQVnpXZDRKdXhfQkZxUWNBck0yVTd1RG01bEVydk9vUjVESHFnaHl2MmRIeklzLWZVN0RqWDZQSTlCOGcxTmprMw?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "英智氏と吉見氏が美濃でドラゴンズの未来を語る",
+          "points": [
+            "中日OBの英智さんと吉見一起さんが岐阜県美濃市でトークイベントを行い、来季への意気込みを語った。",
+            "ファンに「優勝パレードを見せたい」と熱い思いを明かし、悲願のリーグ制覇とチームの躍進を誓った。",
+            "球団創設100周年に向けた中長期的な土壌づくりについても言及し、組織全体の発展を見据えた。"
+          ],
+          "takeaway": "黄金期を支えたレジェンドOBたちの熱い言葉から、来季こそファンの待つ優勝パレードを実現させるという強い執念が伝わってくる。",
+          "is_new": true
+        },
+        {
+          "title": "セ・リーグ初代王者…「幻」のプロ野球球団、大阪で貴重な資料展示 田村駒が無料解放・限定2日間【概要】",
+          "source": "山陽新聞",
+          "pub_date": "12/05 02:17",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYjFZMlpUaEhBbV94NzluVWpEcWx3cWZzd1ItemRYX3k3WWtqQWk4VTdHYlNLNGV5eDdjZmtrUGlvLVVGYkwtaGNRaGFaQV9LVURXd19LLUNYR2txaXNGc2VrWE9kS3dmTlpOajR0YzlIeDB1VWE5UU5pdkQ5SVo3a1BwdTU?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "セ・リーグ初代王者「幻」の球団資料を大阪で展示",
+          "points": [
+            "セ・リーグの初代王者でありながら現在は存在しない「幻」のプロ野球球団に関する貴重な資料が公開された。",
+            "大阪の田村駒本社にて、限定2日間の日程で一般向けに無料解放されファンや歴史愛好家の注目を集めた。",
+            "黎明期の日本プロ野球史を今に伝える貴重なアーカイブを通じて、黎明期の知られざる熱狂の歴史に触れられる。"
+          ],
+          "takeaway": "現代のNPBにつながる歴史のロマンを感じさせる幻の球団資料は、日本のプロ野球ファンにとって見逃せないロマンあふれる企画だ。",
+          "is_new": true
+        },
+        {
+          "title": "【プロ野球】2027年パ・リーグ試合日程一覧 ソフトバンク球団初のリーグ4連覇へ ！ 楽天・甲斐拓也は開幕から古巣対決",
+          "source": "ライブドアニュース",
+          "pub_date": "12/04 17:30",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53eEUxczhzYnZRUC1Ga0R2N1FabkNQZHZzNVZHeGFDaWltZXZQR3c5VGxmZk8wTEQ5OE1iMTJFM0N5ZGNGUFRTT2Z0MWNEVU1JeUY2ODc0RHBCVGVJZHc?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "2027年パ・リーグ日程発表、ソフトバンク4連覇へ",
+          "points": [
+            "2027年シーズンのパ・リーグ試合日程一覧が発表され、各球団の熱い戦いのロードマップが明らかになった。",
+            "球団初のリーグ4連覇を目指す福岡ソフトバンクホークスの戦いや、移籍した楽天・甲斐拓也の古巣対決が注目される。",
+            "シーズン開幕直後からドラマチックなカードが組まれ、ペナントレースの行方から目が離せないスケジュールとなっている。"
+          ],
+          "takeaway": "球史に残る連覇に挑むソフトバンクと、新天地で古巣に牙をむく甲斐選手の開幕対決など、27年シーズンもパ・リーグは話題が満載だ。",
+          "is_new": true
+        }
+      ]
+    },
+    "jets": {
+      "report": {
+        "analyzed_at": "12/05 10:52",
+        "title": "千葉ジェッツがロースター再編とU18初優勝、Bリーグ新体制へ前進",
+        "summary": "千葉ジェッツはネイト・ウィリアムズとの契約解除とジョナサン・ウィリアムズの新規契約を発表しロースターを刷新。またU18初優勝やBリーグドラフト1位指名権獲得など明るい話題が続き、日本代表もW杯出場を決めた。",
+        "key_players": "新規加入のジョナサン・ウィリアムズ選手や、U18でMVPを獲得し今後の飛躍が期待される深水虎太郎選手、W杯出場決定後にチームの成長を実感した渡邊雄太選手の動向に注目が集まっている。",
+        "outlook": "12月5日の茨城ロボッツ戦に向け、船橋アリーナへのアクセスやマナーに関する注意喚起が行われている。南船橋装飾プロジェクト等も含め、ファンと一体になったクラブの更なる盛り上がりに期待が高まる。"
+      },
+      "news": [
+        {
+          "title": "2026-27シーズン 新規契約選手のお知らせ（ジョナサン・ウィリアムズ選手）",
+          "source": "千葉ジェッツ",
+          "pub_date": "12/05 09:23",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LdWtlVjZoR3pVQlhLSWgtbmdZSk1FdnpUbHJCU0F0S1F1bEcxOHNGM25IX3RtcTZZQWF2UjBQY0pxWHpiQVk0aGlaMERQU0dLUzN3?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "ジョナサン・ウィリアムズ選手との新規契約を発表",
+          "points": [
+            "千葉ジェッツが2026-27シーズンに向けた新たな戦力として、ジョナサン・ウィリアムズ選手の加入を発表しました。",
+            "数年先を見据えたロスター構築の一環であり、チームのさらなる強化に向けた重要な補強となります。",
+            "世界最高峰のリーグを目指すBリーグにおいて、長期的なビジョンを描くクラブの戦略的な動きが注目されます。"
+          ],
+          "takeaway": "数シーズン先を見据えてクラブがどのようにチームを構築していくのか、中長期的な編成の妙を楽しめるポイントです。",
+          "is_new": true
+        },
+        {
+          "title": "「ご遠慮ください」開場“1時間以上前”から…プロバスケ試合前に見られた光景に千葉ジェッツが注意喚起",
+          "source": "TRILL",
+          "pub_date": "12/05 02:05",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CXzU3QjFlNFdJS1hUbC1JUHdORFhHVTlGazlidGx4ZEVaWXBQMml5Q2xPQm5RZ2h1WTNZUUozYzFJSEpnZy1rZEdMRHMyWWs?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "開場1時間以上前の待機についてクラブが注意喚起",
+          "points": [
+            "千葉ジェッツの試合会場において、開場時間の1時間以上前からファンの待機が見られる状況が発生しました。",
+            "安全な運営や近隣への配慮から、クラブ公式がファンに向けて早期の来場を控えるよう異例の注意喚起を行いました。",
+            "熱狂的なファンを抱える人気クラブならではの課題であり、観戦マナーの共有がチームを支える上で重要になります。"
+          ],
+          "takeaway": "熱いブースターの存在がチームのエネルギー源である一方、みんなが安全に楽しむためのマナーやルールを守る大切さを再認識させられます。",
+          "is_new": true
+        },
+        {
+          "title": "千葉ジェッツ「南船橋装飾プロジェクト」バスケの街に熱狂を共につくりたい",
+          "source": "CAMPFIRE (キャンプファイヤー)",
+          "pub_date": "12/05 01:44",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYMDR2SW80dzM0eDI1VmJ6NzRLVnBiN3ZVM3RzOEl0MmQ1RFhKWnpVSEFHU2hLR0kxTlIzZGxOOVNIZUJneW5ucEZZSWdwenZlQzZv?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "南船橋装飾プロジェクトのクラウドファンディング開始",
+          "points": [
+            "千葉ジェッツがホームタウンである南船橋エリアをバスケ一色に染める装飾プロジェクトを立ち上げました。",
+            "CAMPFIREを通じてファンと共に街の熱狂を作り上げるため、クラウドファンディング形式で支援を募っています。",
+            "クラブと地域社会、そしてファンが一体となってホームタウンを盛り上げる地域密着型の素晴らしい試みです。"
+          ],
+          "takeaway": "アリーナだけでなく街全体がチームの色に染まっていく過程を、ファンも当事者として一緒に作り上げられるワクワク感があります。",
+          "is_new": true
+        },
+        {
+          "title": "千葉ジェッツが平均22.3得点のネイト・ウィリアムズとの契約を双方合意で解除「僕に与えてくれた時間と機会に心から感謝しています」",
+          "source": "www.bleague.jp",
+          "pub_date": "12/04 17:22",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GTmhUUTVwUUJzSGZQY2NjTHQwbk5qZVBYNENJMDVXX2VkcW9fcWpKV1pKamt1c3JqWmxfLUxjbHJERzFFMnYtY3I0YzhDVzk3SVJJOUVmZk5zN3VaY3ZR?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "平均22.3得点のネイト・ウィリアムズが双方合意で退団",
+          "points": [
+            "千葉ジェッツで平均22.3得点を記録していたネイト・ウィリアムズ選手との選手契約を双方合意のもとで解除しました。",
+            "主力として活躍していた選手の突然の退団であり、チームの得点源に大きな変化が生じることになります。",
+            "シーズン途中のロスター変更がチームケミストリーや今後の戦術にどのような影響を与えるのかが注目されます。"
+          ],
+          "takeaway": "エース級の選手が抜けた穴をチーム全体でどう埋めていくのか、指揮官の采配と他の選手の覚醒に大きな期待がかかります。",
+          "is_new": true
+        },
+        {
+          "title": "奈良が髙木拓海との契約発表…選手の負傷離脱が相次ぐなか加入「明日も頑張ろうとポジティブになれるプレーを」",
+          "source": "www.bleague.jp",
+          "pub_date": "12/04 19:19",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qelZZNEZqZm8wcHpQWVJhYnF4VzN3SFg3NGNOcUF2blFNUjNYUDZ5Mm40Y2JuNDI2WC1aVy1MbEdraEZmLU83TGlra3pOODljR3hpZWxMNTljSEx2eDRhZkY2Yw?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "奈良が負傷者続出の中で髙木拓海との契約を発表",
+          "points": [
+            "選手のエース級や主力に負傷離脱が相次ぐ苦しい状況の中、バンビシャス奈良が髙木拓海選手の加入を発表しました。",
+            "チームの危機を救う即戦力として期待されており、選手本人の前向きなコメントも発表されています。",
+            "けが人が続出する過密なシーズンにおいて、ピンチをチャンスに変えるベンチメンバーの底力が試される局面です。"
+          ],
+          "takeaway": "困難なチーム状況を救うために緊急加入した選手が、いかにしてコート上でエネルギーを爆発させるのかが見どころです。",
+          "is_new": true
+        },
+        {
+          "title": "広島ドラゴンフライズのりそなグループ B.LEAGUE 2026-27シーズンのクリスタルパートナーとして「西日本旅客鉄道株式会社」様が決定いたしましたので、お知らせいたします。",
+          "source": "広島ドラゴンフライズ",
+          "pub_date": "12/04 17:12",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxQkphdVZSWUFPNVJqR1ZaT1d6OWpjVGVhNmFyQ0xKX2VxcEIyaml2T2xyejBPQnQ2a2g2aDBWTlBhSjZKbi1UMGctUldzV3YxMTVuQnhBMFNWNWxkS0htRHBuVQ?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "広島がJR西日本と2026-27シーズンのパートナー契約締結",
+          "points": [
+            "広島ドラゴンフライズが、りそなグループ B.LEAGUE 2026-27シーズンのクリスタルパートナーとしてJR西日本が決定したと発表しました。",
+            "地元を代表する巨大インフラ企業との強力なタッグにより、クラブの経営基盤強化と地域活性化が期待されます。",
+            "Bリーグの各クラブが地域社会や大手企業と深く結びつき、持続可能な成長モデルを構築している好例です。"
+          ],
+          "takeaway": "スポーツチームと地元企業が手を取り合い、地域全体を交通やエンタメの力で盛り上げていく壮大なプロジェクトの側面を楽しめます。",
+          "is_new": true
+        }
+      ]
+    },
+    "motorsport": {
+      "report": {
+        "analyzed_at": "12/05 10:52",
+        "title": "F1アブダビGP最終戦が開幕、MotoGPは2027年改革へ",
+        "summary": "F1は最終戦アブダビGPに向けたフリー走行が進行中。カタールGPでのメルセデスの速さやコースへの議論も話題に。MotoGPはアプリリアの二冠や全11チームによるバレンシア会議など、2027年以降を見据えた動きが加速している。",
+        "key_players": "F1ではミディアムで最速を記録したフェルスタッペンやFP1で5番手の岩佐、カタールで圧倒したメルセデス勢が注目を集める。MotoGPではアプリリアを勝利に導いたラウル・フェルナンデスや、ホンダHRC折原GMの2026年へ向けた発言が際立つ。",
+        "outlook": "F1のシーズン最終戦アブダビGPにおけるマクラーレンとレッドブルの3位争いや、ホンダのPU設定最適化の結果が最大の焦点。また、F3参戦継続が決まった加藤大翔ら若手の将来の活躍や、MotoGPの次なる技術・運営改革にも注目が集まる。"
+      },
+      "news": [
+        {
+          "title": "ホンダF1「4人のドライバーが集めたデータを活用し、PU設定の最適化を進める」前戦発生したバッテリー問題のテストも実施",
+          "source": "autosport web",
+          "pub_date": "12/05 07:57",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBJSkpZRWRLSF9adFh0aEd2UFVmQTI4TXluWFdkZThlMU8wdERTYmV3WTJZcGJzcHphWGhELXpUOVZvYWtSZ1VF?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "ホンダが4名のデータを駆使しPU設定の最適化へ",
+          "points": [
+            "ホンダF1は4人のドライバーから収集した膨大な走行データを活用し、パワーユニット設定の最適化を進めている。",
+            "前戦で発生したバッテリー関連のトラブルに対するテストも入念に実施され、マシンの信頼性向上を図っている。",
+            "F1における最高峰のパワーユニット開発では、複数台から得られる実走データの解析精度が勝敗の大きな鍵を握る。"
+          ],
+          "takeaway": "複数ドライバーの協調でトラブルを克服し、極限のパワーを引き出すホンダの技術的なアプローチに注目です。",
+          "is_new": true
+        },
+        {
+          "title": "【タイム結果】2026年F1第23戦アブダビGP フリー走行2回目",
+          "source": "autosport web",
+          "pub_date": "12/04 23:01",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JOGFZSjMwbF94Q2wtZGJZNE9lZnpMWGpnai1GbFZNRDNVOUdtOWlkYUQ0VklZT2QxbWZPS3ctd1JHM283dFhN?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "アブダビGPフリー走行2回目のタイム結果が判明",
+          "points": [
+            "2026年F1シーズンの第23戦となるアブダビGPにおいて、フリー走行2回目のセッションが実施された。",
+            "週末の決勝レースや予選に向けた各チームのセットアップ確認と、コースコンディションの把握が進められている。",
+            "F1の週末は金曜のフリー走行から各チームが微調整を重ね、僅かコンマ数秒を削る熾烈な戦いが繰り広げられる。"
+          ],
+          "takeaway": "シーズン終盤戦の最終決戦に向け、各車の仕上がり具合とタイム差の行方を占う重要なセッションです。",
+          "is_new": true
+        },
+        {
+          "title": "ミディアムタイヤのフェルスタッペンが最速、岩佐が0.3秒差で5番手に。フェラーリ勢が続く／F1アブダビGP FP1",
+          "source": "autosport web",
+          "pub_date": "12/04 19:42",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1DZGJvSEFpak5qUTBHT0lxTXRDLS1DZlJCa2s1bmRRV3ZJdzAwOURNLVZMZU5rS2hVVHJseEpPZmVpNFVKcFlz?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "フェルスタッペンがFP1最速、岩佐歩夢が5番手",
+          "points": [
+            "F1アブダビGPのフリー走行1回目で、ミディアムタイヤを履いたフェルスタッペンがトップタイムを記録した。",
+            "日本人ドライバーの岩佐歩夢がトップからわずか0.3秒差の5番手につけ、フェラーリ勢がこれに続いた。",
+            "世界最高峰のF1において、若手や代役ドライバーが限られた走行時間でトップ争いに食い込む適応力は圧巻である。"
+          ],
+          "takeaway": "世界のトップドライバーたちと互角に渡り合う日本人ドライバーの躍動と、シーズン最終戦の緊迫感を楽しめます。",
+          "is_new": true
+        },
+        {
+          "title": "無料配信～フランコ・モルビデリのベストレース厳選３戦",
+          "source": "www.motogp.com",
+          "pub_date": "12/04 18:31",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV055RFZFdG5ibnJwZFdzcDNZbFBPcWg3MDFtWWJMZ096TFI0VHczZlJTMEo5YXBjU2JMaEdldGRFYmJOdGotWWxtclJRMTZxZ2t2NzBBNzJydDhzODh3T29Bb0tuajQ4V0V0UUNyZjJxbnNzNjFBeG80bGl4cDlTMVlGRUQ1alg3SzBJVzkyVGFUWmI1SGpyN0Fxcw?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "MotoGPモルビデリのベストレース3戦を無料配信",
+          "points": [
+            "MotoGP公式にて、トップライダーであるフランコ・モルビデリの厳選されたベストレース3戦の無料配信が開始された。",
+            "最高峰二輪ロードレースの歴史に残る名勝負や、モルビデリの卓越した走りの軌跡を振り返る内容となっている。",
+            "MotoGPは時速350km超でバイクをバンク角60度以上倒してコーナーを駆け抜ける、世界中のモータースポーツファンを熱狂させる競技である。"
+          ],
+          "takeaway": "最高峰ライダーの魂を揺さぶる名バトルをご自宅で手軽に堪能できる、ファン必見の特別コンテンツです。",
+          "is_new": true
+        },
+        {
+          "title": "キャデラックF1代表、参戦1年足らずでの株式売却説を巡りウォルフ代表に反論「単なる余計な雑音」 2027年型マシンの開発に影響なし（TopNews）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/04 17:24",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aNzlhQ2ZaWlpLQ3VHLXJPaXUwcl9tTURUWUNwNlplRW91SEYzUXVra0Z3d3A0ckN1NzN1WWhzMjhYV1ZuWkE5SVpfR20tc3ZOSFMyM1hxRjhEcVdnOVg2clBINTRsT2pyMHhFal9CT0RSYUZSS1R0V0ZXMm5TT3M?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "キャデラック代表が株式売却説の雑音を一蹴",
+          "points": [
+            "キャデラックF1の代表が、参戦1年未満での株式売却を巡る噂に対し、ライバルチームのトト・ウォルフ代表に反論した。",
+            "この噂は単なる余計な雑音に過ぎず、2027年型マシンの開発スケジュールには一切影響がないと明言している。",
+            "新参戦チームに対する周囲の政治的な揺さぶりや情報戦も、F1という巨大ビジネスの裏側における一大エンターテインメントである。"
+          ],
+          "takeaway": "トラック外でも繰り広げられるチーム代表同士の心理戦と、新規F1プロジェクトの行方から目が離せません。",
+          "is_new": true
+        },
+        {
+          "title": "2026年は高速燃焼のアイデアを採用した“最適解”への過渡期「来年の目標到達を目指す」／ホンダHRC折原GMインタビュー",
+          "source": "autosport web",
+          "pub_date": "12/04 17:00",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBWTEtKSmxWbVVidldTMkd1UXhXTWRCQ24yTlZjeWJMTERtM0ZKa0owOU00UGNTOEM2eDNxNHlyNjZmWFZNenA0?oc=5",
+          "sub_tag": "🏍️ MotoGP",
+          "sub_type": "normal",
+          "headline": "ホンダHRC折原GMが語る2026年向けPUの展望",
+          "points": [
+            "ホンダHRCの折原GMがインタビューに応じ、2026年は高速燃焼のアイデアを採用した最適解への過渡期であると語った。",
+            "来年の目標到達に向けた技術的な方向性と、次世代パワーユニット開発における現在の進捗状況が明かされている。",
+            "モータースポーツの最高峰であるF1では、環境規制の変化を見据えた革新的な内燃機関と電動化の融合技術が勝敗を分ける。"
+          ],
+          "takeaway": "レギュレーション大改定に向け、ホンダが技術の限界に挑み続けるエンジニアリングの最前線を垣間見ることができます。",
+          "is_new": true
+        }
+      ]
+    },
+    "world": {
+      "report": {
+        "analyzed_at": "12/05 10:53",
+        "title": "NBAやボクシング、アジアの熱狂など多様な競技の激闘を総括",
+        "summary": "直近1週間はNBAでクレイ・トンプソンが歴代3位の3ポイント成功数を記録したほか、ボクシングの井上尚弥を巡る動向や米男子ゴルフで松山英樹が上位争いを見せるなど、国内外の多様な競技で熱戦が展開されました。",
+        "key_players": "NBAで3ポイント歴代3位に浮上したクレイ・トンプソン、アイアンと小技で首位と4打差5位につける松山英樹、さらにファイトマネーや対戦を巡る議論が注目されるボクシングの井上尚弥や“バム”らが話題を集めました。",
+        "outlook": "今後は2027年ツールでの新賞典創設や、アジア各地で続くカバディやハンドボール、スヌーカーなどの地域熱狂競技、そしてロス五輪を見据えるラクロスなど、多様なスポーツの更なる展開と選手たちの活躍から目が離せません。"
+      },
+      "news": [
+        {
+          "title": "ビリヤード＆スヌーカー生中継：男子スリークッションキャロム決勝 - 11月30日午前10時 | 2026年全国スポーツ大会",
+          "source": "Vietnam.vn",
+          "pub_date": "11/30 12:20",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa3hTd2g0UVB6elVVM1dCQk9aTWFMaVgwSjNjN0M4WTl5cF80cjBIbTZwbmU0ZURTVGh2ZnAwcVozMUJ5OHNpcnBrMVVHcjExeml1bjJvX1RSOFNOcFlFazIyanN6bm95RHpsM1U3Q3pXR0c2T3ROdFFpNlAwVVNlaWN3OV9EeEQ3YTdfQ0QtTG8weHVjTkJDS3JYNURjbTdjV2NMWE9ydDFiTjFibGF0blpmY3J2MnFFX1pGdlRhNzMwM09xSnc?oc=5",
+          "sub_tag": "🌏 地域熱狂：スヌーカー(英・中国)",
+          "sub_type": "unique",
+          "headline": "2026年全国スポーツ大会でスヌーカー等を中継",
+          "points": [
+            "ベトナムで開催された全国スポーツ大会において、男子スリークッションキャロムなどの決勝戦が生中継された。",
+            "英国や中国などで絶大なテレビ視聴率を誇るスヌーカーは、通常の約2倍巨大な台でミリ単位の精密ショットを競う頭脳ビリヤードである。",
+            "ポケットのない特殊な台で行われるキャロム競技なども含め、高い技術と戦術眼が要求される精密なキューイングスポーツとして熱狂的な支持を集めている。"
+          ],
+          "takeaway": "巨大なテーブルの上で計算し尽くされたミリ単位のショットが生み出す緊張感と、トッププロたちの卓越した頭脳戦を堪能できる。",
+          "is_new": false
+        },
+        {
+          "title": "井上尚弥戦のファイトマネーに難色のバム、「理解できない」...元世界2階級制覇王者は「逃げ回るのはやめろ」と忠告 - J",
+          "source": "J-CAST ニュース",
+          "pub_date": "12/04 17:00",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04dTFaNTdMUFVhWThUbzctWTBOOGt5ODctWndsQnhwWFBQbkdiT3pLZ0U4UzhlNE5SU2FReXRVV3N5azV6WXhxdUdSSUh0UVZCalFUT0lXWllOalE4V1Nz?oc=5",
+          "sub_tag": "🥊🥋 UFC・世界格闘技",
+          "sub_type": "frontier",
+          "headline": "井上尚弥戦の報酬に難色を示すバムへ元王者が忠告",
+          "points": [
+            "井上尚弥との対戦に向けたファイトマネーに難色を示す「バム」に対し、元世界2階級制覇王者が理解できないと苦言を呈した。",
+            "さらに、その元王者はバムに対して「逃げ回るのはやめろ」と公開で強い忠告を与えている。",
+            "ボクシング界最高峰のカード実現に向け、報酬面や対戦を巡る駆け引きが大きな注目を集めている。"
+          ],
+          "takeaway": "ボクシング界の最強王者への挑戦を巡る報酬交渉や周囲の熱い意見の対立が、ビッグマッチ実現への期待感をさらに高めている。",
+          "is_new": true
+        },
+        {
+          "title": "2027年ツールから毎日表彰！「ベストフレンチライダー・トロフィー」新設 フレンチライダーの大会制覇へ",
+          "source": "FUNQ",
+          "pub_date": "12/04 20:52",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIeEdZOE1sd2RUZ2ZqS1NzZTZvb2N0MW5hcEU2NVZacFJSU2JhN0MwVHNLeUFRQWlJcWdRaE5iTWQ5MzVzYUlNR0NtT2tUTHZGNTdVWjVWd09CNEhSN2c?oc=5",
+          "sub_tag": "⛸️🚴 氷雪・自転車・卓球",
+          "sub_type": "frontier",
+          "headline": "2027年ツールから毎日表彰する新トロフィー新設",
+          "points": [
+            "2027年のツール・ド・フランスから、毎日最も健闘したフランス人ライダーを表彰する新トロフィーが新設される。",
+            "地元フランスのライダーたちの大会制覇やステージでの活躍をさらに後押しする狙いがある。",
+            "世界最高峰の自転車ロードレースにおいて、母国の英雄誕生を期待するファンやチームのモチベーション向上につながる。"
+          ],
+          "takeaway": "過酷なフランス一周レースにおいて毎日繰り広げられる母国ライダーたちのプライドをかけた熱い走りと新たな表彰制度の行方に注目。",
+          "is_new": true
+        },
+        {
+          "title": "ある意味通常運転？ 松山英樹、ドライバー不調でも「アイアン1位・小技2位」で首位と4打差5位【米男子ゴルフ】",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/05 09:54",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vY3pLUnAydUgzeG9DTnRlWkZuOHpVYzhWX2JCQzZOT2h1ZUF3dWJTRnVSYTdGSDZCUGNLdFZRZnZzQ082ekFtazdRVERfNlNSQ1FpMHA0U1U5ZHRmQm00MG81WjI4azg0ZnhxUmNTZVRnSHFLQ2hMdFZ1QUhPNEU?oc=5",
+          "sub_tag": "🎾⛳ 世界テニス・ゴルフ",
+          "sub_type": "frontier",
+          "headline": "松山英樹がドライバー不調もアイアンと小技で5位発進",
+          "points": [
+            "米男子ゴルフにおいて、松山英樹はドライバーに不調を抱えながらもアイアンショットで1位、小技で2位をマークした。",
+            "その結果、首位と4打差の好位置につける5位発進を果たし、実力の高さを示した。",
+            "ショットの精度や卓越したリカバリー能力という持ち味を最大限に発揮し、上位争いを展開している。"
+          ],
+          "takeaway": "ショットの調子が万全でなくとも抜群の小技とアイアンでスコアをまとめる、トッププロとしての引き出しの多さと精神力の強さを実感できる。",
+          "is_new": true
+        },
+        {
+          "title": "【MLB】佐藤輝明、森下よ虎を背負え「常に絶対、結果はチェック」シカゴから見てるぞ（1/2ページ）",
+          "source": "サンスポ",
+          "pub_date": "12/05 05:00",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMTlncm44N25QLWYtOVp4NHNVZ2syeE0yMW80VWJvNXJRTHZLd1ZJU1Y2QXJkbXVFeDNUdGlCSW9zUjFSZzhQQnNmbmJEeWZ1TjZ3QUtZX01ITkQwdWRUYVpMM01ScTlEQW9NM3RlZ1hYTG1RWEt2Mk54RkFRQldzNC1ncXpTUUlNcWxyTVJqMENOUQ?oc=5",
+          "sub_tag": "⚾ MLB・米野球",
+          "sub_type": "normal",
+          "headline": "シカゴから佐藤輝明と森下へエールが送られる",
+          "points": [
+            "シカゴの地から、佐藤輝明と森下に対して阪神タイガースを背負って立つ活躍を期待するメッセージが送られた。",
+            "「常に絶対、結果はチェックしている」と、遠く離れた米国からも古巣や後輩たちの動向を気にかけている。",
+            "日米の野球界を繋ぐ熱い絆や、タイガースの主軸打者たちにかかる大きな期待が表現されている。"
+          ],
+          "takeaway": "海を越えた場所からでも母国のチームや選手たちの活躍を熱心に見守る、プロ野球選手たちの深い郷土愛と絆を感じられる。",
+          "is_new": true
+        },
+        {
+          "title": "【NBA】クレイ・トンプソンがレイ・アレン超えの通算2,974本、NBA歴代3ポイント成功数で3位に浮上「今夜のことは一生忘れない」",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/05 10:15",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ha3VRcjV5czNuNkdwTEE4TFMyeXoyUE1oVF81eWEtUzNaQlZNSkVGUm1xVzdvcEgzX1JUNVJRWG54Qy1YZ1c4Q3VGTE5uTGNNVDJOVXZNejdScjM4Y3NvYzBqaGFaYUR1dW9QaEhvOUI2d2tkUjdUNlpMRERmdlk?oc=5",
+          "sub_tag": "🏀 NBA・米バスケ",
+          "sub_type": "normal",
+          "headline": "クレイ・トンプソンがNBA歴代3位の成功数に浮上",
+          "points": [
+            "クレイ・トンプソンが通算2,974本の3ポイントシュートを成功させ、レイ・アレンを超えてNBA歴代3位に浮上した。",
+            "偉大な記録を達成したトンプソンは「今夜のことは一生忘れない」と喜びと感動を語っている。",
+            "長年リーグを代表するシューターとして君臨してきた彼のシュート技術と勝負強さが改めて証明された歴史的瞬間となった。"
+          ],
+          "takeaway": "正確無比なシュートで数々の名勝負を演じてきた名手が、レジェンドの背中を超えて新たな歴史を刻んだ感動的な瞬間を目撃できる。",
+          "is_new": true
+        }
+      ]
+    }
+  }
+}
