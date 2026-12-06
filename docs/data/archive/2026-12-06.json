@@ -1,0 +1,434 @@
+{
+  "date": "2026-12-06",
+  "updated_at": "12月06日 10:00",
+  "categories": {
+    "dragons": {
+      "report": {
+        "analyzed_at": "12/06 09:59",
+        "title": "中日新スローガン「変革」決定と新入団会見の総括",
+        "summary": "中日は来季スローガンが「変革」に決定し、工藤新体制のもとでの長期低迷脱却へ向けた動きが本格化している。新入団選手会見や本拠地見学が行われ、マラー投手の残留も決まった。また、他球団ではヤクルトが新外国人を獲得するなどストーブリーグも進行中だ。",
+        "key_players": "ドラ1宮原投手の開幕ローテ入り宣言や、ドラ5西田選手の沢村賞目標など新人が意気込みを語る。西田選手は工藤監督の著書を持参すると宣言し話題に。また、マラー投手の残留決定もチームの戦力維持において大きな明るい材料となっている。",
+        "outlook": "工藤新監督の就任や新スローガン「変革」のもと、チームがどのように変わっていくのかが最大の注目ポイント。新人選手たちの早期台頭や、契約更改の舞台裏で見せた最新鋭打撃マシンの導入など、チーム改革の成果が春季キャンプやオープン戦でどう表れるか期待がかかる。"
+      },
+      "news": [
+        {
+          "title": "中日ドラゴンズの来季スローガンは「変革」に決定 長期低迷からの脱却を目指して",
+          "source": "中日新聞Web",
+          "pub_date": "12/06 05:00",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBRDk4QVFoX0Z3NG41TGo2eGV4NVEzQ2Y1M0pnNzBZM01nVzNyYVlxS1dhU29EaDJvV1pGcGJUYW5QQ2tPVmxJaWUwUjBHRGxqUlk2Tw?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "来季スローガンは「変革」に決定",
+          "points": [
+            "中日ドラゴンズの来季チームスローガンが「変革」に正式決定した。",
+            "長年にわたるチームの低迷期からの完全な脱却を果たす強い決意が込められている。",
+            "新体制のもと、どのような意識改革や戦術の変更がおこなわれるのか注目が集まる。"
+          ],
+          "takeaway": "長年続く低迷を断ち切り、強いドラゴンズを取り戻すための新体制の第一歩を見逃せません。",
+          "is_new": true
+        },
+        {
+          "title": "【写真・画像】中日ドラゴンズ・工藤公康新監督の長男で朝ドラ出演中の工藤阿須加、最新ショットに反響「痩せた！」「どことなく監督が…」 2枚目",
+          "source": "ABEMA TIMES",
+          "pub_date": "12/05 23:00",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBidVB0QWd1QjlsS2ZtcjJNU2xuYUFfZ3hoYkNZNDA3VHhBbEhLTzRYRXk1c1oxRUxaRThGZXd3dG5aQURZNUR0WXljRXE4R2ZqRVI3R1RBSGxNSjEybS1PSg?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "工藤新監督の長男の最新ショットに反響",
+          "points": [
+            "中日ドラゴンズの工藤公康新監督の長男で俳優の工藤阿須加が最新ショットを公開した。",
+            "朝ドラ出演中の姿や少し痩せた様子がネット上で大きな話題となり、多くの反響を呼んでいる。",
+            "「どことなく監督に似てきた」といった声も上がるなど、親子としての共通点も注目されている。"
+          ],
+          "takeaway": "監督就任で話題沸騰の工藤家ですが、多方面で活躍する家族のニュースからも目が離せません。",
+          "is_new": true
+        },
+        {
+          "title": "中日ドラフト5位・西田櫂吏は読書好き！工藤監督の著書2冊を入寮持参へ「厚かましいですけど、サインをもらいます」と宣言し会場の笑い誘う：中日スポーツ・東京中日スポーツ",
+          "source": "中日新聞Web",
+          "pub_date": "12/05 22:12",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MSmx0d0ZzY1g5U2dZWnVLSFdaNy0zS2prbGRpSTFpVWRMX0tZYVZnUVhBZ3RlU1dWOUFHYUllOTR4UVhYMXhQMW5OdE1KTkROZHVzcw?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "ドラ5西田が工藤監督の著書を持参宣言",
+          "points": [
+            "中日ドラゴンズのドラフト5位ルーキー・西田櫂吏選手が入寮時に工藤監督の著書2冊を持参すると明かした。",
+            "「厚かましいですけど、サインをもらいます」とユーモアを交えて宣言し、周囲の笑いを誘った。",
+            "読書好きという意外な一面を見せたルーキーが、プロの舞台でどのように成長していくか期待される。"
+          ],
+          "takeaway": "新人選手のお茶目な一面と、指揮官の著書を通じて始まる両者のコミュニケーションに温かい視線が集まります。",
+          "is_new": true
+        },
+        {
+          "title": "「結果を残すため、まずは名古屋で環境に慣れる」 中日ドラゴンズ新入団選手、ファン600人に決意表明",
+          "source": "中日新聞Web",
+          "pub_date": "12/05 20:15",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ad0JpaGo5OE45WTF2cWNLNXpxN21kdk1GUzlKLTlwYzFTckRfRHZBV2lyZTdUZXR1SERaMklrU2lWNF8xOFN6WVVnQ2xpSW1uTENTdg?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "中日新入団選手がファン600人に決意表明",
+          "points": [
+            "中日ドラゴンズの新入団選手たちがファン約600人の前で力強い決意表明をおこなった。",
+            "選手たちは「結果を残すため、まずは名古屋の環境にしっかりと慣れる」と意気込みを語った。",
+            "これからのチームを背負って立つ若き才能たちの初々しい姿に、ファンからの大きな期待が寄せられている。"
+          ],
+          "takeaway": "新たな竜の戦士たちがファンの前で見せた第一歩。ここから始まる彼らのプロ生活を全力で応援したくなります。",
+          "is_new": true
+        },
+        {
+          "title": "ヤクルト、前ツインズのアクトンを獲得「セ・リーグ制覇と日本一を目指して全力を尽くします」 (2026年12月5日掲載)",
+          "source": "ライブドアニュース",
+          "pub_date": "12/05 17:31",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FamZERjBRN2ZzTl9CLXRkS25Fbi0yV252MjRyaG10Y0pocUNkMG0tSzRhclRMTUhZdGxVYU9vbkV4TFZJM1RIYWhJR3ktc0R1QndfWGVEX3lxbXF0T2c?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "ヤクルトが前ツインズのアクトンを獲得",
+          "points": [
+            "東京ヤクルトスワローズが、前ミネソタ・ツインズのアクトン選手を獲得したことを発表した。",
+            "選手本人は「セ・リーグ制覇と日本一を目指して全力を尽くします」と力強い意気込みを語っている。",
+            "メジャー経験もある実力派の加入により、来季のペナントレースにおける戦力図に大きな影響を与えそうだ。"
+          ],
+          "takeaway": "新戦力の補強によってチームがどう生まれ変わるのか、セ・リーグの覇権争いを占う上で見逃せない補強です。",
+          "is_new": true
+        },
+        {
+          "title": "セ・リーグ初代王者…「幻」のプロ野球球団、大阪で貴重な資料展示 田村駒が無料解放・限定2日間【概要】",
+          "source": "山陽新聞",
+          "pub_date": "12/05 02:17",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0c2E5dTZUaDU3S1RwTG9DeWtQLTR6TXJhZWpQLS1ldUljaTJlTlJYNkZHTjVDcmVKeDNwd1NDc3BLbW54TWFzOHlzaVdxWFI1RDFIMENmaWhyWThBN3o4Z0pIRQ?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "「幻」のプロ野球球団の資料が大阪で公開",
+          "points": [
+            "かつてセ・リーグ初代王者とも言われる「幻」のプロ野球球団に関する貴重な資料が大阪で展示された。",
+            "田村駒が主催し、限定2日間のみ無料解放される形でファンや歴史ファンの注目を集めた。",
+            "日本のプロ野球黎明期の知られざる歴史やドラマを今に伝える貴重な文化的イベントとなっている。"
+          ],
+          "takeaway": "現代のプロ野球へとつながる歴史のロマンを感じさせ、野球ファンなら一度は見ておきたい貴重な資料の数々です。",
+          "is_new": false
+        }
+      ]
+    },
+    "jets": {
+      "report": {
+        "analyzed_at": "12/06 09:59",
+        "title": "千葉J・ランドルフがBプレミア最多53得点！U18初優勝も達成",
+        "summary": "直近1週間、千葉ジェッツは茨城戦でブランドン・ランドルフがBプレミア史上最多かつ旧B1記録を塗り替える53得点の大爆発でチームを牽引。さらにジョナサン・ウィリアムズ選手の新規契約発表や、U18チームの初優勝など明るいニュースが続いた。",
+        "key_players": "歴史的大爆発で53得点をマークしチームを上昇気流に乗せたブランドン・ランドルフの圧倒的な得点力が最大のハイライト。また、新規加入のジョナサン・ウィリアムズ選手や、U18チャンピオンシップでMVPに輝いた深水虎太郎選手の今後の活躍も非常に楽しみである。",
+        "outlook": "船橋アリーナでの茨城ロボッツ戦を戦う中、アクセス情報の周知やマナーに関する注意喚起も行われた。今後は新戦力の融合や、Bプレミアを席巻する圧倒的なオフェンス力を維持し、さらなる連勝街道を突き進むことができるかに注目が集まる。"
+      },
+      "news": [
+        {
+          "title": "【試合情報】12/5 千葉ジェッツvs.茨城ロボッツ [Resona Group B.LEAGUE 2026-27 SEASON]",
+          "source": "千葉ジェッツ",
+          "pub_date": "12/06 06:19",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1d3hzQkk2bDJKTzBHQXF2eGptUmNreE9MMmVTOWhDWkViNVd6eVJNYkx4R2JuQUVkaGE2LTl5WEpMYjhkTHR0Mk5aRkZsMEU?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "千葉ジェッツ対茨城ロボッツの試合情報",
+          "points": [
+            "2026年12月5日に開催されたResona Group B.LEAGUE 2026-27シーズンの試合情報を配信しています。",
+            "強豪として知られる千葉ジェッツと茨城ロボッツによる公式戦の対戦カードとして注目を集めました。",
+            "Bリーグは日本国内で急速に人気を高めているプロバスケットボールリーグであり、白熱した試合展開が特徴です。"
+          ],
+          "takeaway": "両チームがどのような戦術で激突したのか、試合の詳細な結果や選手の躍動を振り返る上で重要な情報となります。",
+          "is_new": true
+        },
+        {
+          "title": "53得点で千葉ジェッツを上昇気流に乗せたブランドン・ランドルフ「すべてはコーチ陣がこのスタイルをあきらめなかったことに尽きる」",
+          "source": "www.bleague.jp",
+          "pub_date": "12/05 22:32",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ONzdYS3RfUmpKQmNuM3AtMWhoZUMxd1E4emZVNVdlQkE3WS1aWVJzc0s3ZzhiV05nS0tMT0dvaWljSm9Ja09WTkpHYVhhT0daUFBMQ2dmZm9PQnNBa0RRQXZjYw?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "ランドルフが53得点でチームを牽引",
+          "points": [
+            "ブランドン・ランドルフ選手が圧巻の53得点をマークし、千葉ジェッツを勝利と上昇気流に乗せました。",
+            "選手自身は勝利の要因として、コーチ陣がチームのプレースタイルを貫き通したことを挙げています。",
+            "バスケットボールにおいて一試合で50得点超えを記録するのは、卓越した個人技とチームの連携が不可欠です。"
+          ],
+          "takeaway": "エースの爆発的な得力と、苦しい時もスタイルを信じ抜いたチームの結束が生み出す圧倒的な攻撃力を堪能できます。",
+          "is_new": true
+        },
+        {
+          "title": "千葉Jのブランドン・ランドルフがBプレミア史上最多53得点…旧B1記録も塗り替える大爆発",
+          "source": "バスケットボールキング",
+          "pub_date": "12/05 17:31",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kME9QQk1UMDBDTVBvYTNyTi1NZ0dOOENBbXA0UGxjY2R1WUlqSWltOWVMSzZhak5uck9QMHNZeDB0LU8xRUxPY2RnMmN4VU1iQUZzenFib3gtNHN5ekxSb01uU1RWVXk0?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "ランドルフがBプレミア史上最多の53得点を記録",
+          "points": [
+            "千葉ジェッツのブランドン・ランドルフ選手が、Bプレミア史上最多となる53得点を叩き出しました。",
+            "この驚異的な数字は、これまでの旧B1リーグの記録をも塗り替える歴史的な大爆発となりました。",
+            "バスケットボールの試合における1人での50得点超えは、世界中のトップリーグでも極めて稀な快挙です。"
+          ],
+          "takeaway": "歴史に名を刻む驚異的な記録的パフォーマンスを目の当たりにできる、バスケットボールファン必見の瞬間です。",
+          "is_new": true
+        },
+        {
+          "title": "公式戦試合トップ｜ 千葉ジェッツvs茨城ロボッツ 2026年12月5日【スパイア】",
+          "source": "SPAIA",
+          "pub_date": "12/05 17:23",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90M0FGN0hkZ19DdHRSdWdyeFdfYUl5aG1rYmZVcU0xeXo5cXVnZ1FWdGNvaVVOandRTEFEVmVEQzNUSEZOZC1hcVNxY0x6d0c0R0NPZ3FkbUc4UV9PTmI1ZUpnaTdzQzhGcXdXc2J5YURJX2M?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "千葉ジェッツ対茨城ロボッツの試合速報",
+          "points": [
+            "2026年12月5日に実施された千葉ジェッツ対茨城ロボッツの公式戦に関する試合トップ情報です。",
+            "SPAIAにおいて試合のデータや対戦成績などの詳細が多角的にまとめられています。",
+            "バスケットボールのデータ分析は、選手の貢献度やチームの戦術を深く理解するための重要な要素です。"
+          ],
+          "takeaway": "詳細な試合データやスタッツを確認することで、試合の勝敗を分けた細かい戦術的駆け引きがより深く見えてきます。",
+          "is_new": true
+        },
+        {
+          "title": "神戸が終盤の逆転劇でA千葉を撃破…前日加入発表のプレイサーがゲームハイの21得点で勝利に貢献",
+          "source": "www.bleague.jp",
+          "pub_date": "12/05 17:40",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ETGdzNGZ3QXBMTml1Y2xMWGRIZHJoVjVHbjZxRkxpd2FJY2ZaS0VYT3cwSmtHdGRxU0NnQkRZZWdUWkZiT1F2MTZ1Q1N3STVXVzU4bmlDYnJsWkItZWtCVktmcw?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "神戸が終盤の逆転劇でA千葉を撃破",
+          "points": [
+            "神戸が試合終盤に見事な逆転劇を演じ、A千葉を破る白熱の勝利を収めました。",
+            "前日に加入が発表されたばかりの新戦力プレイサー選手が、ゲームハイとなる21得点を挙げて勝利に大きく貢献しました。",
+            "バスケットボールは試合終了のブザーが鳴るまで勝敗が分からない、最後までスリリングな展開が魅力のスポーツです。"
+          ],
+          "takeaway": "新加入選手がチームに即座にフィットし、勝負どころで結果を残すドラマチックな逆転劇の醍醐味を感じられます。",
+          "is_new": true
+        },
+        {
+          "title": "【バスケBプレミア】京都ハンナリーズが広島に競り勝ち、3連勝｜京都新聞デジタル 京都・滋賀のニュースサイト",
+          "source": "京都新聞デジタル",
+          "pub_date": "12/05 17:23",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pSG9fUFlJa0RKTmw5ZWdSQ2tKS2tfeXFlUW9TRHIzVDdicC04ZEg3THFyYU9qNEFpTzY3TGMtNjZSS3dPcUxacnI3OVlTNXdjeHphUndHaDY?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "京都ハンナリーズが広島に競り勝ち3連勝",
+          "points": [
+            "京都ハンナリーズが広島との接戦を制し、見事に3連勝を飾りました。",
+            "Bプレミアの舞台において、一進一退の厳しい展開を勝ち切る勝負強さを証明しています。",
+            "プロバスケットボールリーグでは、連勝を重ねて勢いに乗ることがシーズン順位を上げるための鍵となります。"
+          ],
+          "takeaway": "激しいリードチェンジを乗り越えて掴み取った、チームの総合力と粘り強さが光る勝利の瞬間を楽しめます。",
+          "is_new": true
+        }
+      ]
+    },
+    "motorsport": {
+      "report": {
+        "analyzed_at": "12/06 09:59",
+        "title": "F1アブダビGP最終戦：ハジャー初PP＆ホンダの現実",
+        "summary": "F1最終戦アブダビGP予選で参戦2年目のハジャーが圧巻の初ポールポジションを獲得。ホンダ勢は性能を引き出すも厳しい現実を突きつけられた。一方、MotoGPではアプリリアが二冠を達成するなど大きな動きがあった1週間。",
+        "key_players": "F1アブダビGP予選で初PPを奪ったハジャーや、FP1で5番手につけF1を目指す岩佐歩夢、今季最後の予選もQ1敗退となったアロンソ、個人2位が確定したフェルスタッペンの動向が注目を集めた。",
+        "outlook": "F1最終戦アブダビGPの決勝結果や、レッドブルとマクラーレンによるコンストラクターズ3位争いの行方に注目。また、MotoGPの2027年以降に向けた協議や下位カテゴリーで戦う若手たちの成長も見逃せない。"
+      },
+      "news": [
+        {
+          "title": "フェルナンド・アロンソ、今季最後の予選もQ1敗退「普通のパワーがあれば、タイヤを3セットも使えば、Q1トップになれるはずだよ」｜F1アブダビGP予選（motorsport.com 日本版）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/06 09:51",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tdEVzSXdmSjNYQl9ETmdJbGJfT0Z0TWloZzZ4WjlwWGNJeVFKbXZqalc2d3JaeXhvNnQwalJ5N1BaWkczYnIxVVNMQnRiNk5VeExWRFktdmNvOWZQMF9PRzdTakU1OGdIYkFLd0pCRTktdmF5Sy1MSU9HMGlsc28?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "アロンソがマシン性能に不満を露わにしQ1敗退",
+          "points": [
+            "アストンマーティンを駆るベテランのアロンソが、F1アブダビGPの予選Q1で敗退する結果となった。",
+            "「普通のパワーがあればトップになれるはず」と、マシンの戦闘力不足に対する強いフラストレーションを語った。",
+            "モータースポーツの最高峰F1では、ドライバーの技量だけでなくマシンの性能差が勝敗を大きく左右する。"
+          ],
+          "takeaway": "百戦錬磨のベテランであるアロンソが、厳しいマシン状況の中でいかにして逆境を跳ね返そうとするかが最大の注目点です。",
+          "is_new": true
+        },
+        {
+          "title": "ホンダF1「開幕時から変わっていないことは非常に悔しい」最終戦予選で性能を最大限引き出すも突きつけられた厳しい現実／アブダビGP（TopNews）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/06 04:58",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PaENrQWZHS3FPRW5DNW4xU2RLaHFGdEl3QWFfZGQ3cWlNNVp6RmVNNkwwdk5oOFRQYUYyd1VsVlc3VDgxa3U1NE5vSDNORlFHZEw4UEYxaUlDRDJBWFhzUGFGT0VseWxmSXVBcEF5dUpha0lwbTdaNUxCTkthbWM?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "ホンダが最終戦予選でマシン性能の限界と悔しさを吐露",
+          "points": [
+            "ホンダF1はアブダビGPの予選で性能を最大限に引き出したものの、厳しい現実を突きつけられる結果となった。",
+            "「開幕時から変わっていない」というコメントから、シーズンを通して性能向上に苦しんだ背景がうかがえる。",
+            "世界中の自動車メーカーがしのぎを削るF1において、パワーユニットの開発と競争力の維持は極めて困難を極める。"
+          ],
+          "takeaway": "最高峰の技術と情熱を注ぐパワーユニット供給メーカーが、過酷な世界選手権で直面するリアルな苦悩と戦いのドラマが見どころです。",
+          "is_new": true
+        },
+        {
+          "title": "【F1｜予選Q3結果】ハジャーが1回目のタイムで逃げ切り圧巻の初ポール！ フェルスタッペン「まったくグリップがない」／アブダビGP（TopNews）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/06 01:10",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yZmtqQTBaa1VzOUI1dEJwMUoyREMxYkY2LW5Ha2U5cS0xMVlUTmJ0Q1JHQlJtSnE3MEk5ZW9xbFZ2YnhCVXdyTlNOQnJIVk4tY3U0bmN6dU5JeU5CVmdpYVd5NFdKZnZheUtac1VqQ1ZoVW1KRDBkMVNiLTdIS28?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "ハジャーが初ポール獲得、王者フェルスタッペンは苦戦",
+          "points": [
+            "アブダビGPの予選Q3で、ハジャーが1回目のタイムを守り切り、見事自身初のポールポジションを獲得した。",
+            "一方、王者のフェルスタッペンは「まったくグリップがない」とマシン挙動に苦しみ、思い通りの走行ができなかった。",
+            "最高時速300km超で行われるF1予選では、タイヤのグリップ力を限界まで引き出すドライビングテクニックが勝敗を分ける。"
+          ],
+          "takeaway": "新鋭ハジャーの圧巻の速さと、王者がマシンの不調をどう克服して決勝に挑むのかというチーム間の緊張感を楽しめます。",
+          "is_new": true
+        },
+        {
+          "title": "【F1】参戦2年目ハジャーが圧巻の走りで初のPP！「本当に、本当にうれしい」最終戦アブダビGP予選（スポニチアネックス）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/06 00:12",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BM0Z4REUyVVRUREM5b3FEeXhpR2hPWVhoel9OQngtQnVtLTBrbVVrS2pQMjlfeW5fbEVtb01SNzBWYTVkRlh0NHhET2wxdUwzeVc4Zk5YVlNRM0hFWURuc2J0M0tiYUpSb0xpaGxXQ0x2S2FzS0RMQU8zYWFYTWM?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "参戦2年目のハジャーが最終戦で初ポールポジションを獲得",
+          "points": [
+            "F1参戦2年目のハジャーがアブダビGP予選で圧倒的な走りを披露し、キャリア初となるポールポジションをつかみ取った。",
+            "セッション後のインタビューでは「本当に、本当にうれしい」と喜びを隠しきれない様子を見せている。",
+            "世界最高峰のF1において、若手ドライバーがトップグリッドを獲得することは今後のキャリアを左右する大きな快挙である。"
+          ],
+          "takeaway": "新星ハジャーが世界の強豪たちを相手にどのようなスタートを切り、初ポールをどう守り抜くのか決勝レースから目が離せません。",
+          "is_new": true
+        },
+        {
+          "title": "【順位結果】2026年F1第23戦アブダビGP 予選",
+          "source": "autosport web",
+          "pub_date": "12/06 00:08",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9uMC1YS1lwNHktTVZ2NlBpam1oZEN6YzRoMUxPUk5GNlZDWFZ3elRqdW8ycV9ORUhGa1pDYnI4VFJKTXpWTTEw?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "2026年F1第23戦アブダビGPの予選順位結果が確定",
+          "points": [
+            "2026年シーズン最終戦となる第23戦アブダビGPの予選全順位結果が正式に発表された。",
+            "シーズン締めくくりの一戦に向け、各チームが最後のアタックでしのぎを削った結果が反映されている。",
+            "F1は世界各地を転戦する過酷なモータースポーツであり、最終戦のグリッド決定はレース展開を占う上で極めて重要である。"
+          ],
+          "takeaway": "長い一年の締めくくりとなる最終戦で、どのドライバーが有終の美を飾るのか、スターティンググリッドから勝負の行方を予測する楽しさがあります。",
+          "is_new": true
+        },
+        {
+          "title": "「可能性がゼロに近づくまではF1を目指すべき」5番手で得た自信と、“もっといける”の思い／岩佐歩夢インタビュー（2）",
+          "source": "autosport web",
+          "pub_date": "12/05 17:00",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAyZDFrQXY4VHFvY2RBUHRMQ3BiTkpvUGdfRlFmaWVYRWlQVldoTnA3aVBxZmZscmpMMjRsdWhkZ3dkYTV6WHJz?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "岩佐歩夢がF1への強い執念とさらなる飛躍への自信を語る",
+          "points": [
+            "岩佐歩夢がインタビューで「可能性がゼロに近づくまではF1を目指すべき」と熱い信念を語っている。",
+            "5番手というポジションから得た確かな手応えとともに、「もっといける」という強い向上心を示した。",
+            "世界最高峰の舞台を目指す日本人ドライバーの挑戦は、国内モータースポーツファンに大きな希望と興奮を与えている。"
+          ],
+          "takeaway": "世界のトップカテゴリを目指して戦う日本人アスリートのリアルな心理描写と、未来のF1シートに向けた熱い野望を感じ取れます。",
+          "is_new": true
+        }
+      ]
+    },
+    "world": {
+      "report": {
+        "analyzed_at": "12/06 09:59",
+        "title": "直近1週間の世界スポーツ総括レポート",
+        "summary": "直近1週間、ボクシングの井上尚弥戦を巡る議論やNBAスパーズのウェンバンヤマの40得点など、世界最高峰の舞台が熱狂。さらに欧州サッカーやカバディ、ハンドボールなど多様な競技で熱戦が繰り広げられた。",
+        "key_players": "NBAで40得点を挙げたビクター・ウェンバンヤマが躍動。ボクシングでは井上尚弥対バム戦の実現を巡る動向が注目を集め、サッカーでは南野拓実が逆転ゴールを演出するなど各競技の主役たちが存在感を示した。",
+        "outlook": "NFLのプレーオフ争いや、ラグビーリーグワンの新機能リリース、さらに欧州やアジア各国の国際大会での動向など、各競技における今後の展開と熱狂的な盛り上がりがますます見逃せない状況となっている。"
+      },
+      "news": [
+        {
+          "title": "【求人・採用】スポーツライター・編集者大募集｜業務委託・アルバイト・副業・リモートワークのお仕事",
+          "source": "Sporting News JP",
+          "pub_date": "12/04 00:00",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS3hSdFN3MzR4QW1iYm4wc0xVaVRNSUQ4U3h2ZG42WTQ1RjNrN3JYU2NaRnBCYVJIbmNqTzlNWDBORmd0bUZxSGFoa2tTLWVnZzd0WWFfMUNWQ1FfMkFmcV9XOHBXN25GRjFMNy1lNHR1NVlKZEhMeDZXQmd5OVFNQ1hYb29WeC15T2tobkFDbUNMRURCSXpHUl9RVndjTzE4X2s2UXBjWkMxVU1TaE16ejZET3FyMzA?oc=5",
+          "sub_tag": "🌏 地域熱狂：PDCダーツ(英国・欧州)",
+          "sub_type": "unique",
+          "headline": "Sporting News JPがスポーツライター・編集者を募集中",
+          "points": [
+            "Sporting News JPにて、業務委託やアルバイト、副業、リモートワークで働けるスポーツライターおよび編集者の大募集が告知されました。",
+            "スポーツメディアの現場で、記事の執筆や編集業務に携わりたい人材を広く求めている求人・採用情報となっています。",
+            "イギリスやオランダなどで数千人の観客が仮装して大合唱し、賞金数億円規模を誇るPDCダーツのような熱狂的なアリーナスポーツまで、多様な世界を伝えていくメディアです。"
+          ],
+          "takeaway": "スポーツへの情熱を活かし、世界中のメジャーから地域熱狂スポーツまでの熱気を読者に届ける記事作りに関われるチャンスです。",
+          "is_new": false
+        },
+        {
+          "title": "井上尚弥vsバムが消滅しそうな背景、元世界王者が明かす「井上側の提示を拒否してもはるかにリスクが少ない相手との2試合で稼げる」 (中日スポーツ)",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/05 18:34",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVjZhRWRqYkk5RTVEbUlqNTVlN0V3S0plTjZhM0EzSWt0eko4UWg1el9tTG82THp0YjFvNF9FcVl0WWxmcm1YNzZjYW9ONkxESVkxWFBUNk1vbk50TzRNeHUxc0ZacGV1OWVlWF9mT2dSczkxMkxycFpTQ3VQSkp1QlNIZjVTMDFtRlpqUmpR?oc=5",
+          "sub_tag": "🥊🥋 UFC・世界格闘技",
+          "sub_type": "frontier",
+          "headline": "井上尚弥vsバム戦実現の障害となる対戦リスクと経済的背景",
+          "points": [
+            "井上尚弥とバムことローマン・ゴンサレスらとのビッグマッチが消滅しそうである背景が元世界王者の発言から明かされました。",
+            "井上側の提示をあえて拒否し、はるかにリスクが少なく同等以上に稼げる相手と2試合戦う選択肢があることが要因として語られています。",
+            "世界最高峰のボクシング興行において、王者クラスが背負うリスクとファイトマネーのバランスがいかに交渉に影響を与えるかが分かります。"
+          ],
+          "takeaway": "ボクシング界最高峰のカードがなぜ難航するのか、トップファイターを取り巻くビジネスと試合選択のリアルな裏側を覗き見ることができます。",
+          "is_new": true
+        },
+        {
+          "title": "イーグルス対カーディナルス展望 ミルトンは３連勝へ、スロビスがNFL初先発",
+          "source": "www.razonysaber.com",
+          "pub_date": "12/05 20:24",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS29GM2JPemFuY19hclJBa3VUai1PQXUwbDdmRVlOeHlYbkstLWpHNWNkVDBaTjdoUU84NG9qejFkVDgxN2xYSERFZUtZZjRESWo3OGNNTF9NVm1sSUR0elRrSmc1eHFwVVR4TWNRYk1yM0lIVVc3T09hRl9QcWdsS2I2V0NJalVGbXV1cQ?oc=5",
+          "sub_tag": "🏈 NFL・米アメフト",
+          "sub_type": "frontier",
+          "headline": "NFLイーグルス対カーディナルス戦の展望と先発情報",
+          "points": [
+            "NFLの注目カードであるイーグルス対カーディナルスの試合展望が報じられ、ミルトンが３連勝を目指して臨むことが伝えられました。",
+            "対戦相手のカーディナルスでは、スロビスがNFL初先発マウンドならぬ先発出場を果たす大一番となります。",
+            "全米で圧倒的な人気と巨大な経済規模を誇るNFLアメフトでは、一瞬の戦術的判断と若手選手の抜擢が勝敗を大きく左右します。"
+          ],
+          "takeaway": "歴史と戦術が緻密に絡み合うNFLで、ルーキーの初先発や連勝をかけたチームのドラマチックなぶつかり合いを堪能できます。",
+          "is_new": true
+        },
+        {
+          "title": "筑波大が連日のフルセット勝利で決勝へ！ 中央大に0-2から逆転勝ち【全日本インカレ男子】（バレーボールキング）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/05 16:13",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GSkR3c1Y1OXUxYnNpcy1ncER2SlhfSUhEUFVQS21zc21oVnZGWkRJTF8ydVUyX1VBVm5ONTBIeTNRc2VzUlRwLTJtRnd3Um1aeEotY2ZjcldMUVZndC0yclBiNmtnbWFnOUhoeWxDYXF2b0N1YVFuNGVtWFdsWTA?oc=5",
+          "sub_tag": "🏉🏐 ラグビー・バレー",
+          "sub_type": "frontier",
+          "headline": "全日本インカレ男子で筑波大が中央大に0-2からの大逆転勝利",
+          "points": [
+            "全日本インカレ男子の準決勝が行われ、筑波大が中央大を相手にセットカウント0-2からの大逆転で決勝進出を決めました。",
+            "前日に続く連日のフルセットにもつれ込む死闘を制し、勝負強さと驚異的な粘りを発揮して決勝の舞台へと駒を進めました。",
+            "大学バレーボールの頂点を決める大会であり、一瞬たりとも気が抜けない目まぐるしいラリーとチーム一丸の精神力が最大の魅力です。"
+          ],
+          "takeaway": "土壇場からの猛追劇と若者たちの熱気が爆発する大学スポーツならではの劇的な瞬間を、ライブ感たっぷりに味わえます。",
+          "is_new": true
+        },
+        {
+          "title": "ヤンキースからのオファーを蹴ってNPB移籍を“決断”か 阪神との契約も囁かれる27歳の助っ人候補がロックアウトに本音「家族の将来のために…」（CoCoKARAnext）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/05 20:00",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RUV9EaXRZZXF1YjhFYTVhOWVDR05BaXJlSVZYU1Z6YUJ6N1BVNzhXZEdSMEZ1NEFFNHc2M2twTkxiZ3o3ZzNKTVlhYXNUQ1N3NHRUSjIwbnpGc0JtSm9KOXQ5R3VVTDJFVkdvaHk0UV85T1VZN0FDdGFqSDVhWVU?oc=5",
+          "sub_tag": "⚾ MLB・米野球",
+          "sub_type": "normal",
+          "headline": "27歳助っ人候補がMLBロックアウトや家族の将来を考慮しNPB移籍を決断か",
+          "points": [
+            "ヤンキースからのオファーを断ってNPB移籍を決断したと囁かれる27歳の助っ人候補が、ロックアウトや家族の将来への本音を語りました。",
+            "メジャーリーグの労使交渉によるロックアウトなどの不安定な状況が、選手の移籍先選びやキャリアの重大な決断に影響を与えています。",
+            "日本球界への強い関心と、選手それぞれが抱える生活やキャリアを守るためのリアルな葛藤が垣間見える移籍市場のニュースです。"
+          ],
+          "takeaway": "メジャーと日本の間で揺れ動く外国人選手のリアルな胸の内を知ることで、来季のプロ野球の勢力図や補強動向がより深く楽しめます。",
+          "is_new": true
+        },
+        {
+          "title": "【NBA】40得点でマーベリックスを撃破、ビクター・ウェンバンヤマが誇るスパーズの先発陣「NBAで最高のラインナップだと思う」",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/06 07:01",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzSnRtMmtXb3VBTjlFQ1FLZUhXZWNXXzI3M0ZUem1teUtiWHRmOVNxMFJsOWFpZEJQMmlSLVNoUERTWFZRWXFyNEtkS1R2VWQtbldOY0FlQ0JyWUpveUl0RHZ2NFNsU3FGZzU1eHB1QXlFTkkwa09KVGtvUXVkOVU?oc=5",
+          "sub_tag": "🏀 NBA・米バスケ",
+          "sub_type": "normal",
+          "headline": "ウェンバンヤマが40得点の爆発でマーベリックスを撃破",
+          "points": [
+            "サンアントニオ・スパーズのビクター・ウェンバンヤマがマーベリックス戦で40得点を記録し、チームを勝利へと導きました。",
+            "試合後には自身のチームの先発陣について「NBAで最高のラインナップだと思う」と誇らしげに語り、手応えを示しています。",
+            "世界最高峰のバスケットボールリーグNBAにおいて、規格外の才能を持つスター選手がチームを勝利に導く圧倒的な個人技を楽しめます。"
+          ],
+          "takeaway": "現代バスケの常識を覆す異次元の身体能力と技術を持つウェンバンヤマの、圧巻のスタッツとチームの快進撃から目が離せません。",
+          "is_new": true
+        }
+      ]
+    }
+  }
+}
