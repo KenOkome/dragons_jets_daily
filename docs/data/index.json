@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-06",
-  "total_days": 75,
+  "latest_date": "2026-12-07",
+  "total_days": 76,
   "dates": [
+    {
+      "date": "2026-12-07",
+      "updated_at": "12月07日 10:16",
+      "label": "12/7",
+      "summary_title": "中日新体制が本格始動！スローガン「変革」の下で挑む来季への動向"
+    },
     {
       "date": "2026-12-06",
       "updated_at": "12月06日 10:00",
