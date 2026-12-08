@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-07",
-  "total_days": 76,
+  "latest_date": "2026-12-08",
+  "total_days": 77,
   "dates": [
+    {
+      "date": "2026-12-08",
+      "updated_at": "12月08日 15:29",
+      "label": "12/8",
+      "summary_title": "中日新体制「変革」へ始動、新入団会見と病院訪問も実施"
+    },
     {
       "date": "2026-12-07",
       "updated_at": "12月07日 10:16",
