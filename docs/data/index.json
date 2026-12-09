@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-08",
-  "total_days": 77,
+  "latest_date": "2026-12-09",
+  "total_days": 78,
   "dates": [
+    {
+      "date": "2026-12-09",
+      "updated_at": "12月09日 13:09",
+      "label": "12/9",
+      "summary_title": "中日：新体制「変革」へ始動、NPBは現役ドラフト注目"
+    },
     {
       "date": "2026-12-08",
       "updated_at": "12月08日 15:29",
