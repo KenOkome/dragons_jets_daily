@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-09",
-  "total_days": 78,
+  "latest_date": "2026-12-10",
+  "total_days": 79,
   "dates": [
+    {
+      "date": "2026-12-10",
+      "updated_at": "12月10日 17:19",
+      "label": "12/10",
+      "summary_title": "工藤新体制へ変革進む中日、現役ドラフトや積極補強で陣容刷新"
+    },
     {
       "date": "2026-12-09",
       "updated_at": "12月09日 13:09",
