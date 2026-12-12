@@ -1,0 +1,434 @@
+{
+  "date": "2026-12-12",
+  "updated_at": "12月12日 19:10",
+  "categories": {
+    "dragons": {
+      "report": {
+        "analyzed_at": "12/12 19:08",
+        "title": "中日：現役ドラフト仲地移籍と佐藤加入、新体制の補強と動向",
+        "summary": "中日ドラゴンズは現役ドラフトで仲地礼亜投手がオリックスへ移籍し、新たに佐藤一磨投手が入団会見を行った。また、選手らによる地域貢献活動や中学生野球教室の開催など、オフシーズンの多面的な動きが報じられている。",
+        "key_players": "現役ドラフトで新天地へ移籍した仲地礼亜投手と、オリックスから背番号69で加入した佐藤一磨投手の動向に注目が集まる。また、立浪前監督からのエールや、細川成也選手のベストナイン受賞なども話題となった。",
+        "outlook": "工藤新体制のもとでのブルペン再建や投手陣の再編、積極的な補強や練習量・体質改革への期待が高まる。新加入選手たちの新天地での覚醒や、チームが抱える課題をどう克服していくのかが今後の大きな見どころとなる。"
+      },
+      "news": [
+        {
+          "title": "中日ドラゴンズ・鵜飼航丞選手らによる中学生野球教室、愛知県稲沢市で 「変化球は曲がり始めを意識して」",
+          "source": "中日新聞Web",
+          "pub_date": "12/12 18:55",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ucWZjRXp4M1ZPM2xVRUl6TmJ5TTBRalB4QTZyQ0ItT0t1TlVxeFlCdG5ySXFuS0Jxcl83ZWVPZU1uT19Qcjl5bk9LOHRiOU0zbUQyeA?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "鵜飼航丞らが愛知で野球教室を開催",
+          "points": [
+            "中日ドラゴンズの鵜飼航丞選手らが愛知県稲沢市で中学生向けの野球教室を開催しました。",
+            "打撃指導において「変化球は曲がり始めを意識して」などプロならではの技術的な助言を送りました。",
+            "地元愛知の次代を担う中学生球児たちへ、現役プロ選手が直接熱血指導を行う貴重な機会となりました。"
+          ],
+          "takeaway": "プロの打撃技術を直接学ぶ球児たちの成長とともに、鵜飼選手自身の来季への弾みとなるか期待されます。",
+          "is_new": true
+        },
+        {
+          "title": "ドラ3指名も…3年で中日戦力外 通告直後に「行くぞ」、コーチと交わした無言のキャッチボール - Full",
+          "source": "Full-Count",
+          "pub_date": "12/12 06:50",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02VGZRU1pCbjlxWDJ1QjJNYmh3RnhEU2s5TnExNmJHNFRlTFFWZXBWZG92LUxLTTR5R3BYQlQzNmd5NXFEbUI0aFNCZE8yWjhhSGhwN29WaUU?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "中日戦力外直後のキャッチボール秘話",
+          "points": [
+            "ドラフト3位指名を受けながらもわずか3年で中日から戦力外通告を受けた選手の舞台裏が明かされました。",
+            "非情な通告直後、コーチから「行くぞ」と声をかけられ、無言のまま二人でキャッチボールを交わしました。",
+            "厳しいプロ野球の世界における厳しさと、苦楽を共にした指導者と選手の深い絆が浮き彫りとなっています。"
+          ],
+          "takeaway": "華やかなプロの世界の裏にある過酷な現実と、無言の白球に込められた師弟の想いが胸を打ちます。",
+          "is_new": true
+        },
+        {
+          "title": "【中日ドラゴンズ】「1試合でも多く一軍で」オリックスから移籍の佐藤一磨投手が入団会見 背番号は69（テレビ愛知）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/11 18:57",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SemwzLUhEeXlpeC1kQVlkdXM5VnFYRlhZWV9UNUhzX0pOU1NMRlJNcnRQOTdiWXJiTWYtWnRqZE02QjRoMFl5RDV4b0hYQ2dIUDB3YkF1ZmVTUVNaVjItZ2VaM1p5OEE4RzBaYm1LdDBBaG5OZmlRMGlZeUVFbVk?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "移籍の佐藤一磨が入団会見で決意",
+          "points": [
+            "オリックスから中日ドラゴンズへ移籍した佐藤一磨投手が入団会見に臨みました。",
+            "新天地での背番号は「69」に決定し、「1試合でも多く一軍で」と力強く抱負を語りました。",
+            "左腕の選手層拡充を目指す中日投手陣において、一軍での貴重な戦力としての活躍が期待されます。"
+          ],
+          "takeaway": "新天地で再スタートを切る長身左腕が、背番号69を背負いバンテリンドームのマウンドで躍動する姿に注目です。",
+          "is_new": true
+        },
+        {
+          "title": "立浪和義さん、『現役ドラフト』仲地礼亜投手にエール「能力は高いんですよ」…引退したブライト健太さんへの思いも語る",
+          "source": "中日新聞Web",
+          "pub_date": "12/11 11:54",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCTG93Wkp3WFl1SWt1Rkl2bEJSQlRWVV9PY0pYVy10dnpzOUJLYlA3NUhYWEc5RWhjLW9PQ2NnSHA1UGNlUUFlLVlHbFlFX0c4bkJHQg?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "立浪前監督が仲地・ブライトへ熱い思い",
+          "points": [
+            "中日前監督の立浪和義氏が、現役ドラフトで移籍した仲地礼亜投手へ「能力は高い」と激励を送りました。",
+            "さらに同じく指導した教え子であり、現役引退を決断したブライト健太氏に対する心情も語りました。",
+            "監督時代にドラフトで指名し育成に携わった愛弟子たちの新たな門出に対し、温かいエールとなっています。"
+          ],
+          "takeaway": "新天地へ挑む仲地投手の飛躍と、グラウンドを去るブライト氏の次の道へ向けた立浪氏の親心に注目です。",
+          "is_new": false
+        },
+        {
+          "title": "【西武】金子功児に追い風 山村崇嘉が阪神へ移籍「意識する存在…目標に」左打者の内野枠に空席",
+          "source": "日刊スポーツ",
+          "pub_date": "12/12 05:00",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdVU3S2k1eEVHS1NnNzdaY2N0c1dFODRtTl90N0NaZ0YxQ0oyTm1tWWRJZ2JoMkptYWQwdV9UQy1pQ3J3YlRJa2czaGFpRm9mMDV2dURpNzVFUkZhZ3RfVHEtcGNpdWNpZ1dTNUpMOVVDbS02SXhrQkxtR004ZTYtdWNlR2pESXFNSkxUWnNzTQ?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "西武・金子功児に左の内野枠好機",
+          "points": [
+            "西武の山村崇嘉選手が阪神へ移籍したことに伴い、左打者の内野手枠に空席が生じる展開となりました。",
+            "若手内野手の金子功児選手にとって追い風となり、「意識する存在…目標に」と定位置奪取へ意欲を見せます。",
+            "チーム内の世代交代と内野陣再編が進む中、巡ってきたチャンスを掴めるかが今後の焦点となります。"
+          ],
+          "takeaway": "ライバルの移籍を機に巡ってきた定位置争いで、若き左のスラッガー候補・金子選手が一軍定着を狙います。",
+          "is_new": true
+        },
+        {
+          "title": "NPBにも「シルバースラッガー賞」があったら？ 2026年パ・リーグ“最強打者”を独自選出（ベースボールチャンネル）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/11 07:31",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sNGFmVTdsSkd4clpIcGxwazV6VVNoMk9IN0NLZE0tOWl5M01tWW1WZVJ3T3Ria1FnaXZ1Xy1iZ0RVQUNnWDAxMTZNWF9rWnhrVTBvM3ZTR283eURQaVE0WDRWWExqUzZVeW5VZWpQSlRVQ2VWVm5XLWNvUDcybHM?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "独自選出パ・リーグ最強打者論",
+          "points": [
+            "MLBで各守備位置の最も打撃に優れた選手に贈られる「シルバースラッガー賞」に着目した企画です。",
+            "もしNPBに同様の打撃表彰制度があった場合を想定し、2026年パ・リーグの最強打者を独自選出しました。",
+            "従来のベストナインとは異なり、純粋な打撃成績のみに特化した視点から打者たちの価値を再評価しています。"
+          ],
+          "takeaway": "打撃力に特化した米球界基準の表彰視点を通して、パ・リーグを牽引する強打者たちの凄さを再発見できます。",
+          "is_new": false
+        }
+      ]
+    },
+    "jets": {
+      "report": {
+        "analyzed_at": "12/12 19:09",
+        "title": "千葉ジェッツ連勝街道、ランドルフがB1新記録",
+        "summary": "千葉ジェッツはランドルフの1試合53得点によるB1新記録樹立や信州戦の勝利で3連勝を飾るなど好調を維持。南船橋装飾プロジェクトの始動やU18への新戦力加入など、コート内外で大きな盛り上がりを見せている。",
+        "key_players": "1試合53得点で新記録を打ち立てたブランドン・ランドルフが圧倒的な存在感を放つ。また、指揮官から勝負強さを称賛された富樫勇樹や献身的なプレーでチームを支える田代直希らの活躍が光っている。",
+        "outlook": "Bリーグ全体では群馬の10連勝や琉球の100点ゲーム勝利など上位争いが激化。千葉ジェッツは次戦の横浜BC戦（ふなばしブーストデー）に向け、チームバスケットを継続しさらなる連勝を狙う。"
+      },
+      "news": [
+        {
+          "title": "【試合結果】12/12（土）vs.千葉ジェッツ@CNAアリーナ☆あきた",
+          "source": "秋田ノーザンハピネッツ",
+          "pub_date": "12/12 19:06",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByZDQ1eGhzYVRqdWZXQnkyTzFGMExxbTFQMU1VdGdUTzV3eHM4V2NVX0hLUS1yX0k1Nm5DbGMyX0tYOW5XenVJeWVTY2tCanRDWExEZ0RONTRnZjJaSVoyXw?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "12/12（土）vs.千葉ジェッツ@CNAアリーナ☆あきた",
+          "points": [
+            "「秋田ノーザンハピネッツ」より、12/12（土）vs.千葉ジェッツ@CNAアリーナ☆あきたに関する最新動向が報じられました。",
+            "詳細抜粋：秋田ノーザンハピネッツ...",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "✈️ 千葉ジェッツの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "千葉ジェッツ「南船橋装飾プロジェクト」バスケの街に熱狂を共につくりたい",
+          "source": "CAMPFIRE (キャンプファイヤー)",
+          "pub_date": "12/12 16:25",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYMDR2SW80dzM0eDI1VmJ6NzRLVnBiN3ZVM3RzOEl0MmQ1RFhKWnpVSEFHU2hLR0kxTlIzZGxOOVNIZUJneW5ucEZZSWdwenZlQzZv?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "千葉ジェッツ「南船橋装飾プロジェクト」バスケの街に熱狂を共に",
+          "points": [
+            "「CAMPFIRE (キャンプファイヤー)」より、千葉ジェッツ「南船橋装飾プロジェクト」バスケの街に熱狂を共につくりたいに関する最新動向が報じられました。",
+            "記事内では「南船橋装飾プロジェクト」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "✈️ 千葉ジェッツの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "【お願い】千葉ジェッツ戦（12/12・13）混雑が予想されます｜駐車ルールにご協力ください",
+          "source": "秋田ノーザンハピネッツ",
+          "pub_date": "12/12 10:16",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wTUZicnBKV1AtZ1RWdEhqdHZDYUluQk8xWUtiRWpCNzdTcmQwbVlaV0hVdFVBbjZVdW8yY2JsclRvbUJRM0NNeGxRSjYwLUpPVF9NMkhoWXMtWTRuaVVpWQ?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "千葉ジェッツ戦（12/12・13）混雑が予想されます",
+          "points": [
+            "「秋田ノーザンハピネッツ」より、千葉ジェッツ戦（12/12・13）混雑が予想されますに関する最新動向が報じられました。",
+            "詳細抜粋：秋田ノーザンハピネッツ...",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "✈️ 千葉ジェッツの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "【バスケ】千葉ジェッツが信州の猛追を振り切り3連勝 「目指すのはチームバスケット」 指揮官が富樫勇樹の勝負強さと田代直希の献身性を称賛",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/11 14:48",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMSEM0ejhPcDZacFU0WGstTVF3aFpyZ0xmSXcydDB5bVVNOGR4WncxNWVpYmozZUFHREhVV1BEQm0yaEpud0hZdjFyeUNHUVJLYmppTERaX0VvZ0gtRHhGcEJrNHBCS3I4TWh0TTM2Z3E5YjMyQ2RrYktudVB0cTQ?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "千葉ジェッツが信州の猛追を振り切り3連勝 「目指すのはチーム",
+          "points": [
+            "「Yahoo!ニュース」より、千葉ジェッツが信州の猛追を振り切り3連勝 「目指すのはチームバスケット」 指揮官が富樫勇樹の勝負強さと田代直希の献身性を称賛に関する最新動向が報じられました。",
+            "記事内では「目指すのはチームバスケット」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "✈️ 千葉ジェッツの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": false
+        },
+        {
+          "title": "速報＞ボンズ勝利 青森に８６―８１ バスケBリーグワン（福島民報）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/12 17:31",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qenFWSmE3blN3X2t3RG5VMlNvVjRVdi0yQ2xYRHZjZEl3QnVhdlNEWlF6cEszRHVzb3JCQnAyc2ZDSEFKaWd0cVMwWjF5YU1FeDRhSVJpamtWZnhzb1ZWRzU1andPX1E3TDczWWhLbFRYOXVSS2NVVXFSVkpkWWs?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "速報＞ボンズ勝利 青森に８６―８１ バスケBリーグワン（福島",
+          "points": [
+            "「Yahoo!ニュース」より、速報＞ボンズ勝利 青森に８６―８１ バスケBリーグワン（福島民報）に関する最新動向が報じられました。",
+            "詳細抜粋：Yahoo!ニュース...",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏀 Bリーグ全体トレンドの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "【Bプレミア試合結果まとめ】群馬が10連勝で首位キープ、大浦躍動の琉球は島根を100点ゲームで撃破",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/12 15:36",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GS01kbGkxOFZyQzZMd3dOdkdRR0VBdVEzano1bFZpbEdRQ2o5WUNrRktLZUdpT1IycGhHWndtZl9ibS1LbXo3VVdwYUhWRUQwM191cEtsandkd2ZNUktsOWZveGtMQ0dZN2duNXN4MzVIMHFLTVpqLU9BaHhTYTA?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "群馬が10連勝で首位キープ、大浦躍動の琉球は島根を100点ゲ",
+          "points": [
+            "「Yahoo!ニュース」より、群馬が10連勝で首位キープ、大浦躍動の琉球は島根を100点ゲームで撃破に関する最新動向が報じられました。",
+            "詳細抜粋：Yahoo!ニュース...",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏀 Bリーグ全体トレンドの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        }
+      ]
+    },
+    "motorsport": {
+      "report": {
+        "analyzed_at": "12/12 19:09",
+        "title": "F1アブダビGP閉幕と2027年へ向けた新体制・去就の動向",
+        "summary": "F1はアブダビGPでシーズンを終え、フェルスタッペンの勝利や各チームのテストを実施。また、2027年日本GPのスケジュール発表やアストンマーティンの新体制、キャデラックの売却を巡る議論など来季以降の話題が急浮上している。",
+        "key_players": "有終の美を飾ったフェルスタッペンや、アブダビテストで周回を重ねた平川亮、岩佐歩夢が活躍。角田裕毅の去就にはJujuがエールを送り、ウィートリーの代表就任やハッキネンの娘エラのF1アカデミー参戦決定も注目を集めた。",
+        "outlook": "2027年シーズンに向けたアストンマーティン・ホンダの新体制構築や、キャデラックの株式売却問題の行方が焦点。さらに日本GP初のスプリント開催など、新レギュレーションや体制変更を見据えた各チームの準備から目が離せない。"
+      },
+      "news": [
+        {
+          "title": "キャデラックF1の株式売却の動きを、メルセデス代表とマクラーレンCEOが痛烈批判「1年半で転売など、あってはならない」",
+          "source": "autosport web",
+          "pub_date": "12/12 16:52",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBSRk1lTFZIUndSUmhpVkN2YkxkRWg2T2hGUElYc0pUeEN1c0pvNHN5QWphemk1bk1icnZtZEY0M0x6M3Yycnd3?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "キャデラックF1の株式売却の動きを、メルセデス代表とマクラー",
+          "points": [
+            "「autosport web」より、キャデラックF1の株式売却の動きを、メルセデス代表とマクラーレンCEOが痛烈批判「1年半で転売など、あってはならない」に関する最新動向が報じられました。",
+            "記事内では「1年半で転売など、あってはならない」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏎️ F1の最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "アストンマーティン・ホンダF1「最後のピース」がそろった！ウィートリー新代表就任でニューウェイとの黄金コンビ復活、2027年の新体制が完成（TopNews）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/12 12:05",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UNjRab0c2T1hZbTRKMzlQZGdrdjk3QVBmeWdQbFdpZkNCa3VuSVJITHN3XzZDVnRyZzVJTzB5MEk2aXhCa1JnZUZiYkpmSnJPQkFPMm9qSlc5QXoxTF9rbUszSzllWWxWVzc1Vl82Rkk5LU8ydWdjMHJHRnduWUk?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "アストンマーティン・ホンダF1「最後のピース」がそろった！ウ",
+          "points": [
+            "「Yahoo!ニュース」より、アストンマーティン・ホンダF1「最後のピース」がそろった！ウィートリー新代表就任でニューウェイとの黄金コンビ復活、2027年の新体制が完成（TopNews）に関する最新動向が報じられました。",
+            "記事内では「最後のピース」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏎️ F1の最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "ローソン、レッドブルF1に不満「僕の失敗を待っているように感じた」（TopNews）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/12 07:31",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1OWJXM3RlYjdXczhiRkRMYmlDNFdRUW54Vkg4SmRzLUQzSzNNOTVRODAwRS1RWThmM182bkVlVmkwTVZha2VWcVlKT3Q1N3dQSlB5QXYwdnM3MmRGSFFEOTdac0RaT1FiU1FnN1hDWWpqNXRRODgzTU9IME9vWG8?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "ローソン、レッドブルF1に不満「僕の失敗を待っているように感",
+          "points": [
+            "「Yahoo!ニュース」より、ローソン、レッドブルF1に不満「僕の失敗を待っているように感じた」（TopNews）に関する最新動向が報じられました。",
+            "記事内では「僕の失敗を待っているように感じた」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏎️ F1の最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "motogp™ 結果と順位 |2026年",
+          "source": "motogp.com",
+          "pub_date": "12/12 07:12",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ERjc4V2NlWElnZVpObHJRaGYyRXpJOVFqaHBCY2RmT280QkVOSE9WOE1PaXo5dU1vajZ0ZUR0UGpva1lVZkxBX0dtNk40SHFNczVwUGd6VWNpMlBORTJPemw1MEFtTjhwNDM1a3l3N1R4MXAxckVGM2N3?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "motogp™ 結果と順位",
+          "points": [
+            "「motogp.com」より、motogp™ 結果と順位に関する最新動向が報じられました。",
+            "詳細抜粋：motogp.com...",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏎️ F1の最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "Juju、去就注目の角田裕毅へ熱いエール「2年、3年浪人しようが…F1にこだわってほしい」 角田も感謝「父と同じ意見。グッときた」｜DAZN RACING（DAZN News）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/12 07:10",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zWU9nckkwdEl1ekxsVm5BX3pKZUhfN1lBbmw2VXB5dnVwbnBoR2V3M2lCMTd6b0trTUZGWmdyOXpoLWxveG9rZm9Gd0lvYXl6d3AySEVEV1VNakF1R1FqemFyQjgyeGhZWG00ZHZXZDExb0FtRUpVVmMzNVVkRGc?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "Juju、去就注目の角田裕毅へ熱いエール「2年、3年浪人しよ",
+          "points": [
+            "「Yahoo!ニュース」より、Juju、去就注目の角田裕毅へ熱いエール「2年、3年浪人しようが…F1にこだわってほしい」 角田も感謝「父と同じ意見。グッときた」に関する最新動向が報じられました。",
+            "記事内では「2年、3年浪人しようが…F1にこだわってほしい」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏎️ F1の最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "「なんて美しいおとぎ話だ」勝利に始まり、勝利で幕を閉じたフェルスタッペン＆GP【F1第23戦無線レビュー（2）】",
+          "source": "autosport web",
+          "pub_date": "12/11 17:15",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9nbWRWOGJkS0ZuUFhMV3ZOTzY4M2I3TTl4Nmc1VFFVcGdPVUp0dTVBQ0M2TU5Pa0lTUE0yZE9qZ2VLSF9meWlV?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "「なんて美しいおとぎ話だ」勝利に始まり、勝利で幕を閉じたフェ",
+          "points": [
+            "「autosport web」より、「なんて美しいおとぎ話だ」勝利に始まり、勝利で幕を閉じたフェルスタッペン＆GP【F1第23戦無線レビュー（2）】に関する最新動向が報じられました。",
+            "記事内では「なんて美しいおとぎ話だ」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏎️ F1の最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        }
+      ]
+    },
+    "world": {
+      "report": {
+        "analyzed_at": "12/12 19:10",
+        "title": "激動の1週間：多様な競技でアジア制覇や世界最高額大会など熱戦が展開",
+        "summary": "女子ハンドボール日本代表がアジア制覇を成し遂げ、NBAカップではセルティックスが初優勝を飾った。さらにボクシングの中谷潤人の再起戦決定や欧州サッカーでの日本人選手の躍進など、国内外のメジャーから地域熱狂競技まで多彩なトピックが相次いだ。",
+        "key_players": "女子日本代表「おりひめジャパン」が宿敵韓国を下してアジア王者へ返り咲いた。NBAではテイタムがダブルダブルでMVPを獲得しチームを初優勝に導いたほか、ボクシングの中谷潤人は米ボクサーとの再起戦に向け闘志を燃やしている。",
+        "outlook": "ロス五輪予選を見据えるハンドボール日本代表の戦いや、ボクシング中谷潤人の転級3戦目でのKO決着、自転車ロードのジロにおけるトリプルエース体制の行方など、年末から来年にかけて各競技の次なる展開と熱戦から目が離せない。"
+      },
+      "news": [
+        {
+          "title": "【ハンドボール】女子日本代表「おりひめジャパン」宿敵・韓国に勝利し2大会連続3回目のアジア制覇！ロス五輪予選へ…アジア王者として挑む",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/08 08:59",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51TWNyTFFyMlV4YmI1Z2FMdk9UaGV6YUJ5M0xDbGFXRktlY3hZOTRudjk3Z2p6ME51OXY2eW1zX2Fwd1BnUHBPLUpRS0dFR05OUHpkazh0V3U2azBqU3dZb2s3UzdPaV9yQjVVRVowNndfLW5qa2pqd2NSWkZlOTg?oc=5",
+          "sub_tag": "🌏 地域熱狂：欧州ハンド＆フロアボール",
+          "sub_type": "unique",
+          "headline": "おりひめジャパンが宿敵・韓国を下しアジア制覇",
+          "points": [
+            "女子日本代表「おりひめジャパン」が宿敵である韓国に勝利を収めた。",
+            "今大会を制し、2大会連続で通算3回目のアジア王者として輝いた。",
+            "欧州などでアリーナを満員にする空中戦が魅力の激しい格闘球技でロス五輪予選へ挑む。"
+          ],
+          "takeaway": "欧州で絶大な人気を誇る空中戦の激しいハンドボールで、アジア王者に輝いた日本が世界へ挑む姿を見逃すな。",
+          "is_new": false
+        },
+        {
+          "title": "中谷潤人の再起戦が決定「よく知る相手だ」“モンスター”を追い込んだ米ボクサーとの一騎打ちに地元メディア注目「激しい打ち合いが期待される」【ボクシング】 | THE DIGEST",
+          "source": "THE DIGEST",
+          "pub_date": "12/12 05:30",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LNnFGNHdLTm9uMFZqRU1YdmZKRE9ySjlOVHZ6ZzFIOFh0d1gybWtFYnYxY0dEV3BvemM2Y05QN0V0RzN3bmtsRF9UaHo4WG0wMW53cml1Q1lod0UzZGlR0gFvQVVfeXFMTWc2LUhTeG02bkdvaHZnOTd6LW02aUZEel9uZGpZd2VNSDVUaUxtT215cEU1WlhhTC1nSWtBcUR5UUdsbkFMd3VMVVp0Wk5QaVN2SWZmU21oLWtDa1E4WmNnNEFHNnZCT2RIcV9IMFRV?oc=5",
+          "sub_tag": "🥊🥋 UFC・世界格闘技",
+          "sub_type": "frontier",
+          "headline": "中谷潤人の再起戦が決定し米ボクサーと激突",
+          "points": [
+            "中谷潤人の再起戦が正式に決定し、地元メディアから大きな注目を集めている。",
+            "対戦相手はかつて“モンスター”を追い込んだ経験を持つ実力派の米ボクサーである。",
+            "高い技術と爆発的な攻撃力を誇る両者による、熱い一騎打ちと激しい打ち合いが期待されている。"
+          ],
+          "takeaway": "世界最高峰のリングで繰り広げられる、技術とプライドがぶつかり合う緊迫感満載のボクシングマッチを楽しもう。",
+          "is_new": true
+        },
+        {
+          "title": "「普通の1日だった」と前夜、妻に話したNFLコーチが46歳で急逝……連絡が途絶え同僚が自宅で発見",
+          "source": "千葉テレビ放送株式会社",
+          "pub_date": "12/12 06:41",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnV29uOTZjaERERFRHZ0V5bDM3d1VZVkFpTEE0aXk1SW9kZGFJc1BYQWZYZ2dIS19WbVAzb19NUk15UHM2ZHVsMXFiakQ5SHZhRWdkTzAtdTc3VU5sUWwzcDVfRTc?oc=5",
+          "sub_tag": "🏈 NFL・米アメフト",
+          "sub_type": "frontier",
+          "headline": "NFLコーチが46歳で急逝し界隈に大きな衝撃",
+          "points": [
+            "前夜まで普段通りに過ごしていたNFLのコーチが46歳の若さで急逝した。",
+            "連絡が途絶えたことを不審に思った同僚が自宅を訪れ、発見されたという。",
+            "米国で社会現象的な人気と絶大な経済規模を誇るNFLにおいて、悲しいニュースとなった。"
+          ],
+          "takeaway": "全米が熱狂する巨大スポーツの舞台裏で起きた突然の悲劇に、多くのファンや関係者が深い哀悼を捧げている。",
+          "is_new": true
+        },
+        {
+          "title": "レッドブル「2027ジロはトライデントだ！」。ヒンドレー、ペリツァーリ、リポヴィッツのトリプルエース体制",
+          "source": "Bike News Mag",
+          "pub_date": "12/12 14:50",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSnRQd3ljelROajZ3d0VFaS1QNVZkZl9MV2pDUHBHWVdFU1pLc2Q1ZDc4WlE2blZFSzhqYmE0ZnFCM3laSXJpdWdsZ0NuSHlmWjJKYVZDTUJWR19jaXc2OFUyLVljc2xKMXVpVGRvY3g1XzBmeUVqc0Rub3dVX2lWZGZrM08wR2dNd04yN2kwcnFxWG9saUxkd0R4Vk93Q2RCYzNSaTh2OFNyRmIwZGs0QnYzTDBmVEhyVW5WX2xHTm40N0lwMEMzbGFnNHdMdl9udnpTUzJsQ21mOElI?oc=5",
+          "sub_tag": "⛸️🚴 氷雪・自転車・卓球",
+          "sub_type": "frontier",
+          "headline": "レッドブルが2027ジロへトリプルエース体制",
+          "points": [
+            "レッドブルが自転車ロードレースの主要大会「ジロ・デ・イタリア」に向けた戦略を発表した。",
+            "ヒンドレー、ペリツァーリ、リポヴィッツの3人を起用する強力なトリプルエース体制を敷く。",
+            "ヨーロッパ全土で絶大な人気を誇る過酷なステージレースで頂点を狙う。"
+          ],
+          "takeaway": "数週間かけて山岳地帯を駆け抜ける過酷な自転車レースで、最強チームがどう戦術を組み立てるのかに注目。",
+          "is_new": true
+        },
+        {
+          "title": "佐藤輝明の191億円契約の裏で明暗 韓国の11年36億円打者がポスティング失敗 元MLB戦士が嘆き「準備ができていなかった」",
+          "source": "ココカラネクスト",
+          "pub_date": "12/12 06:47",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjamVXNmJJUFAzdU00bmVIRzdTUXFFMkdDcWZ3UXM5R2dtY09tdGFhS3UzMzRBdmRjYnhXLTlmRDNIUUJfbnBBNjBHblNMNlpMMmc3MlQtTXY1dWppTUxxYXcwOG0zYVRzbzJ4d2FvaHBwQVhvdjRrSA?oc=5",
+          "sub_tag": "⚾ MLB・米野球",
+          "sub_type": "normal",
+          "headline": "佐藤輝明の契約と韓国打者のポスティング明暗",
+          "points": [
+            "佐藤輝明の巨額契約が話題となる一方で、韓国の主力打者がポスティングに失敗した。",
+            "元MLB戦士からは準備不足を嘆く声が上がるなど、日韓の選手評価で明暗が分かれた。",
+            "世界最高峰のメジャーリーグ機構では、選手個人の準備や実力がシビアに評価される。"
+          ],
+          "takeaway": "世界中の才能が集結するMLBの舞台で、選手たちが手にする契約の裏側にある現実と厳しさを知ることができる。",
+          "is_new": true
+        },
+        {
+          "title": "セルティックスNBAカップ初優勝！テイタムが14得点18RのダブルダブルでMVP獲得「特別な瞬間」（スポニチアネックス）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/12 16:01",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBQmxvYjJHeGlycXJVYlg2ZDNYbEhwRWFrdVJfZFJnUzJNWU1wTnlHVzJWZkxWU2hDUTlPUWRHNE5HYzJKZWR3U2huUFh5X2FNNnFJZDVLNVhILWYtNWowSl9sSndjS25GTTNaZjZBSllxUjdyRmhNVm9LSkNIR1E?oc=5",
+          "sub_tag": "🏀 NBA・米バスケ",
+          "sub_type": "normal",
+          "headline": "セルティックスがNBAカップ初優勝を達成",
+          "points": [
+            "セルティックスが決勝を制し、NBAカップで記念すべき初優勝を飾った。",
+            "テイタムが14得点、18リバウンドのダブルダブルを記録して大会MVPに輝いた。",
+            "世界最高峰のバスケットボールリーグが生み出す、緊迫感と熱気に満ちた一戦となった。"
+          ],
+          "takeaway": "世界中のバスケファンを熱狂させるNBAの新カップ戦で、スター選手たちが魅せた最高峰のプレーを堪能しよう。",
+          "is_new": true
+        }
+      ]
+    }
+  }
+}
