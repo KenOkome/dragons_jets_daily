@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-12",
-  "total_days": 80,
+  "latest_date": "2026-12-13",
+  "total_days": 81,
   "dates": [
+    {
+      "date": "2026-12-13",
+      "updated_at": "12月13日 16:59",
+      "label": "12/13",
+      "summary_title": "工藤ドラゴンズ新体制始動と戦力再編の動向"
+    },
     {
       "date": "2026-12-12",
       "updated_at": "12月12日 19:10",
