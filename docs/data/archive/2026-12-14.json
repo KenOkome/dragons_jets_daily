@@ -1,0 +1,434 @@
+{
+  "date": "2026-12-14",
+  "updated_at": "12月14日 17:39",
+  "categories": {
+    "dragons": {
+      "report": {
+        "analyzed_at": "12/14 17:37",
+        "title": "岡林勇希選手・金丸夢斗投手（中日ドラゴンズ）をお迎えしてスペシャ",
+        "summary": "直近の中日ドラゴンズ＆NPBでは、「岡林勇希選手・金丸夢斗投手（中日ドラゴンズ）をお迎えして / 工藤監督をよく知る球界OBたちが徹底討論！２年連続二けた / 「工藤新監督でドラゴンズの意識改革に期待」「現有戦力の底」など注目のニュースが相次いで報じられています。",
+        "key_players": "主力選手や首脳陣の最新コメント、リーグ全体の編成・次戦に向けた調整状況に高い関心が集まっています。",
+        "outlook": "今後の試合日程や各大会の展開に向け、各メディアの続報と選手のパフォーマンスに注目です。"
+      },
+      "news": [
+        {
+          "title": "【アドバイザリー契約】岡林勇希選手・金丸夢斗投手（中日ドラゴンズ）をお迎えしてスペシャルトークイベントを開催致しました。",
+          "source": "Colantotte",
+          "pub_date": "12/14 17:01",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzNDlmdklvdjUwVk16ZXZqM1pHZzlFMFNjX0pFbi1peHRYYm9JZjV3aVNpWUxzclVvdF9Sa2w1UHZJeExFdXE5ZkxqTkVDY3pmQW13?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "岡林選手・金丸投手のトークイベント開催",
+          "points": [
+            "コラントッテのアドバイザリー契約を結ぶ中日ドラゴンズの岡林勇希選手と金丸夢斗投手が出演した。",
+            "ファン待望のスペシャルトークイベントが盛大に開催され、両選手の貴重な素顔や意気込みが語られた。",
+            "プロ野球選手が日頃のコンディショニングやケアにおいて使用するギアの重要性についても触れられた。"
+          ],
+          "takeaway": "主力として期待される岡林選手と期待のルーキー金丸投手が共演したイベントであり、来季への強い意欲を感じられるファン必見の内容となった。",
+          "is_new": true
+        },
+        {
+          "title": "工藤監督をよく知る球界OBたちが徹底討論！２年連続二けた勝利と38歳になっても進化し続ける大野雄大投手のルーツを探るべ",
+          "source": "ニコニコニュース",
+          "pub_date": "12/14 16:15",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vSUFCZWJZeE8zZFQtTGN3V3hEN2hVNTFFY3NsbFVOdXAtNHp3UUZsY2VVbzd6cVA3RlUwSGk3MDNWS0xxcHhXaTVXLWktWURGdUNCb0hkOGt3QXRLQ29kMW1odUJJNmk2?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "球界OBが大野雄大投手のルーツを徹底討論",
+          "points": [
+            "工藤監督をよく知る球界OBたちが集結し、中日ドラゴンズの大野雄大投手に関する徹底討論を行った。",
+            "38歳という年齢を迎えてもなお進化を続け、2年連続2桁勝利を挙げているその驚異的なルーツに迫った。",
+            "ベテランでありながら挑戦を忘れない投球術の背景には、確固たるトレーニングと強いメンタリティがある。"
+          ],
+          "takeaway": "衰えを知らないベテラン左腕の飽くなき探求心と進化の秘密を知ることで、来季のドラゴンズ戦観戦が一層深みを増す。",
+          "is_new": true
+        },
+        {
+          "title": "【ヤフコメで話題】「工藤新監督でドラゴンズの意識改革に期待」「現有戦力の底上げがカギ」 - ドラゴンズ再建へのファンの視線",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/14 13:22",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1ZEdHMDZRQTVjZUJMcUItaHc3WVhDU3h0RGNPVnNGRkdsTlhUZVJpV01aU2hiRzdWb1FHSGFMZUhfT0Ewekx3aHZITkFya3FtQ2s4TThISmlfcVcyZ3Rfamw4TWowT1JrZldUeUdhY19pTnVxbEdVZC1Ka0hDVVU?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "工藤新監督への期待と再建へのファンの視線",
+          "points": [
+            "ヤフコメをはじめとするネット上で、中日ドラゴンズの新体制やチーム再建に関する議論が大きな話題となっている。",
+            "ファンの間では工藤新監督の就任によるチームの意識改革や、世代交代を含めた現有戦力の底上げが大きなカギと見られている。",
+            "長年低迷からの脱却を目指すチームに対し、ファンが寄せる期待の大きさと具体的な課題感が浮き彫りになっている。"
+          ],
+          "takeaway": "ファンが熱い視線を注ぐ新体制のもと、ドラゴンズがいかにチームを変革し浮上していくのか、来季の戦いぶりから目が離せない。",
+          "is_new": true
+        },
+        {
+          "title": "石川雅規さん、中日ドラゴンズについて「選手個々を見ると…」",
+          "source": "ドラ要素＠のもとけ",
+          "pub_date": "12/14 00:05",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yeGVKQ29rdDZtNXR4QWY3aGhkay02RHRBdkp1V0J1YTlxZ3hyNXNqWHdZbk5fWWxNYXo3eWpXWXBxMmJUMmwwLWpEem1IYVRxYkFTMGJ2V1ZKdw?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "石川雅規さんが中日ドラゴンズの戦力を分析",
+          "points": [
+            "プロ野球界のレジェンド左腕である石川雅規さんが、中日ドラゴンズのチーム状況や選手個々の実力について言及した。",
+            "選手個々の能力の高さに着目しつつ、勝負の世界における組織としての戦い方や見解が示されている。",
+            "他球団のベテラン選手から見たドラゴンズの現在地や、今後の飛躍に向けたポイントが語られた。"
+          ],
+          "takeaway": "第一線で長く活躍し続ける名左腕の鋭い視点を通すことで、ドラゴンズの選手たちが持つポテンシャルの高さを改めて実感できる。",
+          "is_new": true
+        },
+        {
+          "title": "すぽると「プロ野球100人分の１位」全５部門の結果出そろう　ソフトバンク勢が圧倒、周東２冠",
+          "source": "日刊スポーツ",
+          "pub_date": "12/14 11:34",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EMG5fTXVjZEplVk44NU50dzhwNHZFTTZXQndhR09SU21kcjZxZnh6cVducUpUbUdGQXpKYTZvLUxBQTNKWHJURW40ZG5uR1JxcTIzQl9MVnZvVktRVDM2OWo5U29aRW1zZzBsT052d1otLWZhbEJJQdIBeEFVX3lxTE1EMG5fTXVjZEplVk44NU50dzhwNHZFTTZXQndhR09SU21kcjZxZnh6cVducUpUbUdGQXpKYTZvLUxBQTNKWHJURW40ZG5uR1JxcTIzQl9MVnZvVktRVDM2OWo5U29aRW1zZzBsT052d1otLWZhbEJJQQ?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "プロ野球100人分の1位、ソフトバンク勢が圧倒",
+          "points": [
+            "テレビ番組「すぽると」の人気企画である「プロ野球100人分の1位」の全5部門の結果が出そろった。",
+            "パ・リーグ王者の福岡ソフトバンクホークス勢が各部門で圧倒的な存在感を示し、周東佑京選手が2冠を達成した。",
+            "プロの現役選手100人がガチンコで選んだランキングであり、技術の高さやスピード感がダイレクトに伝わる企画である。"
+          ],
+          "takeaway": "選手たちがリスペクトする「本当にスゴい選手」が誰なのかを知ることで、他球団の試合を見る際の見どころや楽しみ方が何倍にも広がる。",
+          "is_new": true
+        },
+        {
+          "title": "Ｖ２阪神の佐藤が三冠王 セ・リーグ全日程が終了",
+          "source": "山陽新聞",
+          "pub_date": "12/13 10:58",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXWUZTcGhWb08yV3NoZlVzaFBwS0xKc2NzRkZVUHhYVGhBc2pOWnZoTmU2bnlwM28wcWZveHZYanVxNGZDWEcyUl9FbmFWTG1weVJ2SG9UUHJ5UWJnTXQyQ20xTnJtUnBOYVBfeHByeTR3bUxxVGRHeHh4YlQ?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "V2阪神の佐藤がセ・リーグ三冠王を獲得",
+          "points": [
+            "セ・リーグの全日程が終了し、連覇を達成した阪神タイガースの佐藤選手が圧倒的な成績で三冠王に輝いた。",
+            "シーズンを通してチームを牽引し続けた主砲の圧倒的な打棒が、見事にチームのリーグ連覇へと直結した。",
+            "プロ野球史に残る大活躍を見せたスラッガーの偉業達成により、セ・リーグの歴史に新たな1ページが刻まれた。"
+          ],
+          "takeaway": "圧倒的な打撃成績でタイトルを総なめにしたスター選手の圧倒的な勝負強さと、ペナントレースを制したチームの強さを同時に堪能できる。",
+          "is_new": false
+        }
+      ]
+    },
+    "jets": {
+      "report": {
+        "analyzed_at": "12/14 17:38",
+        "title": "上向く千葉Jと故障者に苦しむ横浜、連敗脱出を狙う（J SPORT",
+        "summary": "直近の千葉ジェッツ＆Bリーグでは、「上向く千葉Jと故障者に苦しむ横浜、連敗脱出を狙う（J S / 2026-27シーズン富樫勇樹選手プロデュース 招待席『 / 12/13（日）vs.千葉ジェッツ@CNAアリーナ☆あき」など注目のニュースが相次いで報じられています。",
+        "key_players": "主力選手や首脳陣の最新コメント、リーグ全体の編成・次戦に向けた調整状況に高い関心が集まっています。",
+        "outlook": "今後の試合日程や各大会の展開に向け、各メディアの続報と選手のパフォーマンスに注目です。"
+      },
+      "news": [
+        {
+          "title": "【B.PREMIER：千葉ジェッツ対横浜ビー・コルセアーズ】上向く千葉Jと故障者に苦しむ横浜、連敗脱出を狙う（J SPORTS）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/14 17:00",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85YWY4MVBuYkFMNy1neFNLTTZkS1BQdFBlSWFXbHMtTlVoNU81cFVhT0hwNVBwYUJCeXBQSEEwZzhzU0tFUUpJdXdDQWpJWGZXZE8zek5sb3R2NkxiYVZ3Smh3QVh0ME1rbTBHUjlWUlhOYnE3VW9NLWhjX1gzTnM?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "調子を上げる千葉Jと横浜の対戦",
+          "points": [
+            "上向き傾向にある千葉ジェッツと、故障者に苦しむ横浜ビー・コルセアーズによる顔合わせである。",
+            "両チームともに直近の状況から立て直しを図り、連敗脱出を強く狙う重要な試合となる。",
+            "バスケットボールは攻守の切り替えが非常に激しく、主力の負傷やコンディションが勝敗を大きく左右する。"
+          ],
+          "takeaway": "チーム状態の異なる両者がどのように戦術を調整し、苦境を乗り越えて連敗を止めるのかが最大の注目ポイントです。",
+          "is_new": true
+        },
+        {
+          "title": "【チケット】2026-27シーズン富樫勇樹選手プロデュース 招待席『TOGAシート』第5回募集開始のお知らせ",
+          "source": "千葉ジェッツ",
+          "pub_date": "12/14 12:03",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sQURiQVV5dGFmSjY0OV9rTnVLUU01YnVQSVVHSlR0eXFrdklrYXZLdV9VVndHdXpCZEpGX2ExU2hZcFpsb19PSWZkbERXSFlva0Zz?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "富樫選手プロデュース招待席の募集",
+          "points": [
+            "千葉ジェッツは、2026-27シーズンにおける富樫勇樹選手プロデュースの招待席『TOGAシート』第5回募集を発表した。",
+            "選手自身が企画に関わることで、ファンとの絆を深め、より多くの観戦機会を提供する取り組みとなっている。",
+            "プロスポーツにおいて選手とファンを繋ぐこうした独自の企画は、会場の熱気を高める重要な要素である。"
+          ],
+          "takeaway": "スーパースターである富樫選手が自らプロデュースする特別なシートで、臨場感あふれる試合を体験できる魅力的な企画です。",
+          "is_new": true
+        },
+        {
+          "title": "【試合結果】12/13（日）vs.千葉ジェッツ@CNAアリーナ☆あきた",
+          "source": "秋田ノーザンハピネッツ",
+          "pub_date": "12/13 18:16",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lT2Y2TE5GTTVYUnlRUk5MSjYwdFpMTkc4dkpTUGVkTVdsNm5yX1kxVTZ4ekxfQno4emExb044OVJfcnlMTlVmd2NZYTVQalhBbTRLUV9ZdmRWRjE5cll3Sw?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "秋田での千葉ジェッツ戦の試合結果",
+          "points": [
+            "12月13日にCNAアリーナ☆あきたにて、秋田ノーザンハピネッツと千葉ジェッツの試合が開催された。",
+            "両チームの激しい攻防が繰り広げられた熱戦の模様が、秋田ノーザンハピネッツ側からも結果として報じられている。",
+            "Bリーグの会場では、熱狂的な地元ファンの声援がアウェーチームの前に立ちはだかる独特の雰囲気が生み出される。"
+          ],
+          "takeaway": "敵地でのアウェー戦特有のプレッシャーや、激しいぶつかり合いの中で選手たちが魅せる執念のプレーは見逃せません。",
+          "is_new": true
+        },
+        {
+          "title": "公式戦試合トップ｜ 秋田ノーザンハピネッツvs千葉ジェッツ 2026年12月13日【スパイア】",
+          "source": "SPAIA",
+          "pub_date": "12/13 17:43",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UdDF1ZVRBNURNTWxzbkRxUG5wSmNOaEkwZUI1bGVWV3NhaC1lRHFrNHJnV0Q3aWd6OHFQNGsweHotVFVZdlp2OW5HQy1QZUhtYS1MS3FHbnpoaEZ2TEZaQmM3NFl6bVY5TWdjc0xuX1NpLXM?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "秋田対千葉Jの試合データと情報",
+          "points": [
+            "2026年12月13日に開催された秋田ノーザンハピネッツ対千葉ジェッツの公式戦に関する詳細情報が公開された。",
+            "SPAIAのプラットフォーム上で、試合に向けた展望やデータなどのトップ情報がまとめられている。",
+            "詳細なスタッツ分析ができるのも近代スポーツ観戦の醍醐味であり、戦術の深さを理解する手助けとなる。"
+          ],
+          "takeaway": "事前のデータやスタッツを詳しく知ることで、コート上の選手たちの駆け引きや戦術的な意図がより深く理解できるようになります。",
+          "is_new": true
+        },
+        {
+          "title": "【開催報告】韓国・スジにてB.LEAGUE初の主催イベント「B.LEAGUE Pop Up Zone in Seoul」を開催 ～3日間で約5,000名が来場、ヤン ジェミン選手も登場し現地ファンと交流",
+          "source": "B.LEAGUE（Bリーグ）",
+          "pub_date": "12/14 14:03",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5IdWY1aGZKb0tmY0lOVFExZTF0M1VpMkdIX2E1Mk1xM0xxcS14c29hd3pkUW9tTTlianBhOGFuYnBXTzFweXh6N0tGNUJobUF3R3lvMXFrWQ?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "Bリーグ初の韓国ポップアップイベント",
+          "points": [
+            "B.LEAGUEは韓国・スジにて、初の主催イベント「B.LEAGUE Pop Up Zone in Seoul」を開催した。",
+            "3日間で約5,000名が来場し、ヤン ジェミン選手も登場して現地のファンと交流を深める大盛況となった。",
+            "アジア各国でのバスケットボール人気は非常に高く、リーグのグローバル展開において重要な一歩となっている。"
+          ],
+          "takeaway": "国境を越えてBリーグの魅力が海外に広がり、選手と現地のファンが直接触れ合うことで生まれる熱気を体感できるイベントです。",
+          "is_new": true
+        },
+        {
+          "title": "宇都宮ブレックス、4連敗で地区9位停滞 逆転負けも「今できる100％のゲーム」",
+          "source": "下野新聞社",
+          "pub_date": "12/14 11:36",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vZFFHWXhReXBZSldZUGluZUdpYU5qRGNDUDdjWGw1LU1OZXZwa1lxTTJ4c3gzSXNIMWxxdWJXV1cxNFlveUVJbTkzSnY1aGF5cl9kNFNoS3dPeTg?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "宇都宮が4連敗で地区9位に停滞",
+          "points": [
+            "宇都宮ブレックスは試合に逆転負けを喫し、4連敗となって地区9位に停滞する苦しい状況が続いている。",
+            "敗戦の中でもチームとしては「今できる100％のゲーム」を展開したと前向きな姿勢を示している。",
+            "過密日程や連敗の中でも次戦に向けて立て直しを図る選手のメンタリティは、チームスポーツの大きな見どころである。"
+          ],
+          "takeaway": "苦しい連敗のトンネルを抜け出すため、強豪として知られる宇都宮が総力を挙げてどう這い上がってくるのかに注目が集まります。",
+          "is_new": true
+        }
+      ]
+    },
+    "motorsport": {
+      "report": {
+        "analyzed_at": "12/14 17:38",
+        "title": "ハータがF1挑戦に区切り「F1への扉は閉ざされた」キャデラックF",
+        "summary": "直近のモータースポーツでは、「ハータがF1挑戦に区切り「F1への扉は閉ざされた」キャデ / 太田格之進、2028年のインディカー参戦を目指す！スーパ / マクラーレンF1、ノリスのペナルティ取り消しは断念も「根」など注目のニュースが相次いで報じられています。",
+        "key_players": "主力選手や首脳陣の最新コメント、リーグ全体の編成・次戦に向けた調整状況に高い関心が集まっています。",
+        "outlook": "今後の試合日程や各大会の展開に向け、各メディアの続報と選手のパフォーマンスに注目です。"
+      },
+      "news": [
+        {
+          "title": "ハータがF1挑戦に区切り「F1への扉は閉ざされた」キャデラックF1のリザーブ契約を辞退、インディ500復帰へ（TopNews）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/14 15:24",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzRC1pTzFfdS1JLUlaWU5fZmhNZEZqQzdkdEJuc2ZsdW15ZG9pS2xsaW5pVXJFV2Zvc1V0MjFyUVA5SDRkNlhUR0VvTGh2a2puYlFHcGRDWkNtaDNVekxmTlJ6OUJIS1M1TllrTzBEeXN6WUd4WmdxS3FNQVBGUVE?oc=5",
+          "sub_tag": "🏎️ Indy・国内トップ",
+          "sub_type": "normal",
+          "headline": "ハータがF1挑戦に区切り「F1への扉は閉ざされた」キャデラッ",
+          "points": [
+            "「Yahoo!ニュース」より、ハータがF1挑戦に区切り「F1への扉は閉ざされた」キャデラックF1のリザーブ契約を辞退、インディ500復帰へ（TopNews）に関する最新動向が報じられました。",
+            "記事内では「F1への扉は閉ざされた」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏎️ Indy・国内トップの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "【独占取材】太田格之進、2028年のインディカー参戦を目指す！スーパーフォーミュラ初王者が来季狙うのは「ダブルタイトル」",
+          "source": "TopNews",
+          "pub_date": "12/14 14:04",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDRS1VYk9kcFJVWjFwNTNqeVlQZUxSa0dwOW1qWm5CV1VfYTlBeDN4Yzd1TGNFLUxWSDVwN2JvODhLQmtkOF9PYzVkcnlWMmdBeGJLN1k0RlByOHVlclYyLTF4YmM0LVhRQjl2b01sRXNpV3Q2N3JUeA?oc=5",
+          "sub_tag": "🏎️ Indy・国内トップ",
+          "sub_type": "normal",
+          "headline": "太田格之進、2028年のインディカー参戦を目指す！スーパーフ",
+          "points": [
+            "「TopNews」より、太田格之進、2028年のインディカー参戦を目指す！スーパーフォーミュラ初王者が来季狙うのは「ダブルタイトル」に関する最新動向が報じられました。",
+            "記事内では「ダブルタイトル」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏎️ Indy・国内トップの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "マクラーレンF1、ノリスのペナルティ取り消しは断念も「根本的な疑問が未解決」と主張。ハジャーの件との扱いの違いに不満",
+          "source": "autosport web",
+          "pub_date": "12/14 13:18",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KNkRkUmxtVXFRU0RjSjctUURSVE03c0lRR3NwcnlGSnFRbkRMeXg2QVFmVU1tcm41ZEdlU1pfUkU0OFFSelhj?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "マクラーレンF1、ノリスのペナルティ取り消しは断念も「根本的",
+          "points": [
+            "「autosport web」より、マクラーレンF1、ノリスのペナルティ取り消しは断念も「根本的な疑問が未解決」と主張。ハジャーの件との扱いの違いに不満に関する最新動向が報じられました。",
+            "記事内では「根本的な疑問が未解決」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏎️ F1の最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "SFルーキーテスト2番手の卜部和久が抱くWEC／耐久レースへの関心「自分なりに準備はしている」",
+          "source": "autosport web",
+          "pub_date": "12/14 09:25",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lcDY2N1M0QkRTTDVqMU42ZktYN0J0S3VlR1pweVdTb1VVOWR4czZLV0p0U21YVHh1NmtYbkYySmE5bEYwMHE2cUNKMDBzcW1JWDJ2MXRB?oc=5",
+          "sub_tag": "🏁 WEC・耐久",
+          "sub_type": "normal",
+          "headline": "SFルーキーテスト2番手の卜部和久が抱くWEC",
+          "points": [
+            "「autosport web」より、SFルーキーテスト2番手の卜部和久が抱くWECに関する最新動向が報じられました。",
+            "記事内では「自分なりに準備はしている」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏁 WEC・耐久の最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "ハミルトン、F1以外のカテゴリー参戦には興味も「今はF1のタイトル獲得に全集中！」 (motorsport.com 日本版)",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/14 07:22",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX3ZwZWFUTHZ2MHVMNkJ6blhKdGxQU3RsMVBmWnBXLXQ4cXBHVFJGWnhROVU0NGk0Yk92MFpmWTJiMmFkZG1zS1NQYU5lSWo1bjlGNWFod1kyNmhrWUltNmRpUEhOcjRpbzllX2pjZUk3SXZ2UUtvVXFwWWZwenRlN2hrSkhLZ2x3cktwOFR3?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "ハミルトン、F1以外のカテゴリー参戦には興味も「今はF1のタ",
+          "points": [
+            "「Yahoo!ニュース」より、ハミルトン、F1以外のカテゴリー参戦には興味も「今はF1のタイトル獲得に全集中！」 (motorsport.com 日本版)に関する最新動向が報じられました。",
+            "記事内では「今はF1のタイトル獲得に全集中！」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏎️ F1の最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "2026年のレギュレーションは「失敗」だったのか？　F1大変革の一年を振り返る",
+          "source": "webCG",
+          "pub_date": "12/14 06:00",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jc3Y3VjJPRWJ6S1FuNUtfMUFmZ2Qxdm4zSmp5ZWlzNE1HR0pCMjZZVkRfS0ZBZzhNaU5OZ1hkMnJXOXVoUzZidDNXd2dLZGU0eFHSAVJBVV95cUxOY3N2N1YyT0ViektRbjVLXzFBZmdkMXZuM0pqeWVpczRNR0dKQjI2WVZEX0tGQWc4TWlOTmdYZDJyVzl1aFM2YnQzV3dnS2RlNHhR?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "2026年のレギュレーションは「失敗」だったのか？　F1大変",
+          "points": [
+            "「webCG」より、2026年のレギュレーションは「失敗」だったのか？　F1大変革の一年を振り返るに関する最新動向が報じられました。",
+            "記事内では「失敗」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏎️ F1の最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        }
+      ]
+    },
+    "world": {
+      "report": {
+        "analyzed_at": "12/14 17:39",
+        "title": "激動の世界スポーツ界：欧州サッカーから異色の地域競技まで徹底網羅",
+        "summary": "直近1週間は欧州サッカーやMLB、NFLの激戦に加え、ハンドボール女子のアジア制覇、セパタクローやバイアスロンなど多彩な競技で熱戦が繰り広げられ、世界中のファンを魅了しました。",
+        "key_players": "サッカーで連日結果を残す久保建英や、来季へ意気込むゴルフの松山英樹、再起戦が決まった中谷潤人ら各競技の主役たちが大きな注目を集めました。",
+        "outlook": "ナ・リーグ西地区の勢力争いやNFLの終盤戦、クリケットやボクシングの熱い戦いなど、多様な競技で展開されるドラマから目が離せません。"
+      },
+      "news": [
+        {
+          "title": "豪NZクリケット第1テスト開幕 豪代表、先発刷新で新戦力2人を抜擢",
+          "source": "재경일보",
+          "pub_date": "12/09 11:02",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZTDIta0swZmFTYk9mN29ILWk4V1F4aVNjdkhpbTl0eFBZdDFMRjJMVVItV0R2aXBpRjkzSkNoVWxCa0dQcmd5dlYySDVjekpueERQZ1U2WWMwR2xuQWtJM2Z0MA?oc=5",
+          "sub_tag": "🌏 地域熱狂：クリケット(印・英豪)",
+          "sub_type": "unique",
+          "headline": "豪NZクリケット第1テスト開幕 豪代表、先発刷新で新戦力2人",
+          "points": [
+            "「재경일보」より、豪NZクリケット第1テスト開幕 豪代表、先発刷新で新戦力2人を抜擢に関する最新動向が報じられました。",
+            "詳細抜粋：재경일보...",
+            "【競技解説】インド・英連邦・豪州で10億人以上が熱狂する世界競技人口第2位の国民的バット＆ボール競技。"
+          ],
+          "takeaway": "インド・英連邦・豪州で10億人以上が熱狂する世界競技人口第2位の国民的バット＆ボール競技",
+          "is_new": false
+        },
+        {
+          "title": "【米男子ゴルフ】松山英樹　来季へ「予選を100％通過しながら勝てるように頑張る」レッスンイベント参加",
+          "source": "ｄメニューニュース",
+          "pub_date": "12/14 05:14",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS2FiMWs0N0hGZ3ljRmdMWUs3Y3c1ZGRVYnRvTldZeG5qOHBpZ1JiYkRUX3RSZ0NPWGJtQV9EMVlhQ2twbmhVeVEwaGc3QnNpVzVxLTY2cl93aG9QemVQem1waGhSXzdfSzVMMmpIazBwcHRqX19FNXRpOXV2bWJUR3RCTE1USGVsMUhFekZuVFdZblXSAZMBQVVfeXFMT0thYjFrNDdIRmd5Y0ZnTFlLN2N3NWRkVWJ0b05XWXhuajhwaWdSYmJEVF90UmdDT1hibUFfRDFZYUNrcG5oVXlRMGhnN0JzaVc1cS02NnJfd2hvUHplUHptcGhoUl83X0s1TDJqSGswcHB0al9fRTV0aTl1dm1iVEd0QkxNVEhlbDFIRXpGblRXWW5V?oc=5",
+          "sub_tag": "🎾⛳ 世界テニス・ゴルフ",
+          "sub_type": "frontier",
+          "headline": "松山英樹　来季へ「予選を100％通過しながら勝てるように頑張",
+          "points": [
+            "「ｄメニューニュース」より、松山英樹　来季へ「予選を100％通過しながら勝てるように頑張る」レッスンイベント参加に関する最新動向が報じられました。",
+            "記事内では「予選を100％通過しながら勝てるように頑張る」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🎾⛳ 世界テニス・ゴルフの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "NFL第14週スコア：ベアーズとベンガルズが勝利、驚異のキャッチが飛び出したサンデー",
+          "source": "DAZN",
+          "pub_date": "12/14 04:38",
+          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPTGhHWnROZXQxZV9Nb1owT0VnTmtuYXF4QlRFZmxIZFpXbEZBS1BWMEhaTUs3RlY3N3p5SzRrdXh4UXk0RjZUZnlsNEtjTTQ1RnQzUkhWQmxWQzZBX2l2TzZ2d1YyNzJSX1JLc0xJLTJwYVpLOXlfM2NidERDb0dXT1NqdHA1OUcwNzBCX3BzVE1wNkpUNGNpamRvRE1KOEM5OVc3M3pybjZ1WVYxem1FYl90TWFTeG5RRWlmREtFQkNBMi1aR1Q1dEx0QXFSblg5NmliWDdUWGd0TUg5bDlnOGNHcjhiV29ET2NyYkZVakNqQThUM2ZRQ21PZ1dOa3JPaWdKc3Z3YnVTN0Y2Z2c4TEZjMHFyTEtsbHpLdXNWRXVwUVNZN3l1ZnRPYkhXdw?oc=5",
+          "sub_tag": "🏈 NFL・米アメフト",
+          "sub_type": "frontier",
+          "headline": "NFL第14週スコア：ベアーズとベンガルズが勝利、驚異のキャ",
+          "points": [
+            "「DAZN」より、NFL第14週スコア：ベアーズとベンガルズが勝利、驚異のキャッチが飛び出したサンデーに関する最新動向が報じられました。",
+            "詳細抜粋：DAZN...",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏈 NFL・米アメフトの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "上田綺世先発のリール、18分にムカウが痛恨の退場…ロリアンが終盤の2発で連勝達成 ｜ リーグアン（DAZN News）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/14 01:27",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LZ1pqdjhIRjVqOG4zN0xBbEhPamhRY2ktS3hUN0NqVnUyWXdoNDRUd3pHUUFRVjB6aGtzTEtMYzhCcEFtUmR2a0NfSTdURl9yVVB5b0gzTzlaSWtDeFRPSERNYkREajlnc0Itc2M0YlZEYXZieDJmV2JNb1p0c0k?oc=5",
+          "sub_tag": "🏉🏐 ラグビー・バレー",
+          "sub_type": "frontier",
+          "headline": "上田綺世先発のリール、18分にムカウが痛恨の退場…ロリアンが",
+          "points": [
+            "「Yahoo!ニュース」より、上田綺世先発のリール、18分にムカウが痛恨の退場…ロリアンが終盤の2発で連勝達成に関する最新動向が報じられました。",
+            "詳細抜粋：Yahoo!ニュース...",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏉🏐 ラグビー・バレーの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "【ヤフコメで話題】「ドジャースの高額契約選手に厳しい視線」「パドレスの補強で勢力図変化も」 - ナ・リーグ西地区の勢力争いに注目集まる",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/14 07:23",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZSmxLNGxfQTdUdXptMDFpdjlLRDdra0VSMi1JcFY4SkFqekZrQ0Q2Q2Jac2NOaHhtZzhLN3FqR1hlUHRkR3lmVVo3ZW01ZlZIN3N3V0FqVDJMLWdlRjVmVW5uYjdzM0lyUzNIQnpxQ25qOUcyUGROY0x3VGoxaUU?oc=5",
+          "sub_tag": "⚾ MLB・米野球",
+          "sub_type": "normal",
+          "headline": "「ドジャースの高額契約選手に厳しい視線」「パドレスの補強で勢",
+          "points": [
+            "「Yahoo!ニュース」より、「ドジャースの高額契約選手に厳しい視線」「パドレスの補強で勢力図変化も」 - ナ・リーグ西地区の勢力争いに注目集まるに関する最新動向が報じられました。",
+            "記事内では「ドジャースの高額契約選手に厳しい視線」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "⚾ MLB・米野球の最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "「キレキレやん」久保建英、“急加速”からPK誘発！2試合連続の得点関与に「どんどん結果に繋がってきてる」「素晴らしいな」",
+          "source": "ABEMA TIMES",
+          "pub_date": "12/14 12:13",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81X2NmWUt1QjZqdXMzbEt3a0JrcExudENFRmZia1ZPRDFJa3Q3VkdyMHFGQldmaXVuMExuZU45ZUF1cWVYWUNXaE56cjdFY1JsYS01cA?oc=5",
+          "sub_tag": "⚽ 欧州サッカー",
+          "sub_type": "normal",
+          "headline": "「キレキレやん」久保建英、“急加速”からPK誘発！2試合連続",
+          "points": [
+            "「ABEMA TIMES」より、「キレキレやん」久保建英、“急加速”からPK誘発！2試合連続の得点関与に「どんどん結果に繋がってきてる」「素晴らしいな」に関する最新動向が報じられました。",
+            "記事内では「キレキレやん」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "⚽ 欧州サッカーの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        }
+      ]
+    }
+  }
+}
