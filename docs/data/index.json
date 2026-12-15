@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-14",
-  "total_days": 82,
+  "latest_date": "2026-12-15",
+  "total_days": 83,
   "dates": [
+    {
+      "date": "2026-12-15",
+      "updated_at": "12月15日 23:45",
+      "label": "12/15",
+      "summary_title": "中日・工藤監督、選手の走るフォーム「だいぶ良くなった」チーム”変"
+    },
     {
       "date": "2026-12-14",
       "updated_at": "12月14日 17:39",
