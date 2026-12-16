@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-15",
-  "total_days": 83,
+  "latest_date": "2026-12-16",
+  "total_days": 84,
   "dates": [
+    {
+      "date": "2026-12-16",
+      "updated_at": "12月16日 17:58",
+      "label": "12/16",
+      "summary_title": "工藤新体制で進む意識改革と走力強化"
+    },
     {
       "date": "2026-12-15",
       "updated_at": "12月15日 23:45",
