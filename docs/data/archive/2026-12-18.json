@@ -1,0 +1,434 @@
+{
+  "date": "2026-12-18",
+  "updated_at": "12月18日 07:51",
+  "categories": {
+    "dragons": {
+      "report": {
+        "analyzed_at": "12/18 07:51",
+        "title": "中日・工藤新体制の始動とNPBストーブリーグの動向",
+        "summary": "直近1週間の中日は、工藤新監督の下でナゴヤ球場の視察や走力メニュー導入など変革へ向けた動きが本格化。山井コーチのゴールデンスピリット賞受賞や選手たちの地域貢献も報じられ、NPB全体ではロッテ・小園の動向などが話題となった。",
+        "key_players": "工藤新監督は選手の走るフォームを評価し、キャンプインに向けた意識改革を促す。また、柳裕也投手の今季の振り返りや、育成1位の内藤崚投手の仮契約、山井大介コーチの受賞など、新体制を支える人材の動きが活発である。",
+        "outlook": "来年2月1日のキャンプインに向け、工藤ドラゴンズの厳しい練習や競争による現有戦力の底上げが最大の焦点となる。新加入選手や若手の台頭、ベテランの進化がチームにどう影響するか、ファンの期待が高まっている。"
+      },
+      "news": [
+        {
+          "title": "ドラゴンズ・村松選手らがプロの技伝授 美浜町で「レゴル」開催の小中学生向け野球教室",
+          "source": "中日新聞Web",
+          "pub_date": "12/17 17:02",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kUHE1WVZ5UFNBSUJZaTU5eS1fREJORUVHZFNaOWk2TzlHb00tVUNEaGRuVTRjM3paMGZEM1ktZ1pIRXFuUFhaU3JWemg5ZnBiQk1lSw?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "村松選手らが美浜町の野球教室で指導",
+          "points": [
+            "中日ドラゴンズの村松選手らが美浜町で小中学生向け野球教室を開催した。",
+            "参加した子供たちに向けてプロの直接指導を行い、技術の伝授を行った。",
+            "プロ野球選手が地域の子どもたちとふれあい、競技の普及と育成に貢献している。"
+          ],
+          "takeaway": "プロの直接指導を受けた子どもたちの中から、未来のスター選手が生まれるのか期待が高まります。",
+          "is_new": true
+        },
+        {
+          "title": "【ゴールデンスピリット賞】中日・山井大介投手コーチに山本昌氏が花束贈呈「後輩がこういう賞をいただいて誇らしく思う」工藤ドラゴンズにも期待「開幕戦からクライマックス・シリーズ」",
+          "source": "スポーツ報知",
+          "pub_date": "12/17 14:59",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nZXV4ekZ1dHdXaS1HeGxCTWtXeGJEenp5UE1fNkFUM0JRNzVjdmtMR0E1aElOVTBsem55eWZEN2VPSE9ockxSbENhZURvSzIyam5UcFlLM0JMX2k5eFp1Zm1R?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "山井コーチがゴールデンスピリット賞受賞",
+          "points": [
+            "中日の山井大介投手コーチがゴールデンスピリット賞を受賞し、山本昌氏から花束が贈呈された。",
+            "山本昌氏は後輩の受賞を誇らしく称え、新体制となる工藤ドラゴンズの戦いぶりにも期待を寄せた。",
+            "チームのレジェンドたちからも温かいエールが送られ、来季への大きな励みとなっている。"
+          ],
+          "takeaway": "球団の歴史を知るレジェンドたちの絆を感じさせるとともに、新体制への期待感が一層高まるエピソードです。",
+          "is_new": true
+        },
+        {
+          "title": "今シーズン活躍の要因は？ドラゴンズ柳裕也投手の本音に迫る 工藤新監督の印象も【ソブエスポーツ】（メ〜テレ（名古屋テレビ））",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/17 14:24",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCTk5QM3RZTzJ2XzFlZjgwZi1GSkJyVG5DREZod1NHUEN0NThVSGlZMTczRzNfT1BMcDRBblF2M1JiRG5xXzVmdUdEdTNkRGRqNU9kVFU1WnZfQ2ZSMWg4WC15NWY4NkVUM040S1B5MlNVTnBBTF9WY2JOZGFnU00?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "柳裕也投手が今季の活躍と新監督を語る",
+          "points": [
+            "中日ドラゴンズの柳裕也投手がメディアのインタビューに応じ、今シーズンの活躍の要因を明かした。",
+            "新たに就任した工藤新監督についての印象やチームへの思いについても率直に語っている。",
+            "エースとしての自覚とチームを引っ張る立場からの貴重な本音が引き出されている。"
+          ],
+          "takeaway": "選手本人の口から語られるシーズン振り返りと新体制への意気込みを知ることで、来季の応援がさらに熱くなります。",
+          "is_new": true
+        },
+        {
+          "title": "戦力外から77日…中日の“元ドラ3”が愛犬との2ショットを公開 引っ越し報告「ばいばいありがとう名古屋」",
+          "source": "ベースボールチャンネル",
+          "pub_date": "12/17 07:15",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wZzlFQlUteEFhUVpYMEE1WHRKaTI4U2FvSm1KT3M4YUZ2Um9BUTBndVo1SUw3WXFyd2U0b3ExY3lTTklxWUtRZlpfaFh0dkx2X1FTag?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "中日の元ドラ3選手が名古屋を離れる報告",
+          "points": [
+            "戦力外通告から77日を経過し、中日の元ドラ3選手が愛犬との2ショット写真を公開した。",
+            "ファンに向けて名古屋からの引っ越しを報告し、これまでの感謝の思いを伝えている。",
+            "プロ野球選手の厳しい現実と、新たな一歩を踏み出すアスリートの姿が描かれている。"
+          ],
+          "takeaway": "慣れ親しんだ街を離れる寂しさを乗り越え、次の舞台へ挑戦する元選手たちのセカンドキャリアを応援したくなります。",
+          "is_new": true
+        },
+        {
+          "title": "【ロッテ】25年セ２冠の小園海斗「パ・リーグでも、そういう活躍できたら」／一問一答",
+          "source": "日刊スポーツ",
+          "pub_date": "12/17 18:52",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZFpMZzZ0am45NnJ5dFJNN2d0U1BYcE9SX2tqQmRiOGx5ZnV4MUdJODJUWmdwal84YndhSU5zS0pZM3dmQUo2cW91RVhWcm1scFZrS3V5bGFqZzMwb05lMnlDV3QtNDN2eThwbk5ReWdBQWI0UVZVUmZhMTRoTHN3LTV2ckFMX05YdTZzR01wVQ?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "ロッテの小園海斗がパでの活躍に意欲",
+          "points": [
+            "25年シーズンにセ・リーグで2冠を獲得した小園海斗が、パ・リーグでの活躍へ意欲を示した。",
+            "報道陣の取材に対する一問一答の中で、新天地にかける強い決意と抱負を語っている。",
+            "異なるリーグでの新たな挑戦に向けた具体的な心境が明らかになった。"
+          ],
+          "takeaway": "移籍先でどのような化学反応を起こすのか、リーグをまたいだ大活躍への期待感が膨らみます。",
+          "is_new": true
+        },
+        {
+          "title": "ロッテ・小園海斗　史上３人目「両リーグ首位打者」の偉業へ意欲　「パ・リーグの方でも」…スーツ姿で出直しへ決意表明",
+          "source": "ｄメニューニュース",
+          "pub_date": "12/17 14:40",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa05JVDJHRTRoNGc4eDQ1SDFqMzNJMFNpM0dzVG5DQ3FmOGx3b01uR0YtNVkwaHJRR2h4VGVLbEFvQ2pJQjFfYlljVl91RXlVNTNTLVJiRjZodUt0TE5YVmt0cUdjSlpFSmVJUXZ3SVN5VllKYTNnV0YyTXh1VzZtUTdqc1nSAYoBQVVfeXFMUDNvZVZTbHJPOXRZaHFwTW1tNnEyeGtIWWtfc255Z21YLVZGV25zRVV5S1pjWVZuZV90anlQLVFmdHZ5a1RBYUdkbkdyb0k2bkpsbU15MXJyRUVDQWdGeFZSRUFrSkcxNnJxS0VaYXRMNThTOHFIMkI3UFhMYm02eHdfcXM5QmcwQXFR?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "小園海斗が両リーグ首位打者への偉業へ意欲",
+          "points": [
+            "ロッテに加入した小園海斗がスーツ姿で出直しの決意を表明し、取材に応じた。",
+            "史上3人目となる「両リーグ首位打者」という大偉業達成への強い意欲を示している。",
+            "新天地での新たなスタートに向け、気持を新たにして勝負のシーズンに臨む。"
+          ],
+          "takeaway": "前人未到の記録に向かって突き進む選手の高いモチベーションと、新天地での圧倒的なパフォーマンスに注目です。",
+          "is_new": true
+        }
+      ]
+    },
+    "jets": {
+      "report": {
+        "analyzed_at": "12/18 07:51",
+        "title": "千葉ジェッツの補強とイベント展開、Bリーグ最新動向",
+        "summary": "千葉ジェッツはアイラ・ブラウンの復帰や「ふなばしブーストデー」開催などコート内外で活発な動きを見せる。他方、Bリーグ全体ではBドラフト2027コンバインが開催されるなど、将来に向けた育成・編成のトレンドも進行中である。",
+        "key_players": "44歳のアイラ・ブラウンが千葉ジェッツに復帰し迫力あるダンクを誓う。また前所属のエルジー・ギルは宇都宮ブレックスへ加入。富樫勇樹の全アシストまとめ公開やプロデュース席の募集など、チームの核としての存在感も際立つ。",
+        "outlook": "12月18日の横浜ビー・コルセアーズ戦に向けた試合情報やLaLa arenaでの場外イベントに注目。上向く千葉Jが連敗脱出を狙う横浜戦でどのような戦いを見せるか、またBプレミア2026-27シーズンの激しい戦況から目が離せない。"
+      },
+      "news": [
+        {
+          "title": "【試合情報】12/18 千葉ジェッツvs.横浜ビー・コルセアーズ [Resona Group B.LEAGUE 2026-27 SEASON]",
+          "source": "千葉ジェッツ",
+          "pub_date": "12/18 01:01",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kSFlSdUphZE1WRUN0THBwdG1aMGhtU0o2cnhVbXlnM01xSHA3RE0xTWRCM1Q2d3lPeWVqc0J0Y1AtSldVQ3dFNFhhcG96eWs?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "千葉ジェッツ対横浜BCの試合開催",
+          "points": [
+            "Resona Group B.LEAGUE 2026-27シーズンにおける千葉ジェッツと横浜ビー・コルセアーズの対戦試合情報が発表されました。",
+            "Bリーグの強豪として知られる千葉ジェッツの最新の試合日程や対戦カードが確認できる重要な告知となっています。",
+            "Bリーグは日本国内で急速に人気を高めているプロバスケットボールリーグであり、高速かつ迫力ある攻防が魅力です。"
+          ],
+          "takeaway": "強豪同士の激突が予想される一戦であり、両チームの戦術や注目選手の躍動をリアルタイムで追うのが大きな醍醐味です。",
+          "is_new": true
+        },
+        {
+          "title": "前千葉ジェッツのエルジー・ギルが宇都宮ブレックスへ加入「また日本に戻ってこられて本当に嬉しいです」",
+          "source": "www.bleague.jp",
+          "pub_date": "12/17 15:55",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mOXhDb0dCUkhmUWk5OGhfc19CUktEZzhKVnc2dkRLWGdKZ1BiakVLSlo1RjNTS1dMNUlWdk8yLVdZSzZsVmxNQ2hoM01sWWp3Z2lBMDNDejdKY2lNanQtTDR5cw?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "元千葉のギルが宇都宮へ加入",
+          "points": [
+            "かつて千葉ジェッツに在籍していたエルジー・ギル選手が、宇都宮ブレックスへ新たに加入することが正式に発表されました。",
+            "本人は日本に戻ってこられたことへの喜びをコメントしており、新天地での活躍に向けて意気込みを語っています。",
+            "Bリーグでは選手が他クラブへ移籍する際のストーリーや、古巣対戦などのドラマチックな展開がファンの心を掴みます。"
+          ],
+          "takeaway": "知る人ぞ知る実力派プレイヤーが日本バスケットボール界に戻ってきたことで、対戦相手として古巣と相まみえる瞬間が楽しみです。",
+          "is_new": true
+        },
+        {
+          "title": "【Bﾌﾟﾚﾐｱ26-27】千葉ジェッツ vs 名古屋ダイヤモンドドルフィンズ【ワイ氏の反応】",
+          "source": "Basketball News Times",
+          "pub_date": "12/16 21:30",
+          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOS0VSRmsyVVcxR2ozQ19hR0c5Y2ZIaHNlaEhieWtGMTNfajhlaEpKVmoxWFJGUWhkVU5SdTMyczN1MTBWWWNVWDZEODNtQ2JnTWZQOHY0dmxfOW1JemhtN2ZwdVh0Q21IS2hqQTc5SnRqUFhFdjBtTl9WRU1HRUVCZmdsOHV3VHNVQkNoa3NldkppWWJ5Ml9oNnhwOWtYMW5oUmtXMVY5SERuUk9iZTd4U2ZRdW9XaW9hY3d5a2xUOWNKeXhoTXAxZFhaX1h5Z1paS1p5dVR5VVpwLTRkc1BlejdqSnktcmFHUUJFX3hqTTcxQVRJdU1oaDhMb3R2RGhmazI4OVBwVlZ5Y3NsSE9OdmlvU19YTXJnUldfVWk2MXgtUG5saUpNRHVkMFpmVlJTX2RiLVRIM044TVhaOXRLRnV5MWxvWVk?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "千葉対名古屋Dの試合をファン目線で解説",
+          "points": [
+            "2026-27シーズンのBプレミアにおける千葉ジェッツ対名古屋ダイヤモンドドルフィンズのカードに関する反応動画です。",
+            "ファンやメディアの間で注目を集める好カードの展開や見どころについて、独自視点での解説が行われています。",
+            "BリーグのトップカテゴリであるBプレミアは、世界基準の競技水準とアリーナエンターテインメントを追求しています。"
+          ],
+          "takeaway": "熱狂的なサポーターの視点や試合後の生々しい反応に触れることで、試合結果だけでは見えないバスケの奥深さを楽しめます。",
+          "is_new": false
+        },
+        {
+          "title": "44歳のアイラ・ブラウンが千葉ジェッツに復帰「まだまだ迫力あるダンクを決めたい」",
+          "source": "バスケットボールキング",
+          "pub_date": "12/15 18:59",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HdlpQalowWkhXQnpMRWtPZHdoQlFHc3pnQTZfRXoyOFNYSm5XOXRYMEZVeU9ETkVZbzEwOTVmUk5BUnUyeVg3R19ZN3JwQUhHM2RMTEFnLTdIUUVsNkw1VE1DQUE5UnY2YXpr?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "44歳のアイラ・ブラウンが千葉に復帰",
+          "points": [
+            "ベテランのアイラ・ブラウン選手が44歳にして千葉ジェッツへの電撃復帰を果たし、大きな話題となっています。",
+            "本人は「まだまだ迫力あるダンクを決めたい」と語っており、年齢を感じさせない高い身体能力と闘志健在をアピールしました。",
+            "バスケットボールは跳躍力とパワーがダイレクトに勝敗を分けるスポーツであり、ベテランの経験値と融合する姿は圧巻です。"
+          ],
+          "takeaway": "レジェンド級のベテランがコートで見せる驚異的なダンクシュートや勝負強さは、世代を超えて見る者の心を熱くさせます。",
+          "is_new": false
+        },
+        {
+          "title": "Bドラフト2027コンバイン開催…境アリームをはじめとする選抜24名が最終スクリメージに出場",
+          "source": "www.bleague.jp",
+          "pub_date": "12/17 23:40",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SRFItX2xXRWpLRDNWZzNGbkE2M0kzWGxYWFltTmRnckstS3JNdFdzUE1WajNRbmZCZlEwTUVLbDduQWlPVHJlRHhBbjkyZl9jUHVBV25WMGxQci1EQllnXzdVSQ?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "Bドラフト2027コンバインが開催",
+          "points": [
+            "将来のBリーガーを発掘する「Bドラフト2027コンバイン」が開催され、境アリームら選抜された精鋭24名が最終スクリメージに出場しました。",
+            "次世代を担う若手選手たちがプロスカウトの前で自身のポテンシャルを証明する重要なトライアウトの場となっています。",
+            "米国のスポーツ文化で馴染み深い「ドラフト制度」を導入したBリーグは、育成型プロリーグとして進化を続けています。"
+          ],
+          "takeaway": "未来の日本代表やスター選手がまさに生まれようとする瞬間であり、選手の原石としての能力を見比べる独特の面白さがあります。",
+          "is_new": true
+        },
+        {
+          "title": "1/27(水)富山戦 「グラッキー」がやってくる!",
+          "source": "アルバルク東京",
+          "pub_date": "12/17 13:59",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kdmxjN2FOMnJkb0xQMWFWR21XXzZJM0dzdU1DTHB6SmxZWkp5U0pmZUpPVEc1MnVyZjQzeHBZUFBEdWxBWEluMHhGcFhDLTZfNkZqR3VETHNYWkVJMW9lOW9GOWVrM0xrQmZQUDBWSlFPd05Z?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "1/27富山戦にグラッキーが来場決定",
+          "points": [
+            "1月27日に開催される富山戦において、マスコットキャラクターの「グラッキー」がアルバルク東京の会場にやってくることが告知されました。",
+            "試合だけでなく、マスコット同士の交流やアリーナ全体を巻き込んだエンタメ企画がファンに提供されます。",
+            "Bリーグの試合会場はスポーツ観戦の枠を超えて、誰もが楽しめる一大テーマパークのような空間として地域に根ざしています。"
+          ],
+          "takeaway": "試合の勝敗だけでなく、愛嬌のあるマスコットの登場によってファミリー層や初めて観戦する人でも心から楽しめる空間が広がります。",
+          "is_new": true
+        }
+      ]
+    },
+    "motorsport": {
+      "report": {
+        "analyzed_at": "12/18 07:51",
+        "title": "日本人初F1アカデミー参戦決定とホンダの未来",
+        "summary": "直近1週間は佐藤こころのF1アカデミー日本人初参戦や、ホンダHRC安田次期社長による2030年以降のF1継続参戦に向けた開発準備表明など、日本勢の未来を左右する重要ニュースが相次ぎました。",
+        "key_players": "佐藤こころがTGRハースからF1アカデミー参戦を決めたほか、MotoGPで小椋藍が日本プロスポーツ大賞「敢闘賞」を受賞。インディカーではコルトン・ハータがF1よりインディ500を選び話題となりました。",
+        "outlook": "ホンダの2030年以降のF1体制の行方や、佐藤こころのF1アカデミーでの走り、そしてインディカーへ挑むアレックス・ダンや佐藤琢磨らの挑戦など、新体制や日本人若手ドライバーの活躍に注目が集まります。"
+      },
+      "news": [
+        {
+          "title": "【F1】佐藤こころ、日本人初のF1アカデミー参戦決定 TGRハースから「最初から結果で応えられるよう全身全霊で」",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/17 21:25",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JSHNoTHIxb3QtS2V6eGYwd1BuNDVUS00tejQ2QklOeUJIT2dPQ0lqdW5hMUlaWUxRbDhhVmRxSzVaMUtycENWQUdURkkwT1pXX2t3TXpJUWpHZ0tyN3NvVHllMDdnRzc3VkdxQVlVRW1KSXBPWmduazdGMG5wdXc?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "佐藤こころ、日本人初のF1アカデミー参戦決定",
+          "points": [
+            "18歳の佐藤こころ選手がTGRハースF1チームからF1アカデミーに参戦することが発表された。",
+            "日本人ドライバーとして史上初となる歴史的な快挙であり、関係者の夢が形となった。",
+            "F1直属の育成カテゴリーであり、世界最高峰の舞台を目指す若き才能の登竜門として注目されている。"
+          ],
+          "takeaway": "世界最高峰F1への扉を開く歴史的な挑戦であり、日本人女性ドライバーが世界の頂点を目指す新たな歴史の目撃者となれる。",
+          "is_new": true
+        },
+        {
+          "title": "TGRハースF1チームから佐藤こころ選手が「F1 Academy」参戦決定 日本人ドライバーとして史上初！（Car Watch）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/17 19:29",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsZnZIN1MtRmFMZkxiWFBYdWZPMjctNDlPUHVITzgtSktGV1NaOXl5Szg3RF91ZVpDdVcwTlBZOTl5blNpTndVUy1uaE90Yk5nbGlMNXNuTEktc2RrYjRTd2tOdTZBSkthN0FYOG5zMGF1dG5Qbl81WlFla2tZR3M?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "佐藤こころがTGRハースからF1アカデミー参戦",
+          "points": [
+            "TGRハースF1チームより、佐藤こころ選手のF1アカデミー参戦が正式に決定した。",
+            "日本人ドライバーとして史上初という快挙を達成し、本人も「全身全霊で」と意気込みを語っている。",
+            "モータースポーツの最高峰を目指す次世代育成カテゴリーで、世界を相手にどのような走りを魅せるか期待される。"
+          ],
+          "takeaway": "日本のモータースポーツ界に新たな道を切り拓く若き才能の挑戦をリアルタイムで応援できる最高の機会である。",
+          "is_new": true
+        },
+        {
+          "title": "日本人初！18歳の佐藤こころ、F1アカデミー参戦決定！トヨタ豊田章男会長とハースF1小松代表が描いた夢が形に (TopNews)",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/17 18:48",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0cwdnBFUzBlT1hYQ0xtRGt0a0wzVWZxU0tobUZpSW9lUURING4yREZUeGwtNUJVNTNfVmh0WFVXQ0VQM29WVWRXN05ORjAyWUFsX2hNa0FSYVFRTkJTSUZkNm5qWGhNSk9VZUVjRnlsVDdRbGNqdURDZmtHMTR6am1sZVNOWkJLaWxsNUpR?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "18歳・佐藤こころのF1アカデミー参戦が決定",
+          "points": [
+            "18歳の佐藤こころ選手が日本人初となるF1アカデミー参戦を果たすことになった。",
+            "トヨタの豊田章男会長とハースF1の小松代表が描いてきた夢のプロジェクトが具体的に結実した。",
+            "世界最高峰のF1へ繋がる重要な育成カテゴリーにおいて、日本代表としての活躍が期待されている。"
+          ],
+          "takeaway": "トップトップのリーダーたちが後押しした夢のプロジェクトであり、世界の舞台での日本人ドライバーの躍進を見逃せない。",
+          "is_new": true
+        },
+        {
+          "title": "小椋藍が日本プロスポーツ大賞「敢闘賞」を受賞！ MotoGP初優勝で22年ぶりの快挙、日本GP競技監督の高谷克実氏もスポーツ功労者に",
+          "source": "Webikeプラス",
+          "pub_date": "12/17 18:30",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uQnhzT19hNkdnT3NrY09ZcGtGd0RJR3RuUkJpTkdVUWJlcUg5TjlmRjB1Mi12eE1YSGxMemswNHdIbnhfREJXXzZZZ0c1dlpKV0E?oc=5",
+          "sub_tag": "🏍️ MotoGP",
+          "sub_type": "normal",
+          "headline": "小椋藍が日本プロスポーツ大賞「敢闘賞」を受賞",
+          "points": [
+            "小椋藍選手が日本プロスポーツ大賞の「敢闘賞」を受賞し、MotoGP初優勝の偉業が高く評価された。",
+            "MotoGPでの日本勢による受賞は22年ぶりとなる歴史的な快挙を達成している。",
+            "同日には日本GP競技監督の高谷克実氏もスポーツ功労者として顕彰されるなど、二重の喜びとなった。"
+          ],
+          "takeaway": "世界最高峰の二輪ロードレースで歴史を塗り替えた日本人の凄さを改めて実感し、さらなる世界での活躍に胸が熱くなる。",
+          "is_new": true
+        },
+        {
+          "title": "フォード・レーシングMスポーツが2027年WRC参戦体制発表。WRC2王者新加入にセスクス、ユルゲンソンも残留",
+          "source": "autosport web",
+          "pub_date": "12/17 15:12",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Xa1ROYVg4d3hwUjJUdUN6SmZhYVV5QThkcDdtYjYzTTFSSElRRXpsVWpuNktmd2hSc0E3S1NPSi1ySk1BQXFtYjVlTQ?oc=5",
+          "sub_tag": "🚗 WRC・ラリー",
+          "sub_type": "normal",
+          "headline": "フォードMスポーツが2027年WRC参戦体制を発表",
+          "points": [
+            "フォード・レーシングMスポーツが2027年シーズンのWRC参戦体制を新たに発表した。",
+            "WRC2王者のセスクスが新加入し、ユルゲンソンもチームに残留する布陣となっている。",
+            "過酷な未舗装路や雪道を駆け抜ける世界ラリー選手権（WRC）において、新体制の走りに注目が集まる。"
+          ],
+          "takeaway": "世界中のあらゆる環境を駆け抜ける過酷なラリー競技で、新進気鋭のドライバーたちがどうマシンを操るか目が離せない。",
+          "is_new": true
+        },
+        {
+          "title": "「発言には十分に責任を持たせる」HRC安田次期社長が語る“青天の霹靂”だった就任の舞台裏と、ホンダF1の展望",
+          "source": "autosport web",
+          "pub_date": "12/16 21:18",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yenh3VUFzTTh3RW9xUldMSV9mNmZsS3B3LVNRZ1g2M2JOX1VqSURRSXhxZ3c4d1JGbXp2Z1VvdGFHOUNqUWlj?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "HRC安田次期社長が語る就任の舞台裏とF1の展望",
+          "points": [
+            "HRCの安田次期社長が就任の舞台裏を明かし、“青天の霹靂”であった心境を語った。",
+            "「発言には十分に責任を持たせる」という方針のもと、ホンダのF1における今後の展望が語られている。",
+            "最高峰のモータースポーツ活動を支える組織のトップとしての決意と、未来への戦略が注目されている。"
+          ],
+          "takeaway": "F1という世界最高峰の舞台で戦うホンダの裏側と、次世代を率いるリーダーの強い覚悟を知ることができる。",
+          "is_new": false
+        }
+      ]
+    },
+    "world": {
+      "report": {
+        "analyzed_at": "12/18 07:51",
+        "title": "井上尚弥の東京ドーム挑戦と八村塁の電撃移籍が激震",
+        "summary": "直近1週間は、井上尚弥の3・9東京ドームでのWBCフェザー級王座挑戦決定や、八村塁のナゲッツ電撃移籍が大きな話題となった。また、村上宗隆の日本プロスポーツ大賞殊勲賞受賞やPDCダーツでの日本人選手の健闘など、世界各地で多様なスポーツの熱戦が展開された。",
+        "key_players": "日本男子初5階級制覇に挑む井上尚弥がリスクを恐れぬ気合を見せ、NBAでは八村塁が背番号「8」でナゲッツに加入。デビン・ブッカーが10季連続複数回の40得点を達成し、MLB移籍1年目で35本塁打を放った村上宗隆が殊勲賞を受賞した。",
+        "outlook": "3月9日に迫った井上尚弥の東京ドーム決戦での歴史的快挙への期待が高まる。また、新天地ナゲッツでの八村塁の起用法や、ラグビー・リーグワンの各チームの地元初戦、インドのカバディプロリーグなど、国内外の多彩な競技の盛り上がりに注目が集まる。"
+      },
+      "news": [
+        {
+          "title": "【PDC世界ダーツ選手権2026/27】酒井素、バンティング相手に痛恨の9本ミス…第1セット奪取目前からストレート負け 「おジャ魔女」入場は今年も話題に",
+          "source": "Sporting News JP",
+          "pub_date": "12/18 07:25",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWGlRRnpPLW5ISk1EUGVDZ2g1RDBlWUp5WUkzbHFvMlpLd09PZDlHWVQyeEZ6UVExLVNpczhlY0tNSWpDcHNEWTdGTEF4S0NFcy1taEFHYzRfQkEzakFJck9LSHVrUTMyM2w2ZFBXUHdrRjNHNzRDUmRycFRKN1VYNG5QWU5hN2pzaksxV1BTOW90R3JkTHFmRTVoVGpNYXFER2VxcU5vMjRsRWtBQTlZ?oc=5",
+          "sub_tag": "🌏 地域熱狂：PDCダーツ(英国・欧州)",
+          "sub_type": "unique",
+          "headline": "酒井素は熱狂のアリーナでストレート負け",
+          "points": [
+            "PDC世界ダーツ選手権の初戦で、日本の酒井素が元王者のバンティングと対戦しストレート負けを喫した。",
+            "酒井は第1セット奪取目前まで迫るも、痛恨の9本ミスが響き惜しくも勝利を逃す結果となった。",
+            "イギリスやオランダ等で数千人が仮装して大合唱するPDCダーツでは、酒井の「おジャ魔女」入場も大きな話題を呼んだ。"
+          ],
+          "takeaway": "数千人の観客が仮装して大合唱する独特の熱気と、一瞬のミスが勝敗を分けるプロダーツの緊迫した駆け引きを楽しもう。",
+          "is_new": true
+        },
+        {
+          "title": "リーグワン2部の九州、今季初勝利へ 20日に地元初戦「80分間走りきる」",
+          "source": "西日本新聞me",
+          "pub_date": "12/18 06:00",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94cVl1cHRzR19aaDZxR2NfVnNEWHZjTkZablN1cVhqajJmdE9JOTl0b0ZJU185bm9scFY0TlJrSjZEbXkxWW94cEpNR2JyVkVOOTNuYUJB?oc=5",
+          "sub_tag": "🏉🏐 ラグビー・バレー",
+          "sub_type": "frontier",
+          "headline": "九州がリーグワン2部で今季初勝利へ挑む",
+          "points": [
+            "ラグビー・リーグワン2部に所属する九州が、今季初勝利を目指して20日に待望の地元初戦を迎える。",
+            "チームは「80分間走りきる」ことを誓い、勝利に向けた意気込みを強く持って試合に臨む構えを見せている。",
+            "地域密着型で展開されるラグビーの熱い試合において、運動量とチーム一丸となった戦いぶりが勝敗のカギを握る。"
+          ],
+          "takeaway": "最後まで体を張って80分間走り抜くラグビー特有の激しいぶつり合いと、地元ファンの前での初勝利の瞬間を見逃すな。",
+          "is_new": true
+        },
+        {
+          "title": "井上尚弥「3・9東京ドーム決戦」、WBCフェザー級王座挑戦へ 王者陣営は「勝機ある」と自信...米メディア - J",
+          "source": "J-CAST ニュース",
+          "pub_date": "12/17 17:40",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LajM2ZmlxRnF2eDlRTExwa28yOWVCVVgwMWNyTHFPRTByYUd2eGdtTnJnVVc1M2tVblBiZmxYUUg3YkMzMXVDcHpQZTdhUUZoaHAxZDh1R0RwVWVkVTBZ?oc=5",
+          "sub_tag": "🥊🥋 UFC・世界格闘技",
+          "sub_type": "frontier",
+          "headline": "井上尚弥が3月9日に東京ドームで王座挑戦",
+          "points": [
+            "ボクシングの井上尚弥が3月9日に東京ドームでWBCフェザー級王座への挑戦を果たすことが報じられた。",
+            "対戦相手の王者陣営からは「勝機がある」との自信を示すコメントが飛び出し、米メディアでも大きな注目を集めている。",
+            "世界最高峰の技術とスピードがぶつかり合うビッグマッチとして、ボクシングファンのみならず世界中から熱視線が注がれている。"
+          ],
+          "takeaway": "聖地・東京ドームで繰り広げられる最高峰の階級挑戦マッチ。一瞬たりとも目が離せないスリリングな攻防を目撃しよう。",
+          "is_new": true
+        },
+        {
+          "title": "デビン・ブッカーが故郷ミシガンで40得点 NBA史上5人目となる「10季連続複数回の40得点超え」を達成",
+          "source": "籃球地帶",
+          "pub_date": "12/17 18:38",
+          "link": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxPX0hYUTZUekZ0ai1jcmZleW8yelhPVjU0X1p2dVpBMEFZSVVrc01ZV3hqUG5PS1FfTGtGTDBBb05NdzNiYlJ0VURxNml5QXFBbVZ4Yms0TFNpRHpBR2V0d2w0Y19KV1BmOU54RGNZWEpiQ2RFWWtIejlGOGJXY2tZSTBkcjJLVjJsOEtfczNuU3Y2ci1YYkdWUkN4bnVOODBkckhEM3BNcU1OQ20wX3ZBQVFfNjVxOENlR2RaLXZRRHUzZUpPYmxjU1RFZVV1eFVsSmN6X2w3Z3JjVHhsa2tvQUh2Q2lJMFBEOW5xT1U4T09YZ2RoN2xwSENBVGtQOVVMMEIycG13RGRLWEk5dVZuV1N6SHJvS1pEbzJab0RQSkZxLXVJWUVXR0RRWEluazFtTDB4OUNtY3UtRlpGUFkzUndYeFh1bmFlMWhNbG13SXdiY2NKalZBR3FheEd2RlQtQ3Z6VE1Yb3R0VUlfbHVvbjlWcEp4a0xqclRUMjBDdXVFVXJrMkE4TWROTXhvdjhScDdHTHFEaHhjZXhnc045WEZ2Z3ZZWERRa0pjNk5YRE9CbWtITzBwaWUxVVFqZ1U4MDlHUDNVWUd2NmZwMFZRWEpmNjVjdS1oem9VR2hOcEdNTTBLSWJGYXdRYjFCM3Rsck15Z0pHbEZEd29rR0l0TXBTS1NXcnpfQ1RpSG9mUGRCaUo0SWxZMzgxUHZVakF1V3JnaWhxY0pVY25NeGg5TnhjcDRGa3BFbElncVJCSzJPM2c?oc=5",
+          "sub_tag": "🏒 NHL・氷上ホッケー",
+          "sub_type": "frontier",
+          "headline": "デビン・ブッカーがNBA史上5人目の快挙",
+          "points": [
+            "デビン・ブッカーが故郷ミシガンでの試合で40得点をマークし、チームの勝利に大きく貢献した。",
+            "この活躍によりNBA史上5人目となる「10季連続複数回の40得点超え」という歴史的な大記録を達成した。",
+            "得点力と勝負強さを長年にわたり証明し続ける、現代NBAを代表するトッププレイヤーの圧倒的な実力が示された。"
+          ],
+          "takeaway": "試合を支配する圧倒的なスコアラーが見せる、勝負どころでの怒涛の連続得点と驚異的なシュートテクニックに酔いしれよう。",
+          "is_new": true
+        },
+        {
+          "title": "【MLB】村上宗隆、日本プロスポーツ大賞「殊勲賞」受賞も「もっともっと精進」 日本選手メジャー1年目最多の35本塁打",
+          "source": "サンスポ",
+          "pub_date": "12/17 18:36",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk5UbXd6T2RFczRiWWdPY1NEUTN3Y21YMXZ6Z2xCVHZuRjRiSmpJVl9RVjRrLV9nZWI4OHlDYXhNRVU3ODY2cEJxSzdLeXA2dWsyakh5MnlJX0VRNUNqZDllRVdlNmVtZ0JEVy1TdXJwbjBRckNicFhmUVE2MmNPeXZrMDF2NHlYQXd2d2g3NW1NQQ?oc=5",
+          "sub_tag": "⚾ MLB・米野球",
+          "sub_type": "normal",
+          "headline": "村上宗隆が日本プロスポーツ大賞の殊勲賞を受賞",
+          "points": [
+            "MLBで日本人選手メジャー1年目最多となる35本塁打を放った村上宗隆が、日本プロスポーツ大賞の「殊勲賞」を受賞した。",
+            "受賞に際して「もっともっと精進」とさらなる高みを目指す謙虚かつ強い向上心をメディアの前で語っている。",
+            "世界最高峰のメジャーリーグという厳しい舞台において、ルーキーイヤーから圧倒的なパワーを見せつけた。"
+          ],
+          "takeaway": "世界最高峰の投手たちが投じる剛速球や変化球を豪快にスタンドへ叩き込む、アーチストとしての迫力と確実性を堪能しよう。",
+          "is_new": true
+        },
+        {
+          "title": "八村塁が開幕2か月でナゲッツに電撃移籍 「いらっしゃい、八村塁」とチームが歓迎 背番号は「8」に（2026年12月16日掲載）",
+          "source": "日テレNEWS NNN",
+          "pub_date": "12/17 16:20",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wRzMtVFFnc09PT0JzMENjakJXTm1ENWVnRnZEY1h2MmpqRDBjSzkzeG0tYlJHSmVxSG1rNVBSdEFnX21LWGNIWlF1MkUzMUdWblFkMDRHS0liM1JRMGlBRXdjS0pSOTRYUHpIQjhlUENfazJqZ3hxQWt6UQ?oc=5",
+          "sub_tag": "🏀 NBA・米バスケ",
+          "sub_type": "normal",
+          "headline": "八村塁がナゲッツへ電撃移籍、背番号は8",
+          "points": [
+            "NBA開幕から2か月を経過したタイミングで、八村塁がナゲッツへ電撃移籍することが明らかになった。",
+            "新天地のチームからは「いらっしゃい、八村塁」と温かい歓迎を受け、背番号は「8」に決定した。",
+            "強豪ナゲッツの一員として新たな役割を担い、シーズン中盤以降のチームの躍進に貢献することが期待されている。"
+          ],
+          "takeaway": "世界最高峰の戦術眼とフィジカルがぶつかるNBAで、新天地のユニフォームを纏った八村がいかにチームにフィットするか注目だ。",
+          "is_new": true
+        }
+      ]
+    }
+  }
+}

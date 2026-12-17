@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-17",
-  "total_days": 85,
+  "latest_date": "2026-12-18",
+  "total_days": 86,
   "dates": [
+    {
+      "date": "2026-12-18",
+      "updated_at": "12月18日 07:51",
+      "label": "12/18",
+      "summary_title": "中日・工藤新体制の始動とNPBストーブリーグの動向"
+    },
     {
       "date": "2026-12-17",
       "updated_at": "12月17日 09:58",
