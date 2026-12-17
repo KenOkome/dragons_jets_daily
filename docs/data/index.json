@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-16",
-  "total_days": 84,
+  "latest_date": "2026-12-17",
+  "total_days": 85,
   "dates": [
+    {
+      "date": "2026-12-17",
+      "updated_at": "12月17日 09:58",
+      "label": "12/17",
+      "summary_title": "工藤新体制で意識改革が進む中日とNPB各球団の動向"
+    },
     {
       "date": "2026-12-16",
       "updated_at": "12月16日 17:58",
