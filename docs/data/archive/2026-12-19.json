@@ -1,0 +1,434 @@
+{
+  "date": "2026-12-19",
+  "updated_at": "12月19日 07:51",
+  "categories": {
+    "dragons": {
+      "report": {
+        "analyzed_at": "12/19 07:50",
+        "title": "工藤中日新体制の始動とオープン戦日程決定",
+        "summary": "工藤新監督の下で変革が進む中日。来春オープン戦は12球団最多タイの19試合が発表され、又吉克樹の監督付広報就任など新体制の準備が着々と進行中。また、セ・リーグの指名打者導入も話題に。",
+        "key_players": "又吉克樹が来年1月から工藤監督付広報に就任しチームスタッフとして再出発。また、ブライト健太の闘病生活や山井大介コーチのゴールデンスピリット賞受賞など、選手・指導者の様々な動きが報じられた。",
+        "outlook": "工藤監督が導入を明かすタイム設定走力メニューなど、キャンプインに向けた意識改革やチームの変革に注目。楽天と最多6試合を戦う春季オープン戦での新戦力や戦術の仕上がりが今季の見どころとなる。"
+      },
+      "news": [
+        {
+          "title": "◆中日の2027年オープン戦日程：中日スポーツ・東京中日スポーツ",
+          "source": "中日新聞Web",
+          "pub_date": "12/18 19:10",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFWkJPZFFyUHRSSzNfYXB4cGZBdTIzRi1fbU9jcTVvZ3dWQm9qNGJxUWtUUGxERHh5VlY0QWF5YWFWc0l0S3VobUk3OGVBWFRIcWh1bg?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "中日の2027年オープン戦日程が発表",
+          "points": [
+            "中日新聞Webより、中日ドラゴンズの2027年シーズンに向けたオープン戦の日程が報じられた。",
+            "球団の公式発表や詳細なスケジュールに向けたファンや関係者の関心が高まる情報となっている。",
+            "プロ野球の春季キャンプからオープン戦へと続くシーズンインに向けた重要なスケジュール公開である。"
+          ],
+          "takeaway": "シーズン開幕へ向けてチームがどのように調整を進めていくのか、未来のスケジュールから戦いへの期待が高まります。",
+          "is_new": true
+        },
+        {
+          "title": "中日ドラ1・ブライト健太（27）“うつ病で現役引退”の舞台裏「車で吐いて球場で吐いて…」ムードメーカーの闘病生活と現在地【news23】（TBS NEWS DIG Powered by JNN）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/18 19:00",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11SHJzR05zakZOVW1XNXFISEdlN3JENFJuVDllQ2VpaGN2QVlJUTFqQ3JyRnBJeDVmRkc3dUtwRHJSRHFKdWJYa0w5SFkyb0tBNzBSU2dBNVZ2bVBKTExhMEJLaWZzZE14MHV1bzVxTnRKM3E4REp3b2ZSdTVQazA?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "ブライト健太選手のうつ病闘病と現在地",
+          "points": [
+            "中日のドラフト1位であるブライト健太選手が、うつ病による現役引退の舞台裏をメディアで告白した。",
+            "車や球場で吐いてしまうほどの過酷な闘病生活を送りながら、チームのムードメーカーとして葛藤した。",
+            "困難な状況を乗り越えようとする選手の知られざる苦悩と、その現在地が明らかにされている。"
+          ],
+          "takeaway": "華やかなプロの世界の裏にある選手の知られざる苦悩と、懸命に病と向き合う姿に胸が熱くなります。",
+          "is_new": true
+        },
+        {
+          "title": "工藤中日、来春オープン戦は12球団最多タイ19試合 開幕戦で激突の松井巨人とは対戦なし、楽天と最多6試合",
+          "source": "中日新聞Web",
+          "pub_date": "12/18 18:45",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85TWxXMU5iTkZydUJTSjZRRHVpM3VXMy1zYTJrRGhfUWpZRk1aN0FOMzNvNGVrcFhBalRvZVBPUEdCVTM2RVpjWkRKNGY4T29ybS1QTg?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "工藤中日、来春オープン戦は12球団最多19試合",
+          "points": [
+            "来春のオープン戦で中日は12球団最多タイとなる19試合を戦うスケジュールが組まれた。",
+            "開幕戦で激突する松井巨人とは対戦がなく、楽天戦が最多の6試合組まれる異例の編成となった。",
+            "新体制となる工藤中日がいかに実戦経験を積み、開幕へ向けてチームを作り上げるかが注目される。"
+          ],
+          "takeaway": "開幕戦の相手である巨人とは対戦せず、楽天と最多試合を戦うという異例の調整過程から目が離せません。",
+          "is_new": true
+        },
+        {
+          "title": "【中日】又吉克樹、来年１月から工藤監督付広報就任「次はチームスタッフとしてドラゴンズを…」（日刊スポーツ）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/18 16:14",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iUDVGSlBCRm5ib2FPWi1LaUtyRDM5QzhxZnRRUG1KQk5zdmtvRDQ5VGFEdVNQdGdQN3VqWjIzcjM0SWZ3djVHMUlOWXo2ZmZUcG9XT1Y3WHh3NHppOVBXMDk4TG9PQmdGV1VNS2xlR21EbjRJVGc0X0YwSmU4NTA?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "又吉克樹が来年1月から工藤監督付広報に就任",
+          "points": [
+            "中日の又吉克樹が来年1月より新たに工藤監督付の広報に就任することが日刊スポーツ等で報じられた。",
+            "選手からチームスタッフという立場へ変わり、今後は違った角度からドラゴンズを支えていくこととなる。",
+            "球団を熟知する元選手がスタッフとして現場に入ることで、監督とチームの橋渡し役としての期待が大きい。"
+          ],
+          "takeaway": "グラウンドを離れた又吉氏が、今度は工藤監督の側近広報としてどのようにチームを支えるのか非常に楽しみです。",
+          "is_new": true
+        },
+        {
+          "title": "【プロ野球クイズ】2年連続で異なるリーグのMVPに輝いた巨人選手は？（THE21オンライン）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/18 17:01",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXYXRqQUppOHhJY1lRTEE1QWVEckItekRZR1YzWXE1V1NEMTZpUTR0MEMzN2xZS1QzRXFxWlhtdGJBTXRXUWF6NnJldVoyb3VLWFpsUlF5RzAzWEFLcC1fb2pacUEyN1gxMDdEYzk3c1AwXzEzV0drUDJoLXJpaW8?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "2年連続で異なるリーグのMVPに輝いた巨人選手",
+          "points": [
+            "THE21オンラインにて、プロ野球の歴史を振り返る「2年連続で異なるリーグのMVP」に関するクイズが出題された。",
+            "日本プロ野球の長い歴史の中でも非常に珍しい、リーグをまたいだ快挙を達成した選手にスポットが当てられている。",
+            "ファンの野球知識や過去の名選手に関する記憶を呼び起こす、楽しめる企画記事となっている。"
+          ],
+          "takeaway": "日本プロ野球の歴史的快挙を振り返りつつ、自身の野球知識を試して楽しめる興味深いクイズ企画です。",
+          "is_new": true
+        },
+        {
+          "title": "セ・リーグ指名打者導入がDeNAに“追い風” それでも29年ぶりリーグ優勝に残る「懸念点」（AERA DIGITAL）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/18 10:30",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvZFlXRVZ4YmtGSlh6aUR1S3pmRGl1cFZteWVydV8ydG14NHQ2eHZJUU9HVWttczBuTllodzFqLUl6ZUNkel85anpfNHpsblgydTZIUG5YU0pnaTN5VDBXMHlzNjV0TDBBaUFjUHVTb1BPR2lGMVI5YUoxYnRxWGM?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "セ・リーグ指名打者導入がDeNAに与える影響",
+          "points": [
+            "セ・リーグへの指名打者（DH）制度導入がDeNAにとって追い風になる一方で、29年ぶり優勝への懸念点が指摘されている。",
+            "戦術の幅が広がるDH制だが、チーム編成や選手起用において新たな課題やリスクも残されている。",
+            "リーグ全体の勢力図や戦い方そのものを変える可能性を秘めた、非常に重要なルール変更のトピックである。"
+          ],
+          "takeaway": "戦術に大きな変化をもたらすDH制導入が、各球団の戦略やペナントレースの行方にどう影響するか必見です。",
+          "is_new": true
+        }
+      ]
+    },
+    "jets": {
+      "report": {
+        "analyzed_at": "12/19 07:50",
+        "title": "千葉ジェッツ、守備の立て直しと上位戦線での模索",
+        "summary": "名古屋D戦の大量失点でディフェンスに課題を残した千葉J。チームは横浜BC戦へ向け立て直しを図りつつ、ファミマコラボや地域密着イベントを実施。元所属のエルジー・ギルが宇都宮へ加入する動きもあった。",
+        "key_players": "名古屋D戦後に原修太とアドリアン・コヴァーチがディフェンスの課題を語った。また、渡邊雄太や富樫勇樹がデザインされたフードドライブ特別BOXの展開や、富樫の11月全アシストまとめ動画も公開された。",
+        "outlook": "Bプレミア2027ドラフトに向けたコンバインが開催されるなど次世代への動きも活発化。千葉Jは守備の課題を修正し、横浜BC戦での勝利と連敗脱出、さらに地域を巻き込んだイベントの成功に期待がかかる。"
+      },
+      "news": [
+        {
+          "title": "【試合情報】12/18 千葉ジェッツvs.横浜ビー・コルセアーズ [Resona Group B.LEAGUE 2026-27 SEASON]",
+          "source": "千葉ジェッツ",
+          "pub_date": "12/18 22:27",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kSFlSdUphZE1WRUN0THBwdG1aMGhtU0o2cnhVbXlnM01xSHA3RE0xTWRCM1Q2d3lPeWVqc0J0Y1AtSldVQ3dFNFhhcG96eWs?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "千葉ジェッツ対横浜BCの試合情報を公開",
+          "points": [
+            "12月18日に開催された千葉ジェッツと横浜ビー・コルセアーズの試合に関する情報を配信元が発表した。",
+            "Resona Group B.LEAGUE 2026-27シーズンにおける注目のカードとしてファンの関心を集めている。",
+            "激しい攻防が繰り広げられるBリーグの試合会場では、一瞬の隙も許さないスリリングな戦いが展開される。"
+          ],
+          "takeaway": "強豪同士が激突するBリーグの試合会場で、生観戦ならではの圧倒的なスピード感と熱気を体感しよう。",
+          "is_new": true
+        },
+        {
+          "title": "名古屋ダイヤモンドドルフィンズに大敗した千葉ジェッツ、原修太とアドリアン・コヴァーチが語る大量失点が続くディフェンスの問題点",
+          "source": "www.bleague.jp",
+          "pub_date": "12/18 21:13",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yekVQbFAxUWs4OHZGWUlLMUlNcC1NcnMweHpSaC1YUXU2N1BvbVRrc2tjZngzSWp6RFZTR0dnMVExT09vR3I2OHNtWjNST292em96dVA5c2dzVTJhRGtN?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "千葉ジェッツが大量失点の守備課題を吐露",
+          "points": [
+            "名古屋ダイヤモンドドルフィンズ戦の大敗を受け、原修太とアドリアン・コヴァーチがチームの守備面の問題点を語った。",
+            "直近の試合で大量失点が続いており、ディフェンスの立て直しがチームにとって急務となっている。",
+            "強豪ひしめくBリーグにおいて、堅い守備から速攻へ繋ぐバスケットボール本来の戦術的攻防が勝敗を分ける。"
+          ],
+          "takeaway": "失点が続く苦しい状況からチームがどう守備を立て直すのか、プロリーグならではの戦術的変化に注目だ。",
+          "is_new": true
+        },
+        {
+          "title": "ファミマが千葉Jとコラボ…渡邊雄太や富樫勇樹らデザインのフードドライブ特別BOX展開",
+          "source": "バスケットボールキング",
+          "pub_date": "12/18 19:24",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01enhvUTlRNGdaTVVQOTdNWHdNUEdDV0tfaUZsR3BrMVFsZjdhcGhMWFN3M3dRa2xWcGdVNkMwVEFmM1paa2NNYTRWcjhFSWJnUWJKMnlhNXh6Sld6MmExQ3RiWWxjc04y?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "ファミリーマートが千葉ジェッツと地域貢献コラボ",
+          "points": [
+            "ファミリーマートが千葉ジェッツとコラボレーションし、フードドライブ用の特別BOXを展開することを発表した。",
+            "BOXのデザインには渡邊雄太や富樫勇樹らチームを代表するスター選手たちが起用されている。",
+            "地域に根ざしたBリーグのクラブが、小売企業と連携して社会貢献活動に取り組む重要な取り組みとなっている。"
+          ],
+          "takeaway": "コート上の華麗なプレーだけでなく、選手たちが地域社会の繋がりや社会貢献活動に深く関わる姿も魅力的だ。",
+          "is_new": true
+        },
+        {
+          "title": "エルジー・ギル、宇都宮ブレックスと新規契約 前千葉ジェッツの203cmフォワードの経歴",
+          "source": "https://mediadogs.jp/",
+          "pub_date": "12/18 10:06",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTTTJvcVNqelV5YTIxcWNNZmFkRHdnZEdqZzhHNlNtVHBUeXNkbUVfdDdWOUxsbEhmTzBCNlpuVTRwSzUxQlNIYTA4c0Nscjl4UGQ1endWaHRWZVJmN3JtUzl1MlpCelQ1X2pz?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "元千葉ジェッツのエルジー・ギルが宇都宮へ加入",
+          "points": [
+            "身長203cmのフォワードであるエルジー・ギルが、宇都宮ブレックスと新たに選手契約を締結した。",
+            "かつて千葉ジェッツに在籍していた経歴を持つ実力派プレイヤーの動向として注目を集めている。",
+            "Bリーグでは選手移籍や補強がチームの勢力図を大きく塗り替える重要な要素となっている。"
+          ],
+          "takeaway": "移籍した選手が古巣や新天地でどのようなインパクトを残すのか、選手キャリアのドラマに思いを馳せよう。",
+          "is_new": true
+        },
+        {
+          "title": "宇都宮ブレックスが連敗脱出 堅守発揮で大阪に勝利「全員がやり切った」",
+          "source": "下野新聞社",
+          "pub_date": "12/18 23:30",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YYUpiQURQNHZSd1l6R2R3TnhJMjlaZ1k2SjdQVGJnbWdLZ1gzblNoNWFVMWxCd1hvSW9RQmZ2R2U4V09YNUVucE1sV00xVHY0ZXF2a2Fuc1VNc0k?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "宇都宮ブレックスが堅守で連敗から脱出",
+          "points": [
+            "宇都宮ブレックスが大阪戦で堅いディフェンスを発揮し、見事に連敗から抜け出す勝利を掴み取った。",
+            "試合後には選手から「全員がやり切った」とチーム一丸となった戦いぶりを振り返るコメントが出た。",
+            "Bリーグの舞台では、泥臭い守備やチームの結束力が勝負の行方を大きく左右する。"
+          ],
+          "takeaway": "ピンチを跳ね返す粘り強いディフェンスとチーム一丸の団結力こそ、バスケットボール観戦の醍醐味だ。",
+          "is_new": true
+        },
+        {
+          "title": "《Bリーグ・プレミアドラフト2027》候補選手が実力アピール 神奈川で「コンバイン」開催",
+          "source": "上毛新聞電子版",
+          "pub_date": "12/18 16:00",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lbE5seW05SzF3dGhEQWNyMDN6M3pGRzl3cnVrZjVCbVo2Z3VmRW5SSnFjU1JGRUJVbmJNUzJFYXhBVGtNT1dUUzU0OEo0RC1DaTRDaXpVbjZsUQ?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "2027年プレミアドラフトへ向けコンバイン開催",
+          "points": [
+            "Bリーグ・プレミアドラフト2027の候補選手たちが神奈川県内で実力をアピールするコンバインが開催された。",
+            "次世代を担う有望な才能が一同に集まり、フィジカルやスキルを測定してスカウト陣にアピールした。",
+            "世界最高峰のリーグを目指すBリーグにおいて、将来のスターを発掘するスカウトシステムは非常に重要である。"
+          ],
+          "takeaway": "未来の日本バスケットボール界を背負う原石たちがしのぎを削る、育成とスカウトの熱いドラマを見逃すな。",
+          "is_new": true
+        }
+      ]
+    },
+    "motorsport": {
+      "report": {
+        "analyzed_at": "12/19 07:51",
+        "title": "日本人初F1アカデミー参戦とホンダ・HRCの動向",
+        "summary": "直近1週間は、佐藤こころの日本人初F1アカデミー参戦決定や、ホンダ/HRCによる2030年以降のF1参戦に向けた開発準備、PUの課題に関する言及など、日本勢の未来を左右する重要ニュースが相次ぎました。",
+        "key_players": "佐藤こころがTGRハースから日本人初のF1アカデミー参戦を果たす一方、F2王者アレックス・ダンはインディカーへ参戦決定。佐藤琢磨やレッドブルのエンジニア人事の動きも注目を集めました。",
+        "outlook": "佐藤こころのF1アカデミーでの戦いや、ホンダ／HRCの新体制におけるF1パワーユニット開発の進捗、さらに世界各国で挑戦を続ける日本人ドライバーたちの今後の動向に大きな期待がかかります。"
+      },
+      "news": [
+        {
+          "title": "F2王者ダン、F1昇格かなわずインディカー参戦決定 ホンダエンジン搭載車でフル参戦（TopNews）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/18 20:03",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WOTdtSDI4cGtVLTh5VkI5Rk1Zb2hpMDNSMFBrdUtVM0F4RXdLTlRzR1lSSjBneTNOVXJjNFEwUXZvR1p1ZGJFbHFQT3d0SzBZQ1pzWXkxMDM5ZkRUelRTOUNpM2g1cFIydDdRU0Fyb3gxanhITFpaYlQ5RlRfTVk?oc=5",
+          "sub_tag": "🏎️ Indy・国内トップ",
+          "sub_type": "normal",
+          "headline": "F2王者ダン、F1昇格かなわずインディカー参戦決定 ホンダエ",
+          "points": [
+            "「Yahoo!ニュース」より、F2王者ダン、F1昇格かなわずインディカー参戦決定 ホンダエンジン搭載車でフル参戦（TopNews）に関する最新動向が報じられました。",
+            "詳細抜粋：Yahoo!ニュース...",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏎️ Indy・国内トップの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "佐藤琢磨が”トヨタエンジン搭載車”でのF1参戦を検討した過去……今の岩佐歩夢と通ずる覚悟「簡単ではない。でもF1しか考えていなかった」",
+          "source": "motorsport.com 日本版｜モータースポーツ情報サイト",
+          "pub_date": "12/18 19:25",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVnlzdEpsSF82MWJxZ09weUdXQjg2UjNlYWdMSnRpTElXTW9mNGFfT0FjZUtxME5NOTI5bWZUUUxhSk5ZV1BvQ2NKdXhIWE52T0N0c0ZqbEx0U3VBMWpCZUpIeGpTQnR1bDhMZklzdTZyWmNzWTUxdGtqQzRnang4eEFNWFVjTjNKZVdQQnpaWV83eEpibzZn?oc=5",
+          "sub_tag": "🏎️ Indy・国内トップ",
+          "sub_type": "normal",
+          "headline": "佐藤琢磨が”トヨタエンジン搭載車”でのF1参戦を検討した過去",
+          "points": [
+            "「motorsport.com 日本版｜モータースポーツ情報サイト」より、佐藤琢磨が”トヨタエンジン搭載車”でのF1参戦を検討した過去……今の岩佐歩夢と通ずる覚悟「簡単ではない。でもF1しか考えていなかった」に関する最新動向が報じられました。",
+            "記事内では「簡単ではない。でもF1しか考えていなかった」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏎️ Indy・国内トップの最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "「開幕仕様は安定して走るスペック」ホンダ／HRCのF1プロジェクト総責任者・深尾LPLが語るPUの課題と“前年と異なる方針”",
+          "source": "autosport web",
+          "pub_date": "12/18 17:53",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE81b2hJZWVVM1ZrOXhIQ2VBUG1RLS1FbnBjY09aWm1FUVFsVTNZbHF1MU5lbkMzYURXN3hWaEtiZXM1QVhZODBz?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "「開幕仕様は安定して走るスペック」ホンダ",
+          "points": [
+            "「autosport web」より、「開幕仕様は安定して走るスペック」ホンダに関する最新動向が報じられました。",
+            "記事内では「開幕仕様は安定して走るスペック」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏎️ F1の最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "王者たちとの写真は「額に入れて飾ったよ！」／アルボンがコマツを“ドライブ”【F1 SNSまとめ】",
+          "source": "autosport web",
+          "pub_date": "12/18 17:00",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9EWmY3MWNCZ09QaHRoNm5GOXNjbFBWZjN3c1FKXzgxZDRwVFZjdml3bl9OQy13MjhRSUFOWEk5YVJrX0cyRXNZ?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "王者たちとの写真は「額に入れて飾ったよ！」",
+          "points": [
+            "「autosport web」より、王者たちとの写真は「額に入れて飾ったよ！」に関する最新動向が報じられました。",
+            "記事内では「額に入れて飾ったよ！」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏎️ F1の最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "佐藤こころのF1アカデミー参戦をKYOJO CUP関谷正徳代表が祝福「世界の舞台で思い切り戦ってきて」（オートスポーツweb）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/18 16:26",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Qd3ZUX25hN1prMjRRRG5JaUIzLWVWYmgwZ0VFaTRYNDZNWUthR0FfS2RwcF9Kc0pKTXlSZ1ZqRm85Qm1ybVdabW8tY1ZsaE12VmROc0ZZWTFNejdOelF0MVVCTlZuWjJfSFRPOXkzWXFNOVphMy05dzJ6bHVBNG8?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "佐藤こころのF1アカデミー参戦をKYOJO CUP関谷正徳代",
+          "points": [
+            "「Yahoo!ニュース」より、佐藤こころのF1アカデミー参戦をKYOJO CUP関谷正徳代表が祝福「世界の舞台で思い切り戦ってきて」（オートスポーツweb）に関する最新動向が報じられました。",
+            "記事内では「世界の舞台で思い切り戦ってきて」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏎️ F1の最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": true
+        },
+        {
+          "title": "【F1】佐藤こころ、日本人初のF1アカデミー参戦決定 TGRハースから「最初から結果で応えられるよう全身全霊で」",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/17 21:25",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JSHNoTHIxb3QtS2V6eGYwd1BuNDVUS00tejQ2QklOeUJIT2dPQ0lqdW5hMUlaWUxRbDhhVmRxSzVaMUtycENWQUdURkkwT1pXX2t3TXpJUWpHZ0tyN3NvVHllMDdnRzc3VkdxQVlVRW1KSXBPWmduazdGMG5wdXc?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "佐藤こころ、日本人初のF1アカデミー参戦決定 TGRハースか",
+          "points": [
+            "「Yahoo!ニュース」より、佐藤こころ、日本人初のF1アカデミー参戦決定 TGRハースから「最初から結果で応えられるよう全身全霊で」に関する最新動向が報じられました。",
+            "記事内では「最初から結果で応えられるよう全身全霊で」といった注目の発言・コメントが伝えられています。",
+            "最新の動向や続報はリンク先の元記事全文から確認できます。"
+          ],
+          "takeaway": "🏎️ F1の最新動向をチェックして次戦や今後の展開に注目しましょう！",
+          "is_new": false
+        }
+      ]
+    },
+    "world": {
+      "report": {
+        "analyzed_at": "12/19 07:51",
+        "title": "世界スポーツ総括：多彩な競技で激闘が続いた1週間",
+        "summary": "欧州サッカーのコパ・デル・レイやNBAレイカーズの優勝懐疑論に加え、パデルの全日本制覇、テニスのファン投票、PDC世界ダーツ選手権など、世界のメジャーから地域熱狂競技まで多彩なトピックが大きな注目を集めました。",
+        "key_players": "レアル・マドリードのヴィニシウスが鮮烈なゴールで16強入りに貢献。テニス界ではシナーが4年連続のファン選出お気に入り選手となり、PDC世界ダーツ選手権の酒井素やボクシング井上尚弥の次戦展望も話題となりました。",
+        "outlook": "バレーボールの北海道ダービーやラグビー・リーグワンの熱戦が控え、ボクシングのビッグマッチ展望も過熱中。各競技で年末年始に向けたさらなる盛り上がりと熱い戦いから目が離せません。"
+      },
+      "news": [
+        {
+          "title": "パデル男子日本一！日下部・アシエルが全日本制覇 - www.journal",
+          "source": "www.journal-one.net",
+          "pub_date": "12/14 06:50",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBdFV2b0hQZW1sREtPMFFGa2pUdFBuS2pIaDgwVmRvemdKXzZBSmlma0V1UEt6UXdWUElXY0NMQXZNb3J5eFRSanJVWURmZw?oc=5",
+          "sub_tag": "🌏 地域熱狂：パデル(スペイン・南米)",
+          "sub_type": "unique",
+          "headline": "日下部・アシエル組が全日本制覇",
+          "points": [
+            "日下部選手とアシエル選手のペアが全日本選手権を制し、パデルの男子日本一に輝きました。",
+            "国内のパデル最高峰の舞台で圧倒的な実力を示し、頂点に立ちました。",
+            "パデルはガラスの壁や金網のバウンドを利用して戦う高速ダブルス競技で、スペインや南米でテニスを超える猛烈な競技人口と人気を誇ります。"
+          ],
+          "takeaway": "ガラスの壁を予測不能に跳ね返るボールを高速で追いかけ、ダイナミックにラリーを制する空間戦術の妙技がこのスポーツ最大の醍醐味です。",
+          "is_new": false
+        },
+        {
+          "title": "19、20日にバレーボールの北海道ダービー イエスタのエース張育陞選手 「特別な相手」古巣ヴォレアスからの勝利誓う",
+          "source": "47NEWS",
+          "pub_date": "12/18 22:50",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tQmVCVXZRanc5b3RQS3pYTzdOTzZZMkY5VHBPUkdNdFhnZFlQSlM5cllFempvWnkydEFpaXpocFpteXowaF9PamVuWQ?oc=5",
+          "sub_tag": "🏉🏐 ラグビー・バレー",
+          "sub_type": "frontier",
+          "headline": "北海道ダービーで古巣と激突",
+          "points": [
+            "19日と20日にバレーボールの北海道ダービーが開催され、イエスタの張育陞選手が試合に臨みます。",
+            "対戦相手は古巣であるヴォレアスであり、張選手にとって非常に特別な意味を持つ一戦となります。",
+            "古巣からの勝利を誓う張選手の強い意気込みと、チームの命運を握るエースの熱い戦いが注目を集めています。"
+          ],
+          "takeaway": "かつて共に戦った仲間やチームの戦術を知り尽くす古巣対決ならではの心理戦や、エース同士のプライドがぶつかり合う空中戦に注目です。",
+          "is_new": true
+        },
+        {
+          "title": "シナーが4年連続でファンが選ぶ最も好きな選手に選出「一番特別かもしれない」。離脱乗り越え来季は「いい状態で復帰できるよう取り組んでいる」",
+          "source": "テニスクラシック",
+          "pub_date": "12/18 17:18",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWa1FrWEdabnJoZU5PRDVpYVg3ekFnMUM2b1I5YmdaR0d6eUVTczJwYnM3QXE3QlRHSTFxaHNsc05SWnBLU25oeXJsMmdiMjlyRHlsTnR6cw?oc=5",
+          "sub_tag": "🎾⛳ 世界テニス・ゴルフ",
+          "sub_type": "frontier",
+          "headline": "シナーが4年連続でファンの人気賞",
+          "points": [
+            "シナー選手が、ファンが選ぶ最も好きな選手に4年連続で選出される快挙を達成しました。",
+            "本人も「一番特別かもしれない」と喜びを語り、ファンとの強い絆を示しています。",
+            "一時的な離脱を乗り越え、来季に向けてすでに良い状態で復帰できるよう取り組みを進めています。"
+          ],
+          "takeaway": "世界のトッププロがハイレベルな技術だけでなく、その人間性やひたむきな姿勢で世界中のファンを魅了し続けるテニス界の熱量が伝わります。",
+          "is_new": true
+        },
+        {
+          "title": "【ボクシング】元世界王者3人が井上尚弥－キャリントンを展望「俺、倒すと思うよ」 バム戦の消滅は「もったいない」",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/19 00:38",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYURRemVJOEt2NEdmVkR3amJ3TzRhNFkxRnFHSnBlZjU5NWZWSldXdlZhQjBlUTR5TTY0SjB6ME1nTUVOV1hvNklQbDdDazJCUHFrWjB2ZXF4MWpRSThrOGo3cGFFb0Nud19HU2lNMF83b0hSR1p0ZUJSNk1kSGxRd0NMWWJ3TldyRXNCb2pB?oc=5",
+          "sub_tag": "🥊🥋 UFC・世界格闘技",
+          "sub_type": "frontier",
+          "headline": "元世界王者3人が井上尚弥戦を展望",
+          "points": [
+            "元世界王者3人が井上尚弥選手とキャリントンの対戦についてそれぞれ見解を語りました。",
+            "試合展開について「倒すと思うよ」と予想が飛び交い、高い関心を集めています。",
+            "一方でバム戦の消滅については「もったいない」と惜しむ声が上がっています。"
+          ],
+          "takeaway": "ボクシング界のレジェンドたちが次世代のビッグマッチをどう見据えているか、その鋭い分析から試合前の緊迫感と期待感がダイレクトに伝わります。",
+          "is_new": true
+        },
+        {
+          "title": "「サンダーより強くない」元HCがレイカーズの優勝に懐疑的「プレーオフで真の試練が訪れる」＜DUNKSHOOT＞ | THE DIGEST",
+          "source": "THE DIGEST",
+          "pub_date": "12/18 18:41",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sRGFueVcybUJNZnFfeV9zOXZsWG9wNzJsMDdOSTN6MVNzcVpwRjF4UHJxdnBlM2FlemxneVJZdXFkMGxtZG1YNTFEUXl6MElnOXJEN2o2djQ2bllJa1NjRmlB0gFyQVVfeXFMT2J2TldscXNHdHllWC1iVjR6WEtWR1dhR3BraXNlSE1pdXdSSWVQM1NhVTlEeWVfZDljc3MxaXRKcUUxZ1kxMlpiZF9CYXBVQXBJTFhaZVJ1UXNGVUlmYlBucXB6QmtZMVpnSGN2MGlhampB?oc=5",
+          "sub_tag": "🏀 NBA・米バスケ",
+          "sub_type": "normal",
+          "headline": "元HCがレイカーズの優勝に懐疑的",
+          "points": [
+            "元ヘッドコーチが、現在のロサンゼルス・レイカーズの優勝可能性に対して懐疑的な見解を示しました。",
+            "「サンダーより強くない」と評価し、シーズンの真価はプレーオフで問われると指摘しています。",
+            "長丁場のシーズンを戦い抜く中で、真の強豪チームとの実力差がどう影響するか注目されています。"
+          ],
+          "takeaway": "世界最高峰のバスケットボールリーグNBAにおいて、レギュラーシーズンの成績と一発勝負のプレーオフで求められる圧倒的な勝負勘の違いを楽しめます。",
+          "is_new": true
+        },
+        {
+          "title": "ニアを撃ち抜く一撃！ レアル・マドリードFWヴィニシウス・ジュニオールのゴールが凄い！ コパ・デル・レイ16強入りに貢献",
+          "source": "フットボールチャンネル",
+          "pub_date": "12/18 14:28",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IX1lmd0ZVY0Z2UWk0NnJabGkwZWl3MHVfVlJlUW9BYXZSbWNxOWtsczJ0Ukx6ZEtqbzk2Q1pNS3JLQWdJYVctcV9FMS1XcHEyVTA2a2REaEIzVFoxSHYyQ0FVWlk?oc=5",
+          "sub_tag": "⚽ 欧州サッカー",
+          "sub_type": "normal",
+          "headline": "ヴィニシウスの豪快弾で16強入り",
+          "points": [
+            "レアル・マドリードのFWヴィニシウス・ジュニオールが、ニアサイドを撃ち抜く強烈なゴールを決めました。",
+            "この鮮烈なゴールにより、チームをコパ・デル・レイの16強入りへと大きく導きました。",
+            "世界最高峰のタレントが集う欧州サッカーの舞台で、エースとしての決定力を存分に発揮しています。"
+          ],
+          "takeaway": "わずかな隙間を逃さず瞬時にネットを揺らすワールドクラスの個人技と、一瞬で試合を決める圧倒的なストライカーの凄さを体感できます。",
+          "is_new": true
+        }
+      ]
+    }
+  }
+}

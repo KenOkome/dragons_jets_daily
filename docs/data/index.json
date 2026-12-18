@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-18",
-  "total_days": 86,
+  "latest_date": "2026-12-19",
+  "total_days": 87,
   "dates": [
+    {
+      "date": "2026-12-19",
+      "updated_at": "12月19日 07:51",
+      "label": "12/19",
+      "summary_title": "工藤中日新体制の始動とオープン戦日程決定"
+    },
     {
       "date": "2026-12-18",
       "updated_at": "12月18日 07:51",
