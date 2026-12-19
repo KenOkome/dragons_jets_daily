@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-19",
-  "total_days": 87,
+  "latest_date": "2026-12-20",
+  "total_days": 88,
   "dates": [
+    {
+      "date": "2026-12-20",
+      "updated_at": "12月20日 07:14",
+      "label": "12/20",
+      "summary_title": "工藤新体制の中日、編成の動きと選手たちの決意"
+    },
     {
       "date": "2026-12-19",
       "updated_at": "12月19日 07:51",
