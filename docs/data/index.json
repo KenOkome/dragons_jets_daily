@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-20",
-  "total_days": 88,
+  "latest_date": "2026-12-21",
+  "total_days": 89,
   "dates": [
+    {
+      "date": "2026-12-21",
+      "updated_at": "12月21日 07:29",
+      "label": "12/21",
+      "summary_title": "中日の現役ドラフト波紋とオープン戦日程発表、NPB全体では独立リーグの躍進にも注目"
+    },
     {
       "date": "2026-12-20",
       "updated_at": "12月20日 07:14",
