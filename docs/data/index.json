@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-22",
-  "total_days": 90,
+  "latest_date": "2026-12-23",
+  "total_days": 91,
   "dates": [
+    {
+      "date": "2026-12-23",
+      "updated_at": "12月23日 08:52",
+      "label": "12/23",
+      "summary_title": "中日、新体制への期待と若手・新加入選手の動向"
+    },
     {
       "date": "2026-12-22",
       "updated_at": "12月22日 10:32",

@@ -1,0 +1,434 @@
+{
+  "date": "2026-12-23",
+  "updated_at": "12月23日 08:52",
+  "categories": {
+    "dragons": {
+      "report": {
+        "analyzed_at": "12/23 08:52",
+        "title": "中日、新体制への期待と若手・新加入選手の動向",
+        "summary": "中日ドラゴンズは工藤新監督の就任や新体制への期待が高まる中、ドラフト2位の柴崎がルーキー100安打の目標を掲げるなど若手の奮闘が光る。また、サノーが巨人・松井新監督との対決へ闘志を燃やしている。",
+        "key_players": "ルーキー100安打を目指すドラフト2位の柴崎聖人や、巨人・松井新監督との開幕対決に闘志を燃やすサノー、全試合出場と20本塁打を狙う石川昂弥らが注目を集めている。",
+        "outlook": "工藤新監督の下でのチーム再建や新体制への見方が分かれる中、若手選手たちの成長や今後のオープン戦日程に向けたチームの仕上がりがファンの大きな見どころとなる。"
+      },
+      "news": [
+        {
+          "title": "「ごめんな」と言い残し、ドームを去った井上一樹氏 球団創設90周年の中日ドラゴンズ、無念の最下位",
+          "source": "中日新聞Web",
+          "pub_date": "12/23 05:10",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzdWwzVWFabHZoWEFNVThnVVRlQnVjOXB4ZkQ3NmdISEpQYm5BeGNvRHM5Q1RxVloxZmlWZHBleHRiYlJmdzk1bktDeGtXOThzb2U1bw?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "球団90周年で最下位、井上一樹氏が去る",
+          "points": [
+            "球団創設90周年を迎えた記念すべき節目のシーズンにおいて、中日ドラゴンズは無念の最下位に沈む結果となった。",
+            "井上一樹氏が「ごめんな」と言い残してドームを去るなど、チーム内外に大きな衝撃と悔しさが残る展開となった。",
+            "長年愛された竜のレジェンドの退団はファンに痛切な寂しさを与え、チーム再建に向けた重い課題を突きつけた。"
+          ],
+          "takeaway": "節目の一年での低迷と惜しまれる退団劇は、来季以降の雪辱と強竜復活に向けたファンの熱い応援の原動力となるはずだ。",
+          "is_new": true
+        },
+        {
+          "title": "中日・サノー、巨人・松井新監督を強烈意識 2009年WSで母国・ドミニカの英雄ペドロ攻略の敵将と開幕対決「より気合が入った」",
+          "source": "中日新聞Web",
+          "pub_date": "12/22 21:52",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kTDNWaFJJaHdESGVsa0xkcVJEMmVRd1hkby1wRnowckpvRnlhX1F1YW94aDA1N2p6M1NfN2xoWGF2WVBCUngtYVlBSERjd2pxbEpaUQ?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "中日・サノーが巨人・松井新監督を意識",
+          "points": [
+            "中日のサノーが、巨人・松井新監督との開幕対決に向けて強烈な闘志を燃やし、一段と気合が入っていることを明かした。",
+            "松井監督は2009年のワールドシリーズで、サノーの母国・ドミニカの英雄ペドロを攻略した因縁の敵将である。",
+            "メジャーリーグの歴史を彩った名将と大砲の背景を持つ両者の顔合わせは、ペナントレース序盤の大きな見所となる。"
+          ],
+          "takeaway": "過去の大舞台の記憶と現在のNPB舞台が交錯する熱いベンチワークとプレイヤーの心理戦に注目してほしい。",
+          "is_new": true
+        },
+        {
+          "title": "【最大34%OFF】『ドラゴンズドグマ 2：ダークアリズン』が初セール！——バレーボール男子日本代表選手の「公式ポーン」も新たなレベルで配信開始 - https://esports",
+          "source": "https://esports-world.jp/",
+          "pub_date": "12/22 21:08",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CTXFQd25ORzNfSTRJZkctZWZSNEZoaHRsd0FacEtON0NSc2dSUmlKX3ljemhiSjRvSlJoU0ZieFhSY1R1NU1USGw5QQ?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "ドラゴンズドグマ2が初セール実施",
+          "points": [
+            "人気ゲーム『ドラゴンズドグマ 2：ダークアリズン』が待望の初セールとなり、最大34%OFFの割引価格で提供される。",
+            "バレーボール男子日本代表選手の「公式ポーン」が新たなレベルで配信開始され、ゲーム内での共闘が楽しめる。",
+            "スポーツの垣根を超えたコラボレーションにより、アスリートのファン層もゲームの世界へ引き込む試みとなっている。"
+          ],
+          "takeaway": "日本代表アスリートと共に冒険できる特別なポーンを活用し、お気に入りの選手とゲームの世界を駆け抜けよう。",
+          "is_new": true
+        },
+        {
+          "title": "中日ドラフト2位・柴崎聖人、ルーキー100安打打つ！ 大学時代の同学年ライバル西川、宗山らは達成「僕も負けられない」",
+          "source": "中日新聞Web",
+          "pub_date": "12/21 22:30",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ucWZOdUZVM2c4QklrYTdQSHp5ZUtvU1VIblVuN200TXNqUDY5U1dqa3RVSDNmMVNmTWdsZ3d2c2x4a1dSZHFPSXEwM3hsRjR2SVBBVA?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "中日ドラフト2位・柴崎聖人が100安打宣言",
+          "points": [
+            "中日のドラフト2位ルーキーである柴崎聖人が、プロでのルーキーイヤーに100安打を打つという力強い目標を掲げた。",
+            "大学時代の同学年ライバルである西川や宗山らがすでに実績を残している姿を見て、「僕も負けられない」と闘志を燃やす。",
+            "同世代のライバルたちがしのぎを削るプロの世界で、ルーキーイヤーからどれほどのインパクトを残せるか注目される。"
+          ],
+          "takeaway": "同期のライバルたちに負けじと切磋琢磨する若武者の気概を感じ取り、プロ初年度の躍動を熱く応援しよう。",
+          "is_new": false
+        },
+        {
+          "title": "石川雅規、長野久義をはじめプロ野球OB、現役選手が超難問野球クイズ番組に参戦！『野Q王～球界最強頭脳決定戦～』",
+          "source": "au Webポータル",
+          "pub_date": "12/23 05:12",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sZXRZd2hWRUFGRS1sRmxFbWNNczd3VFliLTZ3WGt6NnJlYVJiOXZvT25VV2FHRXowc2p3d1FpWkpjOWFVeGQtUkp0X0dlaWtvb2VGLTZyTVh0Q2FSTmhoanFTeUtGTno4SXNQcURR?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "球界最強頭脳決める難問野球クイズ番組",
+          "points": [
+            "石川雅規や長野久義をはじめとするプロ野球の現役選手やレジェンドOBたちが、超難問の野球クイズ番組に参戦する。",
+            "『野Q王～球界最強頭脳決定戦～』と銘打たれた番組で、選手たちの知られざる野球知識や頭脳戦の深さが試される。",
+            "グラウンドでのプレーとは一味違う、プロの圧倒的な野球愛やマニアックな視点が存分に楽しめる企画となっている。"
+          ],
+          "takeaway": "一流アスリートたちが真剣に頭を悩ませる姿や、思わず唸る野球の深い知識とエピソードの数々を堪能できる。",
+          "is_new": true
+        },
+        {
+          "title": "メキシコプロ野球、大リーグ開幕延期なら「最大120人」受け入れ表明",
+          "source": "日本経済新聞",
+          "pub_date": "12/22 12:00",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94bDBYQk5Id3NYcDk4cDl5QVNYVFFmZ0ZwUmRrS2l1MjZiWFl0UWhrd2JycWY1RXJqZWtlYTBsSURlUEdmeHFpeXJPR3BLclR4bzMzTWZPZERaT1ROS3N3SVpZaDlna0ZOMkN5aA?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "メキシコL、MLB開幕延期なら最大120人受け入れ",
+          "points": [
+            "メキシコプロ野球が、メジャーリーグ（MLB）の開幕延期が発生した場合に備え、最大120人の選手受け入れを表明した。",
+            "北米最高峰のリーグに万が一の事態が起きた際、隣国のメキシコがセーフティネットとしての役割を買って出る形となる。",
+            "メキシコ野球界は熱狂的なファンが多く、本場アメリカに匹敵するほどのベースボール熱と独自の手厚いサポート体制を持つ。"
+          ],
+          "takeaway": "世界的な野球界の連帯と、メキシコ特有のベースボールに対する並外れた情熱と包容力を感じる頼もしいニュースだ。",
+          "is_new": true
+        }
+      ]
+    },
+    "jets": {
+      "report": {
+        "analyzed_at": "12/23 08:52",
+        "title": "千葉Jが最速で入場者数170万人突破、天皇杯概要決定",
+        "summary": "千葉ジェッツはBリーグ最速で通算入場者数170万人を突破し、第102回天皇杯ファイナルラウンドの実施概要が決定。横浜BC戦や名古屋D戦など激戦が続く中、ファミマコラボやオンラインくじなどの場外企画も充実している。",
+        "key_players": "富樫勇樹はウインターカップ2026開幕に際しメッセージを送り、原修太やアドリアン・コヴァーチは名古屋D戦後にディフェンスの課題を語る。また渡邊雄太も含め、メディアや企画での存在感が際立つ。",
+        "outlook": "次世代を見据えるBリーグドラフトでの指名動向や、天皇杯ファイナルラウンドに向けたチームの戦術立て直し、ディフェンスの課題克服が注目ポイント。新アリーナ時代を見据えた千葉Jの圧倒的な集客力と戦いから目が離せない。"
+      },
+      "news": [
+        {
+          "title": "憧れの舞台、楽しんで 千葉Ｊ・富樫勇樹 バスケット・ウインターカップ２０２６きょう開幕",
+          "source": "朝日新聞",
+          "pub_date": "12/23 05:00",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tVmJVVVpNQU5Ob1dvbi1zT21WVGpyTWYyeUxyUlEtVFdMaXdUNEJodUo3UjdROGMyMU1CeC14NEotZkVBdmlWSG4zZHBia0lGZk91ZFhONms0SXIx?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "千葉J・富樫選手が高校生へエール",
+          "points": [
+            "千葉ジェッツの日本代表エース・富樫勇樹選手が、高校バスケットボールの冬の日本一を決めるウインターカップ開幕に際し、出場する選手たちへ温かいエールを送りました。",
+            "全国の高校生がこれまでの努力の成果をぶつけ合う憧れの舞台であり、未来のBリーグスターを発掘する登竜門としても毎年大きな注目を集める伝統の大会です。",
+            "バスケットボールは瞬時の判断と激しい攻守の入れ替わりが魅力のスポーツであり、若き才能たちが織りなすドラマチックな試合展開から目が離せません。"
+          ],
+          "takeaway": "日本最高峰の司令塔からの言葉を胸に、高校生たちが聖地でどのような躍動を見せるか、未来のスターたちの熱い戦いに注目です。",
+          "is_new": true
+        },
+        {
+          "title": "［12/21更新］第102回天皇杯 全日本バスケットボール選手権大会ファイナルラウンド実施概要決定のお知らせ",
+          "source": "千葉ジェッツ",
+          "pub_date": "12/21 17:00",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90WVpaVGZiY2piSzFrM2h1Mks5dXhEMXZtYlFWZlM0Q21Da3Y2emdjQWZqdkt1NC1YWFFjc0ozT3RYaEtCbWxmQUxheXJjT1RVTzRj?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "第102回天皇杯ファイナル概要が決定",
+          "points": [
+            "日本バスケットボール界の頂点を決める伝統の大会、第102回天皇杯全日本バスケットボール選手権大会のファイナルラウンド実施概要が正式に決定しました。",
+            "カテゴリーの垣根を越えて国内最強チームをトーナメント形式で決定する非常に権威ある大会であり、クラブの誇りをかけた真剣勝負が繰り広げられます。",
+            "一発勝負のトーナメントならではの番狂わせや、極限のプレッシャーの中で発揮される選手たちの勝負強さが、バスケットボールファンの心を熱くさせます。"
+          ],
+          "takeaway": "負けたら終わりのトーナメント特有のヒリヒリする緊張感と、日本一の称号をかけたトップチーム同士の意地のぶつかり合いを楽しめます。",
+          "is_new": false
+        },
+        {
+          "title": "【Bﾌﾟﾚﾐｱ26-27】千葉ジェッツ vs 横浜ビー・コルセアーズ G2【ワイ氏の反応】",
+          "source": "Basketball News Times",
+          "pub_date": "12/20 16:09",
+          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNZEotdW5JWkxxVFNpMkNrckp3aUNrZ1F3LVNRUVFqUU5Rdnl6Ukwwcm5DbWE1X2lFUGFqa0ViN3RuX2szS2RWdDd1bnJidUhUelVRLWR6dWd1bTJXMUZqb3l5V25KYzctVHhwOUhFVW1ZbWM1SlpHVHFuUUdodU1CckVyTkNSbTZaY0lTNnM4VnVWODBUajV4OVBnRk5tZE1QU1NDUWlaZUs5Y2pWOEd3SHc3cEhsWUVBY1pxMFVKc0JoczZYZXM4Tmk1Tk1xZ0xBYzYzQ1lPM3lyZ29tSmIxSWdpRU5nTko4VmVGZEpYd3YxX25vRkdhdzk5ajlvZXNacE1UWXU5QzVhRXlhZTQtc1lXWE41UUswRTN2OXE1Yy1JOTU2cTVubEVtVl9rSlNYT1pxSXd2T1RSVEd5Mnc?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "Bプレミアに向けた熱戦をファン目線で解説",
+          "points": [
+            "新リーグ「Bプレミア」を見据えた2026-27シーズンに向け、千葉ジェッツと横浜ビー・コルセアーズによる第2戦の試合展開がファンの視点から熱く分析されています。",
+            "進化を続けるBリーグにおいて、強豪同士が激突するカードは毎試合戦術の駆け引きが高度であり、ファンコミュニティでも大きな話題となっています。",
+            "攻守の切り替えが激しい現代バスケットボールにおいて、個々の選手のスーパープレーとチーム戦術が絡み合う瞬間が最大の醍醐味です。"
+          ],
+          "takeaway": "ファンの熱量がダイレクトに伝わる分析動画やリアクションを通じて、試合の細かな戦術や選手たちの躍動をより深く味わうことができます。",
+          "is_new": false
+        },
+        {
+          "title": "Bリーグドラフト｜19歳の逸材が躍動！千葉ジェッツの指名は？ - www.journal",
+          "source": "www.journal-one.net",
+          "pub_date": "12/20 14:29",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sbjRpUURwZXBRaXhYUmIxVTJ1dHVYbEVETjRvRks2SFFlLVdoVy1kd2o5bmI1RkpiQlROY1gzb3A0QUV6SmFuR3J3WjhVQQ?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "19歳の逸材が躍動、千葉Jのドラフト指名に注目",
+          "points": [
+            "Bリーグのドラフト戦線において19歳の若き逸材が素晴らしいパフォーマンスを披露し、千葉ジェッツの動向も含めて大きな注目を集めています。",
+            "将来の日本バスケットボール界を背負う若手発掘の場として、ドラフト制度や次世代スターの獲得は各クラブの将来を左右する重要な要素です。",
+            "若手選手がベテランに挑むフレッシュなエネルギーと、予測不能な才能が開花する瞬間に立ち会えることがバスケットボール観戦の大きな魅力です。"
+          ],
+          "takeaway": "次世代を担う19歳のルーキーがどのようなチームに加入し、コート上でどんなインパクトを残すのか、育成と勝利を追う楽しさを満喫できます。",
+          "is_new": false
+        },
+        {
+          "title": "熊本ヴォルターズが遠山向人とのヘッドコーチ契約を終了、2021-22シーズンよりアシスタントコーチとして熊本に加入",
+          "source": "www.bleague.jp",
+          "pub_date": "12/22 16:43",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HcnN1VVFwc1NLdXRYR21BdkVJMXVlZUNtc0NEczhxSFBWWWhyTFV4cjY3Y2puc0dINllMYTQ3ZV94VWtobXh3c3M2ZzRUd0N5c09wOXNPSzJqSm9weEpR?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "熊本が遠山向人HCとの契約終了を発表",
+          "points": [
+            "Bリーグの熊本ヴォルターズは、2021-22シーズンからチームを支えてきた遠山向人ヘッドコーチとの契約を終了したことを公式サイトで発表しました。",
+            "長年チームの指導にあたってきた中心人物の退任であり、シーズン中の体制変更が今後のチーム順位や戦い方に大きな影響を与えます。",
+            "バスケットボールの指揮官はタイムアウトのタイミングや選手交代など試合の勝敗を直接左右する極めて重要な役割を担っています。"
+          ],
+          "takeaway": "激しいBリーグのシーズン中における電撃的な体制変更が、残りの試合でチームにどのような化学変化をもたらすのか注目されます。",
+          "is_new": true
+        },
+        {
+          "title": "熊本が遠山向人HCとの契約終了を発表…選手へのパワハラで10月から2カ月の業務停止処分",
+          "source": "www.bleague.jp",
+          "pub_date": "12/22 16:43",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15SThUOXV3UzJvNTBGVlRrUVRtcmxkanVNQXZKYUN4TFZSYzdzM05hOU5zZTRYT2NSZjBIOUZ1OUFtSDczYWdkVFRRVE1ORG4yQVJHSWFGRl9taG9Kcm4w?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "選手へのパワハラ処分に伴うHC契約終了",
+          "points": [
+            "熊本ヴォルターズは、遠山向人ヘッドコーチによる選手へのパワーハラスメント行為が認定され、10月から2カ月の業務停止処分を受けていたことを公表しました。",
+            "スポーツ界全体でコンプライアンスの徹底が厳しく求められる中、クラブの信頼回復と選手ファーストの環境づくりに向けた重大な決断となります。",
+            "健全なチームマネジメントと選手が最大限にパフォーマンスを発揮できる環境整備の重要性が、プロスポーツ経営の大きな課題となっています。"
+          ],
+          "takeaway": "コート外での規律やガバナンスの問題がクラブに与える影響は大きく、組織がどのように信頼を取り戻していくのか見守る必要があります。",
+          "is_new": true
+        }
+      ]
+    },
+    "motorsport": {
+      "report": {
+        "analyzed_at": "12/23 08:52",
+        "title": "F1体制変革とラリー・インディの最新動向",
+        "summary": "直近1週間はF1でアルピーヌの株式買い戻しやアストンマーティンの組織改編、レーシング・ブルズ買収報道が浮上。WRCではランチアの参戦委託やディフェンダーのW2RC体制発表が行われ、インディカーへはF2王者ダンの参戦が決定するなど各カテゴリーで大きな動きが見られた。",
+        "key_players": "F1でアストンマーティンを離脱したアンディ・コーウェルや、チームリーダーとしてアウディと勝負したベアマンが注目を集めた。MotoGPでは小椋藍が日本プロスポーツ大賞「敢闘賞」を受賞し、インディカーを目指す太田格之進や佐藤琢磨の過去の挑戦も話題となった。",
+        "outlook": "F1ではPU統合担当TDへの元ホンダエンジニア就任やBYDの買収検討の行方が注目される。また、バサースト12時間のエントリー発表などIGTC開幕に向けたGT3の戦いや、WRCラリー・モンテカルロに向けたプロジェクト・ラリー・ワンの仕上がりも大きな見どころとなる。"
+      },
+      "news": [
+        {
+          "title": "ルノー、投資ファンドからアルピーヌF1チームの株式24％を買い戻しへ。再売却でファクトリーへの投資を計画",
+          "source": "autosport web",
+          "pub_date": "12/22 18:03",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4zUE5QTDFFUk5SbW93M3hfNGNIU080MHJBUXk5akNBU2VtaHRGN1AwSWVaNUt3d2JXUm52YjAzTGNVaXpqdC1v?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "ルノーがアルピーヌF1の株式24%を買い戻しへ",
+          "points": [
+            "ルノーグループが投資ファンドからアルピーヌF1チームの株式24%を買い戻す計画を進めている。",
+            "買収した株式は再売却される予定で、その資金はチームのファクトリー強化へ投資される。",
+            "最高峰の自動車レースF1において、チームの基盤強化と戦闘力アップに向けた重要な組織再編となる。"
+          ],
+          "takeaway": "名門チームが再び自社主導で体制を立て直し、栄光の王座奪還に向けてどのような施設投資を行うのかがファン最大の注目ポイントです。",
+          "is_new": true
+        },
+        {
+          "title": "【海外ライターが選ぶF1ベストドライバー：10位ベアマン】チームリーダーとして見せた真価。リスクを恐れずアウディと勝負",
+          "source": "autosport web",
+          "pub_date": "12/22 17:13",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nd1k5TTRUaFpoS3JqQkdiOVV3WlNhb1V4TFpFZXdaYWdkano2R2txRVg1T3p5SnUxZHNaNFlFaVk0dE9SeTk0?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "海外ライター選出のF1ベスト10位にベアマン",
+          "points": [
+            "海外ライターが選ぶF1ベストドライバーの10位にオリバー・ベアマンが選出された。",
+            "チームリーダーとしての真価を発揮し、リスクを恐れずにアウディとの激しいバトルを繰り広げた。",
+            "F1は世界中のトップドライバー20人のみが参戦を許される、世界最高峰のモータースポーツである。"
+          ],
+          "takeaway": "若手ドライバーがプレッシャーの中で見せる果敢なオーバーテイクと、チームを牽引する精神的な成長ぶりを堪能できます。",
+          "is_new": true
+        },
+        {
+          "title": "ランチアは財政上の理由でWRCトップカテゴリー参戦をPHスポールに委託",
+          "source": "ラリープラス",
+          "pub_date": "12/22 15:36",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFByTTh1ekRXc1piOFFPVkFadUttOFBVVzdUdTdSTGg4bDNvd2JlM1huWGN1b0czZlIwaDhkQko5VnBnMVIzWm5N?oc=5",
+          "sub_tag": "🚗 WRC・ラリー",
+          "sub_type": "normal",
+          "headline": "ランチアがWRCトップ参戦をPHスポールに委託",
+          "points": [
+            "伝説的な名門ブランドであるランチアが、財政上の理由によりWRCトップカテゴリー参戦をPHスポールに委託した。",
+            "世界ラリー選手権（WRC）は一般公道を市販車ベースのマシンで駆け抜ける過酷なモータースポーツである。",
+            "ラリー競技は舗装路だけでなく雪道や未舗装のグラベルなどあらゆる路面に対応するドライバーの神業的なドライビングテクニックが魅力。"
+          ],
+          "takeaway": "名門ランチアの名前が再びラリーの最高峰に戻ってくる挑戦の行方と、過酷な道を圧倒的な技術で駆け抜ける迫力を楽しめます。",
+          "is_new": true
+        },
+        {
+          "title": "注目の初参戦も多数。バサースト12時間のエントリーリスト発表、40台のGT3がIGTC開幕戦へ",
+          "source": "autosport web",
+          "pub_date": "12/22 08:45",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yMDhpZnNVRVpnV3Ryb1B5ZTFSQVdaa0VVWlgwNlE3d2NVbVNrMnRBOFdOMUNTNXZNUDl6Zm54VFJpcG0yVWtaTk81Z2VMOXZtWUE?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "バサースト12時間のエントリーリストが発表",
+          "points": [
+            "バサースト12時間の暫定エントリーリストが発表され、40台のGT3マシンがIGTC開幕戦に集結する。",
+            "多くの注目すべき初参戦チームやドライバーも名を連ねており、シーズン初戦から激しい戦いが予想される。",
+            "GT3カテゴリーは市販スポーツカーをベースにしており、世界中のメーカーがしのぎを削る人気の耐久レースである。"
+          ],
+          "takeaway": "世界屈指の難コースとされる豪州の山岳コースで、40台もの高性能マシンが12時間もの長丁場を戦い抜くサバイバルを楽しめます。",
+          "is_new": true
+        },
+        {
+          "title": "アストンマーティンF1、CSOアンディ・コーウェルの離脱を発表。PU統合担当TDに元ホンダのエンジニアが就任",
+          "source": "autosport web",
+          "pub_date": "12/22 08:00",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1lV2dRZDFJNXRwQk5jUFNjSWJsX0dlYXdIdkNEWndxYXpPdnNZb2lNV2otVlJLZVloRjRkTUpLQ3E2WVZDYkc4?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "アストンマーティンF1が組織改編と人事異動を発表",
+          "points": [
+            "アストンマーティンF1チームは、CSOを務めていたアンディ・コーウェルの離脱を発表した。",
+            "新たにパワーユニット統合担当テクニカルディレクターとして、元ホンダのエンジニアが就任する。",
+            "F1ではエンジニアや技術陣の移籍がマシンの性能や勝敗を大きく左右する重要なファクターとなる。"
+          ],
+          "takeaway": "トップエンジニアの加入によってチームのパワーユニット開発体制がどう変わり、未来の勝利へと繋がるのかが見どころです。",
+          "is_new": true
+        },
+        {
+          "title": "小椋藍が日本プロスポーツ大賞「敢闘賞」を受賞！ MotoGP初優勝で22年ぶりの快挙、日本GP競技監督の高谷克実氏もスポーツ功労者に（Webikeプラス）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/21 09:18",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tTFpkdEdrRjlxSmY1VmNtSWllUHBTWFo0V3BYVEVTNmlUckhCNHgwX05zcmwwcnpPOGZlSGZTTmVFNFN0STluZWJuVHJFamVZYWJ2dEVWcU9ENWdaVFVMQzlybjVfWkZnUDhsazlmOG1GMzZ1TnZ0Nng5NTZfU2s?oc=5",
+          "sub_tag": "🏍️ MotoGP",
+          "sub_type": "normal",
+          "headline": "小椋藍が日本プロスポーツ大賞の敢闘賞を受賞",
+          "points": [
+            "小椋藍選手がMotoGPでの初優勝など歴史的な活躍が評価され、日本プロスポーツ大賞の「敢闘賞」を受賞した。",
+            "日本人の同賞受賞は22年ぶりとなる歴史的な快挙であり、日本GP競技監督の高谷克実氏もスポーツ功労者として称えられた。",
+            "MotoGPは二輪車の最高峰レースであり、時速300kmを超える超高速域でマシンを身体ごと傾けてコーナーを曲がるスリルが世界中で熱狂を生んでいる。"
+          ],
+          "takeaway": "世界最高峰の二輪レースで日本人ライダーが成し遂げた歴史的快挙と、コンマ数秒を争う極限のデッドヒートの興奮を実感できます。",
+          "is_new": false
+        }
+      ]
+    },
+    "world": {
+      "report": {
+        "analyzed_at": "12/23 08:52",
+        "title": "世界のメジャースポーツ＆地域熱狂競技の1週間",
+        "summary": "直近1週間はNBAで八村塁が古巣相手に最多23得点を挙げる大活躍を見せ、SVリーグでは東レアローズ滋賀が11試合ぶりの勝利を掴むなど、国内外の球技で熱戦が繰り広げられた。また、ゴルフの松山英樹が来季マスターズ優勝への意欲を語っている。",
+        "key_players": "NBAでチーム最多得点をマークした八村塁や、来季プロ15年目を迎え再びマスターズ制覇を狙うゴルフの松山英樹が注目を集めた。さらに、ボクシング界では井上尚弥が2027年のフェザー級での5階級制覇に向けた視野を示し、中谷潤人が4階級制覇への意気込みを語るなど話題が豊富である。",
+        "outlook": "NFLや国内外のバスケットボール、バレーボールのリーグ戦が佳境を迎える中、ボクシング界の複数の階級制覇に向けた動きや、ゴルフ界のメジャー制覇に向けた松山の挑戦など、各競技のトップアスリートたちの今後の戦いと記録への挑戦から目が離せない。"
+      },
+      "news": [
+        {
+          "title": "「PICKLEBALL AWARDS JAPAN 2026」受賞結果を発表 | 株式会社ピックルボールワンのプレスリリース",
+          "source": "PR TIMES",
+          "pub_date": "12/22 18:08",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OQ0pLMnRkZk9McWg3dG4tRnRLcVB3Z2s4VWpteHBzSGFsY282TEpSS0lZMVhsMkpVZG1EWmxiSjc0aHhyVmtmdlFJQTQ2UWVmSHZGUkZPa3ZOZm5xR0FzMEtfZkVTbnVLTVJN?oc=5",
+          "sub_tag": "🌏 地域熱狂：ピックルボール(北米)",
+          "sub_type": "unique",
+          "headline": "国内初のビッグアワード受賞結果発表",
+          "points": [
+            "「PICKLEBALL AWARDS JAPAN 2026」の受賞結果が発表されたと株式会社ピックルボールワンがプレスリリースを公開した。",
+            "全米で爆発的ブームとなりNBAスターらも出資する新世代ラケットスポーツの、日本国内における認知拡大や発展を象徴するイベントである。",
+            "穴あきボールとパドルを使い、テニスよりコートが狭くラリーが続きやすいため、世代を問わず誰でも即座に熱狂できるのが最大の魅力である。"
+          ],
+          "takeaway": "北米を中心に全世代を熱狂させる次世代ラケットスポーツの国内での盛り上がりをダイレクトに体感できるトピックです。",
+          "is_new": true
+        },
+        {
+          "title": "「引退なんてもったいない」 32歳スキー日本女子の大ジャンプに喝采「間違いなくレジェンド」W杯勝利、惜しむ声続出 - the",
+          "source": "the-ans.jp",
+          "pub_date": "12/22 16:03",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBDREdQc2VYblFUdjE0N2RjV1dWMkhkQm1hSHd5eHRvN1dyWE4wRlBDd2Q4LV8wZERsWm1ZcHNMVE50LUliR3ZRRQ?oc=5",
+          "sub_tag": "🏈 NFL・米アメフト",
+          "sub_type": "frontier",
+          "headline": "32歳スキー日本女子の大ジャンプに喝采",
+          "points": [
+            "32歳のスキー日本女子選手がワールドカップで勝利を挙げ、その大ジャンプに対して多くの喝采と惜しむ声が寄せられた。",
+            "ファンや関係者から「引退なんてもったいない」「間違いなくレジェンド」と称賛されるほどの圧倒的な実績を残している。",
+            "雪の壁から時速100キロ超で飛び出し、空中での美しさと飛距離を競うスキー競技の過酷さと圧倒的なダイナミックさが凝縮されている。"
+          ],
+          "takeaway": "一瞬の判断と勇気が命運を分ける冬の最高峰舞台で、レジェンドが魅せた魂のパフォーマンスの偉大さを改めて実感できます。",
+          "is_new": true
+        },
+        {
+          "title": "【ゴルフ】松山英樹 目標は「もう一回」マスターズ優勝 来季プロ15年目（スポニチアネックス）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/23 06:04",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15QWZLUE1XRTdsTnFGQTlnU3JWcXNHY3BjZzBxeTFHdFdCakdGbzdBcm1ENTVtSkVVdXdNZnBVNU1RZkxEM2hudmJzQ0VmUWJwUUZPTFNpa3owTmZmdWtaYnFvdkVrNFExUXRBa3hjLXZSbktISnFfNzNNMFJsOVk?oc=5",
+          "sub_tag": "🎾⛳ 世界テニス・ゴルフ",
+          "sub_type": "frontier",
+          "headline": "松山英樹が来季マスターズ再制覇へ意欲",
+          "points": [
+            "プロ15年目を迎える松山英樹選手が、来季の目標として「もう一回」マスターズで優勝することを掲げた。",
+            "日本ゴルフ界の歴史を塗り替えてきたトップアスリートが、さらなる高みを目指して新たなシーズンへの準備を進めている。",
+            "4日間にわたり過酷なコースと心理戦を戦い抜くゴルフの最高峰メジャー大会であり、一打の重みが勝敗を大きく分ける。"
+          ],
+          "takeaway": "世界の頂点を極めた男が再びグリーンジャケットを掴み取る瞬間を期待させ、ゴルフファンなら見逃せないシーズンになります。",
+          "is_new": true
+        },
+        {
+          "title": "SVリーグ女子 東レアローズ滋賀が１１試合ぶりの勝利（BBCびわ湖放送）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/22 19:51",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jS2lZSFpSUkpfcmp6THFnSXhSc0ljN1F0NGZkcHpzZC1aODNpNy1MV25rOHEyUGVxN3BESTUzUm5odkY3UlhueGpfRmJkank2dXFQSjRaVDFoZ3dkbjBETXQ3bnU3RmJndTMyN29hUGhkQzFxUWo1Q0w2NFJSVFE?oc=5",
+          "sub_tag": "🏉🏐 ラグビー・バレー",
+          "sub_type": "frontier",
+          "headline": "東レアローズ滋賀が11試合ぶりの勝利",
+          "points": [
+            "SVリーグ女子において、東レアローズ滋賀が苦しい戦いを経て11試合ぶりとなる待望の白星を挙げた。",
+            "長期間の勝利から遠ざかっていたチームが、粘り強い戦いによってついにトンネルを抜け出し、大きな価値ある1勝を掴み取った。",
+            "1秒間に何度も攻守が入れ替わるスピード感と、チーム全員でボールを繋ぎ合わせるバレーボールならではの団結力が光る一戦だった。"
+          ],
+          "takeaway": "苦境を乗り越えて掴んだ執念の勝利がチームに与える影響や、ここから始まる巻き返しへの期待感を楽しめるニュースです。",
+          "is_new": true
+        },
+        {
+          "title": "阪神、MLB通算55本塁打のウォルナーを獲得「シーズンが始まるのを今から心待ち」（ベースボールキング）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/22 17:32",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52YlFlV3BYVUg0MDlxQ1BaaldyejQ4SXMxRzlzZGgyMHdyQWN1VmpHNmhrbnZ4SE9MOVFRUVpFbkQ5S3l0UjVkbWhIVXkwM25mVkRTemRuNGt1dGpvVzU3N0xXTmxIT0FIaE5LTmwwRERzRTVCOE9nNjdyTDc3ZVE?oc=5",
+          "sub_tag": "⚾ MLB・米野球",
+          "sub_type": "normal",
+          "headline": "阪神がMLB通算55本塁打のウォルナーを獲得",
+          "points": [
+            "阪神タイガースがMLB通算55本塁打を誇るパワーヒッター、ウォルナー選手の獲得を発表した。",
+            "新助っ人本人も「シーズンが始まるのを今から心待ちにしている」とコメントし、来季の活躍に向けた強い意欲を示している。",
+            "メジャーリーグで確かな実績を残した長距離砲が、日本のプロ野球の舞台でどのような圧倒的な打撃を見せるのか非常に注目される。"
+          ],
+          "takeaway": "新天地での大暴れが期待される大物スラッガーの加入により、来シーズンのペナントレースが一層エキサイティングになります。",
+          "is_new": true
+        },
+        {
+          "title": "八村塁 チーム最多23得点の大暴れ！古巣相手に4本の3P決めた「素晴らしい勝利だった」 ナゲッツ大勝",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/22 16:20",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96T3lmV0lCR2czQS1ST0VJMzY2UW1MVktfWkVvUDZhY3pSeDc1T3BHaXJZUzNkbXByc2VfNEgzVVBhNXdkQXBVenlYUm80UlZy?oc=5",
+          "sub_tag": "🏀 NBA・米バスケ",
+          "sub_type": "normal",
+          "headline": "八村塁が古巣相手に23得点の大暴れ",
+          "points": [
+            "ナゲッツ戦において八村塁選手がチーム最多となる23得点をマークし、4本の3ポイントシュートを決めて大勝に貢献した。",
+            "かつて在籍した古巣を相手に圧倒的な存在感を放ち、試合後には「素晴らしい勝利だった」と充実感を語っている。",
+            "世界最高峰のバスケットボールリーグNBAにおいて、激しい攻防と高いシュート技術が織りなす極上のエンターテインメントである。"
+          ],
+          "takeaway": "日本人NBAプレイヤーが強豪相手に大車輪の活躍を見せる姿は、バスケットボールの迫力と興奮をストレートに伝えてくれます。",
+          "is_new": true
+        }
+      ]
+    }
+  }
+}
