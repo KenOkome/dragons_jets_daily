@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-23",
-  "total_days": 91,
+  "latest_date": "2026-12-24",
+  "total_days": 92,
   "dates": [
+    {
+      "date": "2026-12-24",
+      "updated_at": "12月24日 20:45",
+      "label": "12/24",
+      "summary_title": "現役ドラフトで中日加入の佐藤一磨がナゴヤ球場で初練習 橋本や近藤"
+    },
     {
       "date": "2026-12-23",
       "updated_at": "12月23日 08:52",
