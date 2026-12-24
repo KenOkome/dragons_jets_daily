@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-24",
-  "total_days": 92,
+  "latest_date": "2026-12-25",
+  "total_days": 93,
   "dates": [
+    {
+      "date": "2026-12-25",
+      "updated_at": "12月25日 08:35",
+      "label": "12/25",
+      "summary_title": "中日・近藤らが年末返上で始動！新体制への期待とNPB動向"
+    },
     {
       "date": "2026-12-24",
       "updated_at": "12月24日 22:09",
