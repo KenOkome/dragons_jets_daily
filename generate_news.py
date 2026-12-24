@@ -208,7 +208,6 @@ REGIONAL_UNIQUE_POOLS = [
 
 GEMINI_MODELS = [
     "gemini-flash-lite-latest",
-    "gemini-2.0-flash",
     "gemini-flash-latest"
 ]
 
@@ -384,64 +383,89 @@ def fetch_rss_raw(query, lang="ja", max_age_hours=240.0):
     )
     now_jst = datetime.now(JST)
     candidates = []
+    max_attempts = 4
+    xml_data = None
+    for attempt in range(max_attempts):
+        try:
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                xml_data = resp.read()
+            break
+        except urllib.error.HTTPError as he:
+            if he.code in (429, 500, 502, 503, 504) and attempt < max_attempts - 1:
+                wait_sec = 3 * (2 ** attempt)
+                print(f"  [RSS再試行 {attempt + 1}/{max_attempts - 1}] ({query[:30]}...): HTTP {he.code} -> {wait_sec}秒待機", file=sys.stderr)
+                time.sleep(wait_sec)
+                continue
+            print(f"  [RSS取得警告] ({query[:30]}...): {he}", file=sys.stderr)
+            return candidates
+        except Exception as e:
+            if attempt < max_attempts - 1:
+                wait_sec = 2 * (attempt + 1)
+                print(f"  [RSS再試行 {attempt + 1}/{max_attempts - 1}] ({query[:30]}...): {e} -> {wait_sec}秒待機", file=sys.stderr)
+                time.sleep(wait_sec)
+                continue
+            print(f"  [RSS取得警告] ({query[:30]}...): {e}", file=sys.stderr)
+            return candidates
+
+    if not xml_data:
+        return candidates
+
     try:
-        with urllib.request.urlopen(req, timeout=12) as resp:
-            xml_data = resp.read()
-            root = ET.fromstring(xml_data)
-            for item in root.findall(".//item"):
-                title = item.findtext("title", "").strip()
-                link = item.findtext("link", "").strip()
-                pub_date_str = item.findtext("pubDate", "").strip()
-                desc_raw = item.findtext("description", "").strip()
-                source_elem = item.find("source")
-                source = source_elem.text.strip() if source_elem is not None and source_elem.text else ("Global Sports" if lang == "en" else "スポーツ速報")
+        root = ET.fromstring(xml_data)
+        for item in root.findall(".//item"):
+            title = item.findtext("title", "").strip()
+            link = item.findtext("link", "").strip()
+            pub_date_str = item.findtext("pubDate", "").strip()
+            desc_raw = item.findtext("description", "").strip()
+            source_elem = item.find("source")
+            source = source_elem.text.strip() if source_elem is not None and source_elem.text else ("Global Sports" if lang == "en" else "スポーツ速報")
 
-                clean_title = re.sub(r"\s*[-|]\s*[^-|]+$", "", title).strip()
-                snippet = strip_html_tags(desc_raw)
-                if snippet.startswith(clean_title):
-                    snippet = snippet[len(clean_title):].strip(" -|　")
+            clean_title = re.sub(r"\s*[-|]\s*[^-|]+$", "", title).strip()
+            snippet = strip_html_tags(desc_raw)
+            if snippet.startswith(clean_title):
+                snippet = snippet[len(clean_title):].strip(" -|　")
 
-                # 金融・株式・美容・ゴシップ記事の混入を完全遮断
-                noise_words = ["株価", "目標株価", "ファイナンス", "Investing", "FX", "株式市場", "光脱毛", "医療脱毛", "週刊女性"]
-                if any(nw in (clean_title + " " + source) for nw in noise_words):
+            # 金融・株式・美容・ゴシップ記事の混入を完全遮断
+            noise_words = ["株価", "目標株価", "ファイナンス", "Investing", "FX", "株式市場", "光脱毛", "医療脱毛", "週刊女性"]
+            if any(nw in (clean_title + " " + source) for nw in noise_words):
+                continue
+
+            # Layer 1: 煽り・飛ばし・悪質コタツ記事（Ragebait）の即時除外
+            if is_hard_ragebait(clean_title):
+                continue
+
+            pub_dt = parse_pub_datetime(pub_date_str)
+            if pub_dt is not None:
+                age_hours = max(0.0, (now_jst - pub_dt).total_seconds() / 3600.0)
+                if age_hours > max_age_hours:
                     continue
+                pub_date_display = pub_dt.strftime("%m/%d %H:%M")
+                is_new = (age_hours <= 28.0)
+            else:
+                age_hours = 48.0
+                pub_date_display = "最新速報"
+                is_new = False
 
-                # Layer 1: 煽り・飛ばし・悪質コタツ記事（Ragebait）の即時除外
-                if is_hard_ragebait(clean_title):
-                    continue
-
-                pub_dt = parse_pub_datetime(pub_date_str)
-                if pub_dt is not None:
-                    age_hours = max(0.0, (now_jst - pub_dt).total_seconds() / 3600.0)
-                    if age_hours > max_age_hours:
-                        continue
-                    pub_date_display = pub_dt.strftime("%m/%d %H:%M")
-                    is_new = (age_hours <= 28.0)
-                else:
-                    age_hours = 48.0
-                    pub_date_display = "最新速報"
-                    is_new = False
-
-                candidates.append({
-                    "title": clean_title,
-                    "raw_title": title,
-                    "snippet": snippet[:240],
-                    "link": link,
-                    "pub_date": pub_date_display,
-                    "age_hours": age_hours,
-                    "is_new": is_new,
-                    "source": source,
-                    "lang": lang,
-                    "score": score_article(clean_title, age_hours),
-                    "sub_tag": "",
-                    "sub_type": "normal",
-                    "region_hint": "",
-                    "headline": "",
-                    "points": [],
-                    "takeaway": ""
-                })
+            candidates.append({
+                "title": clean_title,
+                "raw_title": title,
+                "snippet": snippet[:240],
+                "link": link,
+                "pub_date": pub_date_display,
+                "age_hours": age_hours,
+                "is_new": is_new,
+                "source": source,
+                "lang": lang,
+                "score": score_article(clean_title, age_hours),
+                "sub_tag": "",
+                "sub_type": "normal",
+                "region_hint": "",
+                "headline": "",
+                "points": [],
+                "takeaway": ""
+            })
     except Exception as e:
-        print(f"  [RSS取得警告] ({query[:30]}...): {e}", file=sys.stderr)
+        print(f"  [RSS解析警告] ({query[:30]}...): {e}", file=sys.stderr)
     return candidates
 
 def select_unique_items(candidates, count, selected_titles, athlete_counts, max_per_athlete=1, sub_tag="", sub_type="normal", region_hint=""):
