@@ -208,6 +208,7 @@ REGIONAL_UNIQUE_POOLS = [
 
 GEMINI_MODELS = [
     "gemini-4-helium",
+    "gemini-4-hydrogen",
     "gemini-flash-lite-latest",
     "gemini-flash-latest"
 ]
