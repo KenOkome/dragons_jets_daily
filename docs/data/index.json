@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-26",
-  "total_days": 94,
+  "latest_date": "2026-12-27",
+  "total_days": 95,
   "dates": [
+    {
+      "date": "2026-12-27",
+      "updated_at": "12月27日 07:55",
+      "label": "12/27",
+      "summary_title": "工藤新体制の中日、ルール緩和と徹底した自主性で再建へ"
+    },
     {
       "date": "2026-12-26",
       "updated_at": "12月26日 08:29",
