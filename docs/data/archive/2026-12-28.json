@@ -1,0 +1,434 @@
+{
+  "date": "2026-12-28",
+  "updated_at": "12月28日 08:03",
+  "categories": {
+    "dragons": {
+      "report": {
+        "analyzed_at": "12/28 07:55",
+        "title": "工藤新体制の改革と選手たちのオフの奮闘",
+        "summary": "工藤監督が選手の要望を受け入れたチームルール運用や、秋季キャンプから年末年始も練習を重ねる選手たちの熱い動向が注目を集めました。また、NPB全体ではセ・リーグのタイトル争いや現役ドラフト加入選手の活躍も話題です。",
+        "key_players": "大野雄大に長寿を期待する声や、工藤監督の助言を意識し年末年始も練習に励む近藤廉、1日署長を務めた田中幹也らの動きが目立ちました。他球団では広島の辰見鴻之介がセ・リーグ初のオール途中出場で20盗塁を記録しています。",
+        "outlook": "工藤監督が自ら動く独自のチームづくりが進む中、選手たちの自主的な練習や意識改革がどう結実するか見どころです。中日は球団創設90周年の雪辱を期すシーズンへ向け、オフのトレーニングと仕上がりにファンの期待が高まります。"
+      },
+      "news": [
+        {
+          "title": "小学6年生、石川昂弥選手を内野ゴロに⁉ 中日ドラゴンズの選手らによる野球教室、愛知県愛西市で",
+          "source": "中日新聞Web",
+          "pub_date": "12/28 05:10",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QdE8wUWhjZ1VkOGRISUo3ZEpuQkJZeDhoalVSRUE2VDRrTlduLXk3c0NhZ1BSOVRlLVNyY1BKUXo4aUZzMEVvbFdhN1lpZ1h4SWlyeQ?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "愛西市でドラゴンズ選手による野球教室が開催",
+          "points": [
+            "中日ドラゴンズの選手らが愛知県愛西市で少年野球教室を行い、参加した小学生と交流した。",
+            "プロの一流選手を相手に小学6年生が内野ゴロに打ち取るなど、思い出に残る名場面が生まれた。",
+            "地域の子どもたちにとってプロ野球選手との触れ合いは競技への興味を深める絶好の機会となる。"
+          ],
+          "takeaway": "プロの技を間近で体感した子どもたちの中から、未来のドラゴンズを担うスターが生まれるのが楽しみだ。",
+          "is_new": true
+        },
+        {
+          "title": "【中日】スピードワゴン・井戸田潤さん、大野雄大に“長寿”期待！工藤監督＆山本昌さん引き合いに「一年でも長く輝き続けて」",
+          "source": "中日新聞Web",
+          "pub_date": "12/27 21:48",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jaUtRMnZVZFhORWJESTgySFFoVkg0SzFmQ2hzZWI3UFFEbU9XcTQ3djVUOTNiWWV5c05YR3Z3MzFDRFlxUmxnbWpYZHlpZC1FZXliUQ?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "井戸田潤が大野雄大投手に長寿の活躍を期待",
+          "points": [
+            "お笑いコンビ・スピードワゴンの井戸田潤さんが、中日の大野雄大投手へ熱いエールを送った。",
+            "工藤公康さんや山本昌さんのように、レジェンド投手のように一年でも長く輝き続ける姿を期待している。",
+            "ベテラン左腕の健闘はチームの浮沈を握るだけでなく、ファンにとっても大きな感動をもたらす。"
+          ],
+          "takeaway": "レジェンドたちの背中を追い、ベテラン左腕がマウンドで躍動し続ける姿に熱い視線が集まる。",
+          "is_new": true
+        },
+        {
+          "title": "【中日】「変」「弾」「謝」「初」「塩」「宴」「増」「勝」「悲」「悔」 年末恒例！漢字で表す2026年「竜の10大ニュース」",
+          "source": "中日新聞Web",
+          "pub_date": "12/27 21:46",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZNGNDbTd2RmMyZkxHNXBVc05tQnVSRXhCcEtpb3VNazlNUVl5akJqcmV1RHJkdlI1bzlPdTRJYTRuNU80azZfeUZmNHJHNnRCUTNCVQ?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "漢字一文字で振り返る2026年竜の10大ニュース",
+          "points": [
+            "中日ドラゴンズの2026年シーズンを「変」「弾」「謝」などの漢字10文字で表現した。",
+            "激動の一年を象徴する言葉の数々を通じて、チームの試練や新たな希望が鮮明に浮かび上がってくる。",
+            "年末恒例の企画として、ファンが今季を多角的に振り返り、来季への期待感を高めるきっかけとなっている。"
+          ],
+          "takeaway": "様々な喜怒哀楽が詰まった漢字の数々から、来季こそ悲願達成へ向けて突き進むチームの強い決意が伝わってくる。",
+          "is_new": true
+        },
+        {
+          "title": "丸山愛以さん「私の生まれ育った愛西市の野球教室を見学させていただきました」 → 中日ドラゴンズ選手らと写真を撮る",
+          "source": "ドラ要素＠のもとけ",
+          "pub_date": "12/27 18:30",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tNG1GbUZCS0xRa1dhR1RyRHY0OUJsNHh0SmNPTk01eVdyMkhZdGNuUy1hdjVYQ0t1MEh2M3hKaTAxN1RYYXcyZnQ4dm5sVVg3dGJrWkIxS1pDUQ?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "丸山愛以さんが地元愛西市の野球教室を見学",
+          "points": [
+            "丸山愛以さんが自身の生まれ育った愛西市で開催されたドラゴンズの野球教室を見学した。",
+            "会場では中日ドラゴンズの選手らと一緒に記念撮影を行い、穏やかな交流のひとときを過ごした。",
+            "地元出身者とプロ野球選手たちの温かいふれあいが、地域のスポーツ熱をさらに盛り上げている。"
+          ],
+          "takeaway": "地元愛あふれるアットホームな空間の中で、選手と地域住民の素敵な笑顔の交流が見られた。",
+          "is_new": true
+        },
+        {
+          "title": "【広島】辰見鴻之介がセ・リーグ初のオール途中出場で２０盗塁 球界ではロッテ・和田康士朗以来 昨年まで０盗塁 昨オフの現役ドラフトで加入したスピードスター（スポーツ報知）のコメント一覧",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/28 02:27",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT1B6aEN0VlNWQTgzRTVoVktuTDlnd0YwT1ZUREtKYlFlMkJIY0c2R0h5ZFYwQjhiSHp2RlVVOXJvbHNsVjN3OFBmYjFFclhKVmMyRDhvazhNOU5BMXh3dGRfWVpJV2UxYUhMdkZBSTR0dkpGdHpZd1hwVmZITFNjWlJ0MkR6cnJ4dW1z?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "広島・辰見がセ初のオール途中出場で20盗塁を記録",
+          "points": [
+            "広島の辰見鴻之介がセ・リーグ初となるオール途中出場でのシーズン20盗塁を達成した。",
+            "昨年まで0盗塁だった選手が、昨オフの現役ドラフト加入を機に球界屈指のスピードスターへと変貌を遂げた。",
+            "途中出場という限られたチャンスの中で足技だけで結果を残す技術は、野球において極めて高い戦術的価値を持つ。"
+          ],
+          "takeaway": "一瞬の隙をついて塁を奪う代走・途中出場のスペシャリストが見せる圧倒的な足のスペクタクルに興奮する。",
+          "is_new": true
+        },
+        {
+          "title": "大激戦のセ・リーグ打撃タイトル争い 阪神・佐藤輝の「２冠は固い」本塁打王は「４０発くらいで並ぶといい」高木豊氏が分析",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/27 14:01",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTXJoOEthcTJ4LUJQbkZvenpTcHYxNms0QjRIMEczaGJ0OHRKeDlabzFxaEtaSVNBSTNQcEN3cVZBbjM2Z2ZOcHdhSGFicDRxWjQ0bEpzZmkyQmdrX09wajh1WGVTcDJiTTZydVZuSkVMY1NtRTcwS0xwcmxpNUtWX2RZWk1kS2Q4ZzdR?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "高木豊氏がセ・リーグの激戦打撃タイトルを分析",
+          "points": [
+            "野球解説者の高木豊氏が、大激戦となっているセ・リーグの打撃タイトル争いの行方を鋭く分析した。",
+            "阪神・佐藤輝明選手の主要タイトル2冠獲得を「固い」と高く評価し、本塁打王争いも40発規模の激闘を予想した。",
+            "ハイレベルな打撃戦の展開は、プロ野球のペナントレース全体を最後まで盛り上げる最大の原動力となる。"
+          ],
+          "takeaway": "球界を代表する強打者たちが火花を散らすタイトル争いは、一打席ごとに目が離せない最高のエンターテインメントだ。",
+          "is_new": true
+        }
+      ]
+    },
+    "jets": {
+      "report": {
+        "analyzed_at": "12/28 07:57",
+        "title": "千葉ジェッツ、Bリーグ最速で通算入場者数170万人突破",
+        "summary": "直近1週間、千葉ジェッツはBリーグ最速で通算入場者数170万人を突破し、川崎とのアウェー戦など熱い戦いを展開。また、オールスター戦では富樫勇樹が最多得票を獲得するなど、リーグ全体を巻き込んだ大きな盛り上がりを見せている。",
+        "key_players": "オールスター戦で最多得票を獲得した富樫勇樹は、渡邊雄太からのプレゼントを巡る微笑ましいエピソードでもファンの注目を集めた。また、川崎戦では瀬川のステップアップが光るなど、チームの底力が発揮されている。",
+        "outlook": "BプレミアやB1上位争いが激化する中、千葉ジェッツの圧倒的な集客力とチームの総合力がどう発揮されるか注目。世代を問わず、U18エリートリーグなど未来を担うカテゴリーの動向や選手たちの活躍からも目が離せない。"
+      },
+      "news": [
+        {
+          "title": "【バスケ】止まらない富永啓生...驚異の“1試合10本の3Pシュートを成功” Bプレミア史上最多記録を更新 北海道は群馬との上位対決に屈する",
+          "source": "Infoseek",
+          "pub_date": "12/27 18:00",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44eDV6RDE1RjFRckYwcXZpOVZiUU4yanR2cVBSRWJpcXRoYlJJLUY5ajRGLTg4R0l1ckFjY2t3c2t4YVZwSVAwb0pSVG53a3VrWVFqa29ZUTRPRHdXa0hHYzJlbVh6em9Z?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "富永啓生が3P10本のBプレミア最多記録を樹立",
+          "points": [
+            "富永啓生が驚異の1試合10本の3Pシュートを成功させ、Bプレミア史上最多記録を更新しました。",
+            "日本代表でも活躍するスコアラーの圧倒的な爆発力とシュートセンスが大きな話題となっています。",
+            "バスケットボールにおけるスリーポイントシュートは、一瞬で試合の流れを変える最大の醍醐味です。"
+          ],
+          "takeaway": "コートのどこからでもリングを射抜く現代バスケの極みである超長距離砲の圧倒的な爽快感をぜひ体感してください。",
+          "is_new": true
+        },
+        {
+          "title": "【Bﾌﾟﾚﾐｱ26-27】川崎ブレイブサンダース vs 千葉ジェッツ G2【ワイ氏の反応】",
+          "source": "Basketball News Times",
+          "pub_date": "12/27 17:22",
+          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPOVp0UkQxaDVjZ0tuLVBqSGJiUHR0WWs4ZFBDcFpld19MdHdoR2xnTVk0LXY0SkMtRlhKdnVGaTZUV2xpeWJXSWl6ekNSTUZBc05hcXptR2ZzaDZtWlh4ZFk5dE1iMElxdWo0bW9kZ3k3RWFNZER4amRmYW9lUU4tMDhxYWsyak9iM2JyYzZUQkx3NVlTVGVXQ2s4MGZoU1pqMm1ZQXN0YmFzQzlkaUJPOWJsOEVQUW1VUXhGSndyMk5tOHBkUmt6ejNLZmpma3NJMVVfclZMNVFydWZCWmZYYUprRjFfbWFZWEZtUGRUOVJsNWZ6V05DRnItSzEySjNXWV9tbXplWWs4cENhcFFsMVFUcnQ3cnJkYkJTczZSb2Q5ckk3YTkycFlMMVUybnFQRnlqZ3duRm13RXVyZnc?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "川崎と千葉ジェッツの注目カードG2の反応",
+          "points": [
+            "川崎ブレイブサンダースと千葉ジェッツによるBプレミアのカード第2戦が行われました。",
+            "ファンやメディアの間で試合内容に対する様々なリアクションや考察が交わされています。",
+            "強豪同士が激突するBリーグの熱い戦いは、毎節多くのバスケファンを魅了し続けています。"
+          ],
+          "takeaway": "名門同士のプライドがぶつかり合う激戦の行方と、ファンの熱いリアクションを通じて試合の熱気を追体験しましょう。",
+          "is_new": true
+        },
+        {
+          "title": "【Bプレミア】「トモコレすぎるだろ」 渡邊雄太からプレゼントをもらえず…富樫勇樹の表情に「悲しい顔の富樫くんかわいすぎる」",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/27 08:06",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDQ0TmV5SlMyYkRrT1ZOUUszcnFKZmJONktUb2xDWTZ5QjlXYWRnNXFDNE9ldm5POUZWcjNLb1RTNk02UWxDMnVGSWNZRjY4WGJLN29tY180UWlVSm9OVDg3R2c0ZEp5VDh4amtuTHAwZzhGM3FSTnpqeVNNWjRDcDA1dk1QdVROYVk3LUxB?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "渡邊雄太からのプレゼントを巡る富樫勇樹の表情が話題",
+          "points": [
+            "渡邊雄太からプレゼントをもらえなかった富樫勇樹の悲しげな表情がネット上で話題となりました。",
+            "日本バスケ界を牽引するトップスター同士の親密な関係性が垣間見える微笑ましいエピソードです。",
+            "選手たちのピッチ外で見せるユーモア溢れる交流も、Bリーグ観戦をより一層楽しくする魅力の一つです。"
+          ],
+          "takeaway": "日本代表を背負うスター選手たちの試合中とは一味違う、ユーモラスで愛らしい素顔のやり取りにほっこりさせられます。",
+          "is_new": true
+        },
+        {
+          "title": "【6TH MAN CLUB】2026-27シーズン マイレージサービス「オンライン交換」実施のお知らせ",
+          "source": "千葉ジェッツ",
+          "pub_date": "12/25 12:02",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vMkg5cXhpOXdITEttVEh5ZHBtNEpWWTZSRnBjclpickVtMDNYQW1YQWtKNm5MNUpOaV9GbFVvSlJmT0lrWjVDOUkzcWVKRnQ2QkpR?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "千葉ジェッツがマイレージサービスのオンライン交換を実施",
+          "points": [
+            "千葉ジェッツの公式ファンクラブ「6TH MAN CLUB」においてマイレージサービスのオンライン交換が発表されました。",
+            "2026-27シーズンに向けたファンサービスの一環として実施される注目の取り組みです。",
+            "クラブとファンを繋ぐ充実した特典プログラムは、チームを支えるブースターの熱量をさらに高めます。"
+          ],
+          "takeaway": "限定グッズや特典を手に入れて、お気に入りのチームや選手たちをより身近に感じながら熱く応援しましょう。",
+          "is_new": false
+        },
+        {
+          "title": "#066 GAME REPORT 12/27 vs 琉球ゴールデンキングス",
+          "source": "京都ハンナリーズ",
+          "pub_date": "12/27 19:33",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhRDFJNllvR29HaWtsMFRvTWxWOEZPMURsemNoT0R4SEhhd3k1TVoyU2dsQ0pkVmpwbjBqbEl2OU11TmtDVkJZX1UwbjIxZ1ZEZnc?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "京都ハンナリーズが琉球ゴールデンキングス戦をレポート",
+          "points": [
+            "京都ハンナリーズが12月27日に行われた琉球ゴールデンキングス戦の試合レポートを公開しました。",
+            "強豪・琉球を相手にした激しい攻防の様子やチームの戦いぶりが詳しく振り返られています。",
+            "Bリーグ全体で毎節繰り広げられるハイレベルな戦いは、日本のバスケットボールシーンを大きく盛り上げています。"
+          ],
+          "takeaway": "プロの激しいぶつかり合いや戦術の駆け引きが詰まった試合レポートから、Bリーグの奥深い面白さを感じ取ってみてください。",
+          "is_new": true
+        },
+        {
+          "title": "【横浜エクセレンス】試合結果「りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦」第17節 金沢サムライズ戦",
+          "source": "PR TIMES",
+          "pub_date": "12/27 18:25",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nMkR3MXRJZ2NDakkzVlVCMWcxYlpGdGR0eGtiWEo2N190RDFlNmZRbjhfX2x1Qm5uZUkxX2JOdXVtcmo2cFVnTUFwWnQ5MlBHYVMtQlN2bmVsekVubGdkN2xhSHl6S1NQUDdZ?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "横浜エクセレンス対金沢サムライズのB.LEAGUE ONE第17節結果",
+          "points": [
+            "りそなグループ B.LEAGUE 2026-27のB.LEAGUE ONE第17節、横浜エクセレンス対金沢サムライズ戦が行われました。",
+            "両チームが勝利を目指して全力でぶつかり合った熱戦の結果が詳細に伝えられています。",
+            "Bリーグの各ディビジョンで繰り広げられる昇格や優勝に向けた白熱した戦いは見逃せません。"
+          ],
+          "takeaway": "カテゴリーを超えて日本各地で熱狂を巻き起こすBリーグの各試合から、ひたむきに戦う選手たちのドラマを見届けましょう。",
+          "is_new": true
+        }
+      ]
+    },
+    "motorsport": {
+      "report": {
+        "analyzed_at": "12/28 08:00",
+        "title": "激動のモータースポーツ戦線：F1からWEC、WRCまで",
+        "summary": "直近1週間はF1の移籍や契約交渉、PUメーカーのデータ分析が話題の中心に。WECでは前澤友作氏のフェラーリ499Pオーナー就任や、MotoGP、WRCのGRセリカ初披露など幅広いカテゴリーで新体制や重要トピックが相次ぎました。",
+        "key_players": "F1ではアロンソの圧倒的な予選成績やローソンの契約交渉、岩佐歩夢の電撃移籍が注目を集めました。またハミルトンのベストドライバー選出や、フェルスタッペンの新レースエンジニアへの対応も話題となりました。",
+        "outlook": "2027年インディカーの全参戦ドライバー確定や、トヨタが初披露したWRC参戦予定の「GRセリカ」の動向に注目が集まります。新シーズンに向けた各チームの体制発表や準備の進捗から目が離せません。"
+      },
+      "news": [
+        {
+          "title": "アロンソが予選で21勝2敗。新参キャデラックはペレスが決勝で優位／2026年F1チームメイト対決",
+          "source": "autosport web",
+          "pub_date": "12/27 17:00",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA4Y1VYWW5HR3ZVbDI1Q0trUm5EM09Za2s3cFR5eVc4Y08wb2x2dDB4RlJkbmNHR1ZHUGJ2c3htWWRybS0ySUhV?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "2026年F1のチームメイト対決を予想",
+          "points": [
+            "アロンソが予選で21勝2敗と圧倒的な強さを見せる一方、新参のキャデラックではペレスが決勝で優位に立つと予想されています。",
+            "F1では同じマシンを駆るチームメイト同士の争いが、ドライバーの真の実力を測る最も公平で厳しい指標となります。",
+            "モータースポーツの最高峰であるF1において、経験豊富なベテランと新チームの適応力がどう噛み合うかが勝負の分かれ目です。"
+          ],
+          "takeaway": "同じマシンに乗るチームメイト同士だからこそ浮き彫りになる、ドライバー個人のドライビング技術や心理戦の妙が見どころです。",
+          "is_new": true
+        },
+        {
+          "title": "小椋藍が3位表彰台【順位結果】2020MotoGP第1戦カタールGP Moto3決勝",
+          "source": "autosport web",
+          "pub_date": "12/27 12:35",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KeDMzcVVwMjA5VE9NeTFIWkJJT3RDTm41UEswU1JHcUltZlJtTWtKc21NM0kzLURzbEFuUmV6NFVNOF9peGFzcA?oc=5",
+          "sub_tag": "🏍️ MotoGP",
+          "sub_type": "normal",
+          "headline": "小椋藍選手がカタールGPで3位表彰台",
+          "points": [
+            "2020年シーズンのMotoGP開幕戦カタールGPのMoto3クラス決勝で、小椋藍選手が3位表彰台を獲得しました。",
+            "世界最高峰の二輪ロードレース選手権であるMotoGPの下位クラスにおいて、日本人の若手ライダーが世界トップ争いを演じました。",
+            "二輪レースは時速200km超でマシンを傾けながら数センチ単位で競り合う、世界中で大人気のスリリングな格闘技です。"
+          ],
+          "takeaway": "最高峰の舞台を目指す若手ライダーたちが、時速200km超の超近接バトルで表彰台をかけて火花を散らす姿に胸が熱くなります。",
+          "is_new": true
+        },
+        {
+          "title": "チーム内での孤立とタイヤ変更に泣いたアルゼンチンの名手【僅差で決着したF1王座争い】",
+          "source": "autosport web",
+          "pub_date": "12/27 12:00",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ha2MtT3UwOTdwU2hwQjM4UzVGUlJGTkM2a3NjQU9BcnhuTEpXbUtMVmRENjlXdEZPemZIV3Z2X3d5UTNtOS13?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "タイヤ変更と孤立に泣いたF1王座争い",
+          "points": [
+            "チーム内での孤立やタイヤの変更といった逆境に苦しんだアルゼンチンの名手が、僅差でF1王座争いの決着を迎えた歴史的背景です。",
+            "F1の世界では、マシンのわずかな仕様変更やチーム内の政治的バランスが、ドライバーの勝敗を大きく左右します。",
+            "最高峰の技術と極限のプレッシャーが交錯するF1では、ほんの小さな不運がチャンピオンへの道を閉ざすことがあります。"
+          ],
+          "takeaway": "ドライバーの腕だけでなく、マシン開発の方向性やチーム内の人間関係が勝敗を分けるF1のシビアな人間ドラマが堪能できます。",
+          "is_new": true
+        },
+        {
+          "title": "夢のル・マン挑戦へ第一歩。前澤友作がWECに参戦するフェラーリ499Pの83号車オーナーへ",
+          "source": "autosport web",
+          "pub_date": "12/27 11:35",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44R0VUQVRiSjNpcjYydmpaZ3V1Y0FZWHR2SE51UHRzLUxDa01lVnU2Qk9iR0lILTVUcGhtcFBqRThUR2xISERnbllBSTRkMm1iNmc?oc=5",
+          "sub_tag": "🏁 WEC・耐久",
+          "sub_type": "normal",
+          "headline": "前澤友作氏がWEC参戦フェラーリのオーナーに",
+          "points": [
+            "前澤友作氏がWECに参戦するフェラーリ499Pの83号車のオーナーとなり、夢のル・マン挑戦への第一歩を踏み出しました。",
+            "世界耐久選手権（WEC）の最高峰クラスには、名門フェラーリをはじめとする世界中の自動車メーカーが参戦しています。",
+            "ル・マン24時間レースは24時間にわたってマシンとドライバーの限界を試し続ける、世界三大レースの一つに数えられる過酷な耐久競技です。"
+          ],
+          "takeaway": "24時間昼夜を問わず走り続ける過酷な耐久レースで、跳ね馬フェラーリが栄光を目指すドラマチックな挑戦に心が躍ります。",
+          "is_new": true
+        },
+        {
+          "title": "電撃移籍の岩佐歩夢は「全力プッシュ」。元F1ドライバーのドゥーハンらも参戦表明【国内SNSセレクト 2027年体制発表編】",
+          "source": "autosport web",
+          "pub_date": "12/27 11:01",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01Q0JPYjdpR1E2d0RPWFRjTGxkQVpVYWlpMl9wVmFIdkVQZk8yNzhUUFlyNlgtT1VRRHh0WmtIWXY1MC0zV3pQblJEM25jdw?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "岩佐歩夢の電撃移籍と2027年体制",
+          "points": [
+            "電撃移籍を果たした岩佐歩夢選手が「全力プッシュ」を誓い、元F1ドライバーのドゥーハンらも参戦を表明しました。",
+            "2027年シーズンに向けた国内外のモータースポーツシーンにおける重要なドライバー移籍と体制発表のニュースです。",
+            "世界のトップカテゴリーを目指すドライバーたちの激しいシート争いは、モータースポーツファンの大きな関心を集めます。"
+          ],
+          "takeaway": "次世代のスターたちが新たなチームでどのような走りを魅せるのか、シーズン開幕前から始まる熱い移籍市場の動向を楽しめます。",
+          "is_new": true
+        },
+        {
+          "title": "「彼がいなければレースに出られない可能性もあった」ローソン、代表への感謝と長引いた契約交渉を振り返る",
+          "source": "autosport web",
+          "pub_date": "12/27 08:00",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE80U2NjdzNfbk1pQ0VUcm42YXhWb1JYeDQtdUZSSVJGVkw1ZTlYWTFja3pHU1ZaNk8zT2hoRUUweFFuVFVSV3U0?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "ローソンが長引いた契約交渉と代表への感謝を語る",
+          "points": [
+            "F1ドライバーのローソンが、長引いた契約交渉を振り返り、代表の存在がなければレースに出られない可能性もあったと感謝を述べました。",
+            "F1の世界ではシートの数が極めて限られており、ドライバーとチーム代表の間で繰り広げられる水面下の交渉は非常にシビアです。",
+            "最高峰の舞台で戦い続けるために、ドライビングスキルだけでなくチームとの強固な信頼関係が不可欠であることを物語っています。"
+          ],
+          "takeaway": "華やかなサーキットの裏側にある、生き残りをかけた極限の契約交渉やチーム代表との熱い絆を知ることでレース観戦がより深まります。",
+          "is_new": true
+        }
+      ]
+    },
+    "world": {
+      "report": {
+        "analyzed_at": "12/28 08:02",
+        "title": "ボクシング井上尚弥がベルト返上、北米4大スポーツ＆世界熱狂競技の激動週",
+        "summary": "井上尚弥のベルト返上と東京ドームでの5階級制覇挑戦をはじめ、MLBの吉田正尚の動向、NFLライオンズのPO進出、SVリーグの熱戦、大学ラクロスやピックルボールなど、多様な競技で歴史的なニュースが相次ぎました。",
+        "key_players": "井上尚弥はさらなる限界への挑戦を表明。MLBレッドソックスの吉田正尚はボラスキャンプ参加を示唆。NBAの八村塁は体調不良が心配され、NHLではFialaが2得点と躍動しました。",
+        "outlook": "井上尚弥の次なる階級での戦いや、MLBの契約動向、NFLポストシーズンの行方、さらに世界各地の熱狂競技の展開から目が離せません。"
+      },
+      "news": [
+        {
+          "title": "アンデルレヒト vs シント=トロイデン : 第16節 (谷口彰悟、小久保玲央ブライアンほか)",
+          "source": "DAZN",
+          "pub_date": "12/27 21:30",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX3pkLVdVQU1mSXVnRGo4eU1IX2FVUWRkWmhFbFBkLWFQRGJ6UmFia1hkNVV3cDFDcXJDVU9xUVViZUxJaDBaQ3h2OU41Nk5WZkF5dExMVEFWYzBwV0pJS001dWJmUy00UXZDSjd3RDFYRlJOM2JnRW9QY2c0N21SMVNQelFXeUtISnlMRQ?oc=5",
+          "sub_tag": "🌏 地域熱狂：オージーボール(豪州)",
+          "sub_type": "unique",
+          "headline": "DAZNで配信される注目の一戦",
+          "points": [
+            "DAZNにて、日本人選手も多数所属するシント=トロイデンとアンデルレヒトの第16節が配信される。",
+            "谷口彰悟や小久保玲央ブライアンらの海外で戦う日本人プレーヤーたちの活躍に大きな期待が寄せられている。",
+            "豪州国技オージーボールとは異なり、世界中で愛されるサッカーのベルギーリーグで日本人対決や共闘が見られる。"
+          ],
+          "takeaway": "欧州の舞台で奮闘する日本人選手たちのリアルタイムな戦いぶりと、チームの勝利に向けた気迫あふれるプレーを見逃すな。",
+          "is_new": true
+        },
+        {
+          "title": "工藤「エゴを捨てた」 信州松本トライデンツ2連勝の背景にあったミーティング【SVリーグ】",
+          "source": "信濃毎日新聞デジタル",
+          "pub_date": "12/27 19:51",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xdThvb1FVY3VjVnpMd2hOOS0yOS1HRXlrWURoVnhCc2M4NGFBWWU2cXltVVFBZGtHWDRUZHJiLVMxOVg0LVZURHZCNXpoZUdIekV2Z2VjMnVicUtqQngxSjV0RFJZVDVudWFsbGRrTUg?oc=5",
+          "sub_tag": "🏉🏐 ラグビー・バレー",
+          "sub_type": "frontier",
+          "headline": "エゴを捨てた信州松本が2連勝",
+          "points": [
+            "SVリーグの信州松本トライデンツが直近の試合で連勝を飾り、その背景にチーム内での深いミーティングがあった。",
+            "工藤選手が「エゴを捨てた」と語るように、選手同士が一体感を持って戦うことでチーム力が大きく向上した。",
+            "バレーボールやラグビーなどのチームスポーツにおいて、戦術の理解と個人の献身性が勝利への絶対条件となる。"
+          ],
+          "takeaway": "個人技だけでなく組織的な連携と意識改革がいかに勝敗を左右するか、チームスポーツの奥深さと感動を体感できる。",
+          "is_new": true
+        },
+        {
+          "title": "井上尚弥は「ファイターの鏡。あえて挑戦するなんて偉大すぎる」 元世界2階級制覇王者が“限界”に挑む怪物に見解「ここまで階級を上げると…」",
+          "source": "ココカラネクスト",
+          "pub_date": "12/28 07:04",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUtfQVhIbzZ0MUFRaVlxYkRGQ3VwWlkxU0JKR3hnUGdkV2EwMEZBVUpFUF9hZnJDdUEzbEVVV0pQUkxGblF2c0ZUX1ZscGRrZUFMLUJXT3pmdWFxRG9ENWs5OGRvR3Z4bEh3MXVlODYyY01VbmRJdGp3bkJXNk9YVGtEel9Yd1VKMWc?oc=5",
+          "sub_tag": "🥊🥋 UFC・世界格闘技",
+          "sub_type": "frontier",
+          "headline": "元王者も絶賛する井上尚弥の挑戦",
+          "points": [
+            "圧倒的な強さを誇る井上尚弥が、さらなる高みを目指してあえて限界の階級へと挑戦する姿勢が話題となっている。",
+            "元世界2階級制覇王者がその偉大さを称賛し、過酷な階級上げが持つリスクとファイターとしての凄みを語った。",
+            "世界中の格闘技ファンが注目する中、モンスターと呼ばれる王者がどのような歴史的ファイトを見せるのか期待が高まる。"
+          ],
+          "takeaway": "己の限界を定めず常に最強の敵へと挑み続けるファイターの生き様こそが、ボクシングという競技の最大の醍醐味である。",
+          "is_new": true
+        },
+        {
+          "title": "Fialaが今季5・6号の2得点、KingsがUtah Mammothに4-0で勝利し2連勝",
+          "source": "懂球帝",
+          "pub_date": "12/27 17:34",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QcGZISnhMSnVMT0dkVERPQU55RmJfRGFFdElEb3B0amhyTHJhTWxQMkgxSW9sY3ZCWGs1N2xVTkd4RkFiLWNCem8zWXhzZzA?oc=5",
+          "sub_tag": "🏒 NHL・氷上ホッケー",
+          "sub_type": "frontier",
+          "headline": "キングスが4-0で快勝し2連勝",
+          "points": [
+            "NHLの試合において、Fialaが今季5号および6号となる値千金の2得点を挙げる大活躍を見せた。",
+            "キングスはUtah Mammothを相手に無失点に抑え込む堅守を披露し、快勝でチームの連勝を成し遂げた。",
+            "北米最高峰の氷上ホッケーNHLは、激しいボディコンタクトと時速160kmを超えるパックが飛び交う氷上の格闘技と呼ばれる。"
+          ],
+          "takeaway": "一瞬の隙も許されない高速展開と、氷上の格闘技と称される激しいフィジカルバトルが生み出す圧倒的なスピード感を味わえる。",
+          "is_new": true
+        },
+        {
+          "title": "【MLB】吉田正尚〝ボラスキャンプ〟参加示唆「頼るしかない」 実戦機会に危機感 ロックアウト長期化懸念 勝負の1年、レッドソックスと契約最終年",
+          "source": "サンスポ",
+          "pub_date": "12/27 21:58",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPallJOGYtWEIycFVvOGItSkVPODdWY3lFa2tJblRWaUI3ZjFrcGFmMGNaNEE5cUttbmVremJ5RHNVYzBjMTVZc2Npa2VwZk5IZm5tMmdrSVB5US1kRFdqZ2FHSDVmUl9yWXRCNnI1ajdjdUxpZG16MVZlczVZcDFvVDdtWjZkRHlCRXRaN2JhdTdBUQ?oc=5",
+          "sub_tag": "⚾ MLB・米野球",
+          "sub_type": "normal",
+          "headline": "吉田正尚がボラスキャンプ参加示唆",
+          "points": [
+            "MLBレッドソックスとの契約最終年を控える吉田正尚が、実戦機会への危機感から代理人ボラスのキャンプ参加を示唆した。",
+            "ロックアウトの長期化が懸念される中、自身のキャリアと将来を切り開くために代理人の力を借りる決断をした。",
+            "世界最高峰の米野球MLBでは、契約や移籍を巡る動きがシーズンオフの大きなニュースとしてファンや関係者の注目を集める。"
+          ],
+          "takeaway": "華やかなプレーの裏で、メジャーリーガーたちが過酷な環境や契約問題にいかに立ち向かっているかというリアルなドラマが垣間見える。",
+          "is_new": true
+        },
+        {
+          "title": "八村塁が体調不良…ナゲッツ指揮官も心配「かなり具合が悪い」 4年連続クリスマスゲーム出場ならず（スポニチアネックス）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/27 22:55",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BR0ZtemE2anp3cEVhZXNsMkE2MHFxaTJxemI3NUJXNEJZNU42SUdGbE8zdUFMNWlMaFNVYkpRUGN2M2VNOVNOTUJKQjY4QkpNdWxMaENQU1dUNjB3OTAyWWo4NUJXbmt2T1BReVM0RGk2N1lxUktfY0t1Rlc1SVk?oc=5",
+          "sub_tag": "🏀 NBA・米バスケ",
+          "sub_type": "normal",
+          "headline": "体調不良の八村塁が無念の欠場",
+          "points": [
+            "NBAで活躍する八村塁が体調不良に見舞われ、対ナゲッツ戦を欠場し4年連続のクリスマスゲーム出場を逃した。",
+            "相手チームの指揮官からも体調を心配されるなど、リーグ全体においてもその存在感の大きさが改めて示された。",
+            "世界最高峰のバスケットボールリーグNBAでは、過密日程の中で選手のコンディショニング管理が非常に重要な鍵を握る。"
+          ],
+          "takeaway": "スター選手が揃う夢の舞台で一戦一戦に懸ける選手たちの重みと、体調管理というプロアスリートの知られざる苦悩が伝わってくる。",
+          "is_new": true
+        }
+      ]
+    }
+  }
+}
