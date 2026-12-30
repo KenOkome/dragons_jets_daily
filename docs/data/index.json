@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-29",
-  "total_days": 97,
+  "latest_date": "2026-12-30",
+  "total_days": 98,
   "dates": [
+    {
+      "date": "2026-12-30",
+      "updated_at": "12月30日 09:52",
+      "label": "12/30",
+      "summary_title": "工藤新体制で変わる中日、対話重視と選手たちの新たな決意"
+    },
     {
       "date": "2026-12-29",
       "updated_at": "12月29日 11:38",
