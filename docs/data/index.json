@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-30",
-  "total_days": 98,
+  "latest_date": "2026-12-31",
+  "total_days": 99,
   "dates": [
+    {
+      "date": "2026-12-31",
+      "updated_at": "12月31日 09:33",
+      "label": "12/31",
+      "summary_title": "工藤新体制の中日が始動！主将白紙や徹底した対話姿勢に注目が集まる"
+    },
     {
       "date": "2026-12-30",
       "updated_at": "12月30日 09:52",
