@@ -1,7 +1,13 @@
 {
-  "latest_date": "2026-12-31",
-  "total_days": 99,
+  "latest_date": "2027-01-01",
+  "total_days": 100,
   "dates": [
+    {
+      "date": "2027-01-01",
+      "updated_at": "01月01日 09:47",
+      "label": "1/1",
+      "summary_title": "新生ドラゴンズの幕開け 中日・工藤公康監督が史上初２度目の新任Ｖ"
+    },
     {
       "date": "2026-12-31",
       "updated_at": "12月31日 09:33",

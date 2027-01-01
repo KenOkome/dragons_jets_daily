@@ -1,0 +1,434 @@
+{
+  "date": "2027-01-01",
+  "updated_at": "01月01日 09:47",
+  "categories": {
+    "dragons": {
+      "report": {
+        "analyzed_at": "01/01 09:45",
+        "title": "新生ドラゴンズの幕開け 中日・工藤公康監督が史上初２度目の新任Ｖ",
+        "summary": "直近の中日ドラゴンズ＆NPBでは、「新生ドラゴンズの幕開け 中日・工藤公康監督が史上初２度目 / 元中日コーチ・中村紀洋さんが「それに耐えられるかドラゴン / 侍・井口資仁監督、「世界にどれだけ通用するか」期待する中」など注目のニュースが相次いで報じられています。",
+        "key_players": "主力選手や首脳陣の最新コメント、リーグ全体の編成・次戦に向けた調整状況に高い関心が集まっています。",
+        "outlook": "今後の試合日程や各大会の展開に向け、各メディアの続報と選手のパフォーマンスに注目です。"
+      },
+      "news": [
+        {
+          "title": "新生ドラゴンズの幕開け 中日・工藤公康監督が史上初２度目の新任Ｖへ「工藤が監督になってよかったと思ってもらえるように」１５年連続Ｖ逸…Ｂクラス１３度 (スポーツ報知)",
+          "source": "Yahoo!ニュース",
+          "pub_date": "01/01 08:42",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV2s5aDZ2U01USDlGUUlacTI4VjRGSm50QlAtUkU1R0dHZW5GUUFJSUJxQV83ZVZFbUg5SEd4ejNrdVhPRVB1UXlHeTlvZEhiSjF6YkVrOTE2TnFRYm5MUGl4d3dVcnBNc0dVVXJwQVkxQkdfS0l2NlMxd3diMTFVemZZeFVscnJONHFFWE1B?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "工藤監督が新任Vへ決意！15年ぶり優勝目指す新生中日",
+          "points": [
+            "中日・工藤公康監督が「工藤が監督になってよかったと思ってもらえるように」と意気込みを語りました。",
+            "チームは15年連続で優勝から遠ざかり、その間Bクラスが13度という厳しい状況が続いています。",
+            "史上初となる2度目の新任監督での優勝という大きな目標を掲げ、新生ドラゴンズが幕を開けます。"
+          ],
+          "takeaway": "低迷が続くドラゴンズを工藤監督がどう立て直し、史上初の快挙となる新任Vへ導くのか、その手腕に注目が集まります。",
+          "is_new": true
+        },
+        {
+          "title": "元中日コーチ・中村紀洋さんが「それに耐えられるかドラゴンズの選手が」と指摘したこと",
+          "source": "ドラ要素＠のもとけ",
+          "pub_date": "01/01 07:15",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zTVNZRGJ3eDZhMkRjZFhmZGR0TUV4U3FaWWdxT0ppR2ZQYlF1UHNRblNKM2xvdjVmWGh0NERvbmdDcmtCQk13R2FINVBlRFBKWG1od1ZlSUZZUQ?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "元中日コーチ・中村紀洋さんが竜戦士への懸念を指摘",
+          "points": [
+            "元中日コーチの中村紀洋さんが、ドラゴンズの選手たちに対して厳しい視点から指摘を行いました。",
+            "記事見出しでは「それに耐えられるかドラゴンズの選手が」と、選手の対応力を問う発言が取り上げられています。",
+            "詳細な指摘内容は本編記事での確認が必要ですが、球団を知る元コーチならではの重要な問題提起と言えます。"
+          ],
+          "takeaway": "かつてチームを指導したOBの目から見た現状の課題に対し、選手たちがどのような覚悟と姿勢で向き合うのかが問われます。",
+          "is_new": true
+        },
+        {
+          "title": "侍・井口資仁監督、「世界にどれだけ通用するか」期待する中日の28歳 3月の台湾戦にも「呼びたい」 竜守護神も「ずっと呼びたいと…」：中日スポーツ・東京中日スポーツ",
+          "source": "中日新聞Web",
+          "pub_date": "01/01 05:00",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42ei1FQk9TQXI3UEVFQ0VMbTZUV3ZhNDVSczVwUUttamYxY182SFZVQnlGaFIwbjdSRUh5Wk1acHA3UXZ6WDZoWE15RGJ1RU5KQUVGRQ?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "侍・井口監督が中日の28歳選手と守護神の招集に意欲",
+          "points": [
+            "侍ジャパンの井口資仁監督が、中日の28歳選手に対して「世界にどれだけ通用するか」と高い期待を寄せました。",
+            "井口監督は3月に予定されている台湾戦にも、その28歳選手を「呼びたい」と代表招集への意向を示しています。",
+            "さらにドラゴンズの守護神についても「ずっと呼びたいと…」と言及し、国際舞台での活躍に期待を込めています。"
+          ],
+          "takeaway": "中日の主力として名前が挙がった28歳と守護神が、台湾戦や今後の代表戦で世界を相手にどんなプレーを見せるか必見です。",
+          "is_new": true
+        },
+        {
+          "title": "プロ野球 監督インタビュー 中日ドラゴンズ 工藤公康監督 「変わらなければ」 新たな挑戦 日本代表 井口資仁監督 「最高の組織つくる」 常に新しいものを - www.chukei",
+          "source": "www.chukei-news.co.jp",
+          "pub_date": "01/01 05:00",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kNVdzUHRxN28zQWNzQ0RFdEp1MzR0TzhMakZMTExHN1dBMHFpTm5peXktOGVRMnhLd1AwV1JYbDBtN09FQ0JPZUtLbkNMSHl4bHhiZTVGZC1xSjhRekduNnZRSnJvSGRYSWdEN0ZBTlp5Ukk?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "工藤監督と井口監督がインタビューで変革と挑戦を語る",
+          "points": [
+            "中日ドラゴンズの工藤公康監督がインタビューで「変わらなければ」と語り、新たな挑戦への強い意志を示しました。",
+            "日本代表の井口資仁監督は「最高の組織つくる」と宣言し、常に新しいものを取り入れる姿勢を強調しています。",
+            "NPB球団と日本代表をそれぞれ率いる両指揮官の言葉から、現状にとどまらない改革の意識がうかがえます。"
+          ],
+          "takeaway": "伝統や既存の枠を超えて変化を恐れず挑む2人の指揮官が、それぞれのチームでどのような化学反応を起こすのか楽しみですね。",
+          "is_new": true
+        },
+        {
+          "title": "【広島】辰見鴻之介がセ・リーグ初のオール途中出場で２０盗塁 球界ではロッテ・和田康士朗以来 昨年まで０盗塁 昨オフの現役ドラフトで加入したスピードスター（スポーツ報知）のコメント一覧",
+          "source": "Yahoo!ニュース",
+          "pub_date": "01/01 00:59",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT1B6aEN0VlNWQTgzRTVoVktuTDlnd0YwT1ZUREtKYlFlMkJIY0c2R0h5ZFYwQjhiSHp2RlVVOXJvbHNsVjN3OFBmYjFFclhKVmMyRDhvazhNOU5BMXh3dGRfWVpJV2UxYUhMdkZBSTR0dkpGdHpZd1hwVmZITFNjWlJ0MkR6cnJ4dW1z?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "広島・辰見がセ初の全途中出場20盗塁の快挙を達成",
+          "points": [
+            "広島の辰見鴻之介が、すべて途中出場という条件で20盗塁を記録し、セ・リーグ史上初の快挙を成し遂げました。",
+            "球界全体ではロッテ・和田康士朗以来の珍しい記録であり、代走などの切り札として驚異的な存在感を示しています。",
+            "昨オフの現役ドラフトで加入するまでは0盗塁だっただけに、新天地でスピードスターの才能を一気に開花させました。"
+          ],
+          "takeaway": "一振りに限らず足ひとつで試合の流れを変えられるのが野球の醍醐味。現役ドラフトから生まれた俊足の躍動に心が躍ります。",
+          "is_new": true
+        },
+        {
+          "title": "「これじゃあFAみたいじゃん」自由契約で年俸1億円増報道も…ロッテ移籍の小園海斗にNHK解説者が思わず漏らした本音「打力がすぐ通用するかは別の話」（遠藤修哉）",
+          "source": "Number Web",
+          "pub_date": "12/31 17:18",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QaThCa2pGTTFLMnV2amNfbHFsS1hLRExCekc1YTZCT2NmR3FJQ2o3d1YxUXlCMnpIRXNna3VEclNBbnFoTlp5QUFxTnhXcmJvVEFrSzhWcFlxZXZmNWRF?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "ロッテ移籍の小園海斗にNHK解説者が異例の制度と課題を指摘",
+          "points": [
+            "自由契約でロッテへ移籍した小園海斗について、年俸1億円増とも報じられる動きが大きな話題となっています。",
+            "この移籍形態にNHK解説者が「これじゃあFAみたいじゃん」と率直な本音を漏らし、異例ぶりが浮き彫りになりました。",
+            "さらに同解説者は「打力がすぐ通用するかは別の話」と指摘しており、新天地での実戦適応が焦点となっています。"
+          ],
+          "takeaway": "大きな注目を集めた移籍劇だけに、年俸に見合う活躍をロッテで発揮できるか、特に打撃面での対応力がシーズン最大の見どころです。",
+          "is_new": true
+        }
+      ]
+    },
+    "jets": {
+      "report": {
+        "analyzed_at": "01/01 09:46",
+        "title": "ランドルフ再離脱の千葉と瀬川の台頭、富永記録更新の1週間",
+        "summary": "千葉ジェッツはブランドン・ランドルフが右大腿直筋肉離れ（全治1カ月）で再びインジュアリーリスト入り。リーグ全体でも島根のジョーダン・ヒース契約解除とマカドゥ抹消、神戸ストークスのBプレミアでの苦悩が報じられたほか、北海道は群馬との上位対決に敗れるなど激動の1週間となった。",
+        "key_players": "千葉は川崎戦で自己最多9アシストの瀬川琉久が、後半戦に向け得点面への意欲を示した。富樫勇樹は父が監督の開志国際Vに拍手を送り、渡邊雄太の夫婦のオフも話題に。リーグでは1試合10本の3Pを決め、Bプレミア史上最多記録を更新した富永啓生が主役となった。",
+        "outlook": "得点源を欠く千葉ジェッツは、シュート力が武器の新戦力を加えた琉球戦に挑む。瀬川の得点面での活躍など後半戦の戦いぶりが注目だ。また、郷ひろみのホーム戦ゲスト出演や1月25日のMIXI冠試合（対川崎）といったイベントも控えており、コート内外から目が離せない。"
+      },
+      "news": [
+        {
+          "title": "バスケ渡邊雄太選手の妻・久慈暁子、夫婦で“ステイケーション”を満喫「とてもかわいい～」「綺麗です」",
+          "source": "山陽新聞",
+          "pub_date": "01/01 00:09",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zdENNMlFvblZqVjZQMVhNZlNhZkVEellwZUxEZlBKd0ptV2FObGdXQUozeU1QNUNBLXJwdnJ1NTVsdTREckRRMlEtX0w5aGFjcnljaklCMkVfRGtwS3YxWGM0NG9nWTdHYV9oSjhRbw?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "渡邊雄太選手と久慈暁子さんが夫婦でステイケーション満喫",
+          "points": [
+            "渡邊雄太選手の妻・久慈暁子さんが、夫婦で“ステイケーション”を満喫した様子が山陽新聞で報じられた。",
+            "公開された夫婦のひとときに対し、「とてもかわいい～」「綺麗です」といった好評の声が寄せられている。",
+            "激しい試合が続く競技生活のなかで、オフの時間を楽しむ夫婦のほほえましい話題として注目を集めている。"
+          ],
+          "takeaway": "コート上では熱いプレーを見せる渡邊雄太選手ですが、家族とのリラックスした一面にもファンから温かい視線が注がれています。",
+          "is_new": true
+        },
+        {
+          "title": "Resona Group B.LEAGUE 2026-27 SEASON",
+          "source": "千葉ジェッツ",
+          "pub_date": "01/01 00:05",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaVXhJX0lJVnI1NnFvT2tmbVg0VXVpWEU5MTlfZHFmOXJVb1lxVU80M3VKVW9nWmJLamZUM0dscUVhU2V2Tng1SFBqZ0RhUm8?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "千葉ジェッツが2026-27シーズン関連情報を発信",
+          "points": [
+            "千葉ジェッツの公式発信として「Resona Group B.LEAGUE 2026-27 SEASON」が公開された。",
+            "提供された見出しと配信元以外の詳細テキストはなく、具体的な発表内容は元記事での確認が必要となる。",
+            "2026-27シーズンに向けたリーグおよび千葉ジェッツの動向を示す情報として掲載されている。"
+          ],
+          "takeaway": "タイトルのみのシンプルな発信のため、具体的な詳細や今後のスケジュール案内については千葉ジェッツの公式情報を確認しましょう。",
+          "is_new": true
+        },
+        {
+          "title": "【バスケ】川崎戦で自己最多9アシストの千葉ジェッツ瀬川琉久 「自分もスコアに絡んでいきたい」後半戦に向け意気込み語る",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/30 16:11",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BTEhMNUdFbXhuZ09FWTItdnNjVE1JY29IN293SHF6Zm5hcXpCMS1hQnlfQTNkSzU2NnZoQ1BEWW1yYWJQTWk2R2JlbnVBRE1YZzl1ak00NzdwbzhtcDJBNzlWdU1yNDhVZ1pjMkVaU0owT1lfZXMtblcwZ0tGeEU?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "千葉J瀬川琉久が自己最多9アシスト、後半戦へ意気込み",
+          "points": [
+            "千葉ジェッツの瀬川琉久選手が、川崎戦で自己最多となる9アシストを記録したと報じられた。",
+            "瀬川選手は「自分もスコアに絡んでいきたい」と述べ、後半戦に向けた意気込みを語っている。",
+            "味方を生かすパスワークに加え、自ら得点を狙う姿勢も示しており、プレーの幅を広げる意欲がうかがえる。"
+          ],
+          "takeaway": "自己最多9アシストの好調ぶりを見せた瀬川琉久選手が、後半戦でアシストと得点の両面でどう活躍するか期待が高まります。",
+          "is_new": false
+        },
+        {
+          "title": "【高校バスケ】開志国際２度目Ｖ「最高の景色」富樫勇樹の父が監督、試合平均102点超の破壊力",
+          "source": "日刊スポーツ",
+          "pub_date": "12/29 16:35",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmZiT2ZfTnh6WkpabERacmZTMnF1SEFCT3R5VGVESEwwQ3BTTUhtQ0pBY0VEMGNYY05scEdvTWd5bHpJSjFlZ3BlQkJ1OVpGTzZycGpCcHBRVzZvWjdaTnpfTjFTeEx4QzhKd3B2UHFsd3BzQ0xyOTg4bmFidEJzbWxQUWNKc0RJSkQ1OGtn?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "富樫勇樹の父率いる開志国際が高校バスケ2度目の優勝",
+          "points": [
+            "富樫勇樹選手の父が監督を務める開志国際が、高校バスケで2度目の優勝を果たし「最高の景色」と喜んだ。",
+            "同校は試合平均102点を超える圧倒的な攻撃力・破壊力を発揮して頂点に立ったことが伝えられている。",
+            "千葉ジェッツを牽引する富樫選手の父による指導力と、ハイスコアな攻撃スタイルが際立つ結果となった。"
+          ],
+          "takeaway": "千葉ジェッツファンにも馴染み深い富樫勇樹選手の父が指揮し、試合平均102点超の破壊力で頂点に立った開志国際の戦いぶりに注目です。",
+          "is_new": false
+        },
+        {
+          "title": "B2優勝の歓喜と、Bプレミアで勝てない苦悩と 神戸ストークスの2026年 反撃へのカギは“入り”",
+          "source": "ラジトピ ラジオ関西トピックス",
+          "pub_date": "12/31 22:47",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CVGVTVGJCMUlyMmgySnZHVnNqMFVwZHdZWGMxSEJVakl3YkFXNzRraGpidUpCQS04eWVIbWhFVDFrZmkwZWRlT0ZDS29lTldsTkp5eFUyeEhBUGRTajZOVHJaTXZrcEU?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "神戸ストークス、Bプレミアで反撃のカギは試合の“入り”",
+          "points": [
+            "B2優勝の歓喜から一転し、Bプレミアで勝てない苦悩を抱える神戸ストークスの2026年が報じられた。",
+            "ラジオ関西トピックスの記事では、苦戦からの反撃に向けたカギとして試合の“入り”が挙げられている。",
+            "舞台が上がって厳しい戦いが続く中、序盤の主導権をどう握るかが今後の浮上を左右するテーマとなっている。"
+          ],
+          "takeaway": "B2優勝の勢いとBプレミアの壁という対比の中で、神戸ストークスが課題の試合の“入り”をどう改善して反撃するか見ものです。",
+          "is_new": true
+        },
+        {
+          "title": "島根がジョーダン・ヒースとの契約解除…同日にマカドゥのインジュアリーリスト抹消を報告",
+          "source": "www.bleague.jp",
+          "pub_date": "12/31 17:13",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RQnlkTW9iTGQ2TG5GTmVQZlVLTE9BMGduTC1odXRHc2Q2cFNsTkI4VW9SdFA4dy1DZF9FSVh0QjhJZWoyWk9nTmRZMVFTUmlsZW9fYXBYcUlkV2JWS2FBRnp5TQ?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "島根がヒース契約解除とマカドゥIL抹消を同日発表",
+          "points": [
+            "Bリーグ公式サイトにて、島根がジョーダン・ヒース選手との契約解除を発表したことが報じられた。",
+            "契約解除の発表と同じ日に、マカドゥ選手のインジュアリーリスト抹消もあわせて報告されている。",
+            "チームのロスター編成において入れ替わりが発生した形であり、今後の戦力構成を左右する動きとなっている。"
+          ],
+          "takeaway": "ヒース選手との契約解除とマカドゥ選手のインジュアリーリスト抹消が同日に発表され、島根の新たなロスター運用に注目が集まります。",
+          "is_new": true
+        }
+      ]
+    },
+    "motorsport": {
+      "report": {
+        "analyzed_at": "01/01 09:46",
+        "title": "2026年総括：F1新王者アントネッリとWRC初代ラリー1終幕",
+        "summary": "新規則1年目のF1は20歳のアントネッリが史上最年少王者に輝き、小松礼雄もVF-26で目標超えを報告した一方、アストンマーティン・ホンダの不振に高い関心が集まった。WRCは5年間・66戦に及ぶ初代ラリー1時代が終幕し、MotoGPも忘れられない2026年の閉幕を振り返るなど節目の1週間となった。",
+        "key_players": "F1は海外ライター1位のアントネッリと、完璧主義に陥ったラッセルの明暗が焦点に。予選21勝2敗で選手権18位のアロンソはチーム代表選出トップ10入りし、新参キャデラックではペレスが決勝優位を示した。角田裕毅の去就や、WRC初勝利を挙げた勝田貴元の注目度も高い。",
+        "outlook": "F1は新規則2年目に向け、新世代PUの進化やアストンマーティン・ホンダの巻き返し、熱視線が集まる角田裕毅の去就が最大の焦点となる。WRCは初代ラリー1終幕の次章やセリカ復活、そしてWRC等で存在感を放ったスバル『インプレッサ』日本仕様車の生産終了という節目にも注目したい。"
+      },
+      "news": [
+        {
+          "title": "アストンマーティン・ホンダの不振に高い関心。角田裕毅の去就にも熱視線／2026年F1記事ランキング",
+          "source": "autosport web",
+          "pub_date": "01/01 09:43",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5aQmw5MVFsZTd1SFdKYWlLUVE3VmZkSmttS2pBbmM3cm5WTGo3YXNWVnlabGhRaEYtY0d6cXlKMmdBVVUzM0dN?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "2026年F1記事ランキング、ホンダ不振と角田に注目",
+          "points": [
+            "2026年のF1記事ランキングで、アストンマーティン・ホンダの不振に関するニュースが高い関心を集めた。",
+            "日本人ドライバーである角田裕毅の今後の去就についても、多くのファンから熱い視線が注がれた。",
+            "ランキングは、F1ファンがシーズンを通してどのチームや選手の動向を特に追っていたかを反映している。"
+          ],
+          "takeaway": "ホンダ提携チームの苦戦や角田裕毅の去就など、日本にゆかりのある話題が引き続きF1界で高い注目を集めている。",
+          "is_new": true
+        },
+        {
+          "title": "終幕した“初代ラリー1”時代の記録と記憶。5年間／66戦の最多優勝＆ステージウイン、名勝負を振り返る",
+          "source": "autosport web",
+          "pub_date": "01/01 00:36",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43WndlRUtDeV92dkFzN0FlaVd5djNwelJwWl9IaGVFSzNYSWdNUVJWY2dfTzR6ZV93SmNQbS1qZHd3b0tmUWdoUEtpOWRCRlhBbTJ5NlNHWTBRYXJ5VjRNV2JvajBBazlmeGk2MFlmaVA5LUtK?oc=5",
+          "sub_tag": "🚗 WRC・ラリー",
+          "sub_type": "normal",
+          "headline": "5年間・66戦の初代ラリー1時代が終幕、記録を回顧",
+          "points": [
+            "5年間にわたり全66戦が開催されたWRCの“初代ラリー1”規定時代が、ついに終幕を迎えた。",
+            "この期間の最多優勝やステージウインの記録、ファンを沸かせた名勝負を振り返る特集記事である。",
+            "ラリーは区間ごとのタイムを競う競技で、各区間の最速記録であるステージウインが大きな指標となる。"
+          ],
+          "takeaway": "5年間・66戦の熱戦が刻んだ記録と記憶を振り返りながら、次なる時代へ向かうWRCの魅力を改めて味わえる内容だ。",
+          "is_new": true
+        },
+        {
+          "title": "スバル『インプレッサ』日本仕様車の生産終了へ。34年の歴史に幕、WRCやGTなどモータースポーツで存在感",
+          "source": "autosport web",
+          "pub_date": "01/01 00:00",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLWGJ5a2h1TVNNNkd1ay02OGo3anN0cm05OEROeGl1WlYtS0ExWGRrVDVWcUJRcTB6TjlfRUlONXVzak53cjZDOGJCNA?oc=5",
+          "sub_tag": "🚗 WRC・ラリー",
+          "sub_type": "normal",
+          "headline": "スバル・インプレッサ日本仕様車が生産終了、34年に幕",
+          "points": [
+            "スバル『インプレッサ』の日本仕様車が生産終了へと向かい、34年間に及ぶ歴史に幕を下ろす。",
+            "WRCをはじめGTなど、国内外のさまざまなモータースポーツの舞台で強い存在感を示してきた車種だ。",
+            "量販車と結びつきが深いラリー界やレース界において、長年第一線を支えたモデルが持つ意義は大きい。"
+          ],
+          "takeaway": "34年の歩みとともにモータースポーツを彩ってきた名車の幕引きは、多くのファンにとって時代の一区切りとなる出来事だ。",
+          "is_new": true
+        },
+        {
+          "title": "マッサ母国での戴冠ならず涙。ハミルトンが1点差で制す【僅差で決着したF1王座争い】",
+          "source": "autosport web",
+          "pub_date": "12/31 12:00",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Gb1hJMjl3S3NqM0U2MU0xRmZEUzBlMzlrcE55eWhjN3ZTR3NPaFBqMWlpaEFITEpuSjFNdUpMV0tNa2pENzlF?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "ハミルトンが1点差で王座獲得、マッサは母国で涙",
+          "points": [
+            "僅差で決着したF1王座争いとして、ハミルトンがわずか1点差でタイトルを制した戦いが取り上げられている。",
+            "王座を争ったマッサは母国での戴冠を果たすことができず、悔し涙をのむという劇的な結末となった。",
+            "F1は年間の獲得ポイント合計で王者が決まるため、わずか1点の差が歴史やキャリアを大きく左右する。"
+          ],
+          "takeaway": "1点差で明暗が分かれた決着の記憶は、一戦一戦のポイントを奪い合うF1王座争いの過酷さとドラマ性を伝えている。",
+          "is_new": true
+        },
+        {
+          "title": "【海外ライターが選ぶF1ベストドライバー：1位アントネッリ】予想を覆し、独走で王座獲得。金字塔を打ち立てた20歳",
+          "source": "autosport web",
+          "pub_date": "12/31 07:10",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5TM3BZSW5zSDdnbU9pc1ZBSFdvQVJybXpfb0dodGR5UnAxZ2lwMk1ZcjRSQjZZZS1BZmtBMXdBbkRhVG5aWFdV?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "海外記者選出F1ベスト1位に20歳王者アントネッリ",
+          "points": [
+            "海外ライターが選出するF1ベストドライバー企画で、20歳のアントネッリが堂々の1位に輝いた。",
+            "周囲の予想を覆して独走でF1王座を獲得し、若くして金字塔を打ち立てた点が大きな話題となっている。",
+            "海外の専門ライターからトップ評価を得たことで、その傑出した実績が改めて浮き彫りになった。"
+          ],
+          "takeaway": "20歳で予想を覆す独走王座をつかみ取った若手の飛躍は、今後のF1を見届ける上でも見逃せない大きなトピックである。",
+          "is_new": true
+        },
+        {
+          "title": "「新世代PUは恐れていたほど悪くない」素性のいいVF-26で目標を上回った新規則1年目【F1チームの戦い方：小松礼雄コラム】",
+          "source": "autosport web",
+          "pub_date": "12/31 07:00",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9VYzdHY1hVRFZYSDhyVmlrZ1ZkaHlNNzlqUjVBSEVkWENLajN1VWE1YmYxOGYwLXF0OVo1Q2I0R3dCZ3JaX3Jv?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "小松礼雄コラム、新規則1年目は素性のいい車で目標超え",
+          "points": [
+            "小松礼雄氏の連載コラムで、F1新規則1年目を振り返り、チームの目標を上回る成果を得たと報告している。",
+            "マシン「VF-26」の素性の良さに加え、新世代PUについても「恐れていたほど悪くない」と評価した。",
+            "F1では規則変更の初年度に勢力図が動きやすいため、新車やパワーユニットへの適応力が結果を左右する。"
+          ],
+          "takeaway": "新規則1年目を戦った当事者ならではの率直な振り返りから、マシンの完成度や新世代PUの手応えがリアルに伝わる。",
+          "is_new": true
+        }
+      ]
+    },
+    "world": {
+      "report": {
+        "analyzed_at": "01/01 09:47",
+        "title": "年末年始の世界競技総括：欧州球技、北米、格闘技、カバディまで沸騰",
+        "summary": "年末年始にかけて世界中で熱戦が相次ぎました。北米ではNHLでWildが延長4-3と接戦を制し、NFLでも劇的な逆転劇が発生。バレーSVG男子では年内最終の4試合全てをホーム勢が制し、信州松本トライデンツは2連勝。インドのカバディではSAIが43-34で頂点に立つなど、地域競技も盛況です。",
+        "key_players": "欧州サッカーではレアル・マドリードがベリンガムと2032年までの契約延長へ。NFLでは12年目のアブダラーが大逆転TDを決め、NHLではLorenzが初ゴールを記録。自転車界でVolleringが16勝を挙げ、ダーツのハンフリーズやスミスらも8強入りを懸け注目を集めています。",
+        "outlook": "新年に向け注目が目白押しです。井上尚弥は来年の5階級制覇へ挑みますが、海外記者は技術面など「フェザー級の壁」を指摘。河村勇輝はNBAにつなげるべく7日の下部Gリーグ開幕戦に臨みます。予選落ちなしだった松山英樹の来季複数回勝利への挑戦にも期待が高まります。"
+      },
+      "news": [
+        {
+          "title": "SAIがハリヤナを43対34で圧倒し全国サブジュニアカバディ制覇",
+          "source": "Pioneer Edge",
+          "pub_date": "12/31 23:44",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT0lNSlMxVkk0TElUc18tSEthTU5KSFNKSnpMcndaa1BOby1SX1FZOVp0RFZDNmpsa3VrRzNyaHlKZEFMeGIxdFIzMGJ6a0FiaFBzemZQRDVCRzhubkhGX1JfMUVGSVJkbk9OT3dzbGN2UXhUY3lJQkh4aGFCYjRELUdkMGx5a0x4eUZvRkhtajVNOU5kN3daMg?oc=5",
+          "sub_tag": "🌏 地域熱狂：カバディ(インド国技)",
+          "sub_type": "unique",
+          "headline": "SAIが43-34でハリヤナを下し全国王者に",
+          "points": [
+            "全国サブジュニアカバディ大会でSAIがハリヤナに43対34で勝利し、強さを見せて見事優勝タイトルを獲得しました。",
+            "カバディ強豪州ハリヤナを9点差で退けたことで、SAIの育成年代における層の厚さと実力の高さが示される結果となりました。",
+            "カバディはインドのプロリーグで数億人が熱狂する国技級の人気競技で、息を止めずに敵陣へ挑む『鬼ごっこ×格闘技』の頭脳戦です。"
+          ],
+          "takeaway": "次世代を担う若手によるハイレベルな攻防が魅力で、一瞬の捕獲劇と息を呑む駆け引きから目が離せない熱狂の競技です。",
+          "is_new": true
+        },
+        {
+          "title": "大晦日午後3時半…井上尚弥が“最新姿”公開「キャリアの最終章 ぶち上げます」 来年5階級制覇に挑戦",
+          "source": "au Webポータル",
+          "pub_date": "12/31 15:58",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44VGZ2SlFmM19PZTZMenNWQ1J5aVRfYW01MjlaTnYzZ2VTSFdsbllHckVKNVU1LXhlSmJVWFJGdjFkNFRFRG9EQk1wTVBFbVhFLVA0TldUMHdrdWx3YWh3NTZIZ1pfSUNvdVRHTUd3?oc=5",
+          "sub_tag": "🥊🥋 UFC・世界格闘技",
+          "sub_type": "frontier",
+          "headline": "井上尚弥が大晦日に最新姿公開、5階級制覇へ決意",
+          "points": [
+            "井上尚弥が大晦日の午後3時半に最新姿を公開し、「キャリアの最終章 ぶち上げます」と力強いメッセージをファンに発信しました。",
+            "来年はいよいよ歴史的な5階級制覇への挑戦を控えており、自身のキャリアの集大成に向けた覚悟を強くにじませる投稿となっています。",
+            "ボクシングでの5階級制覇は世界でも限られたレジェンドのみが成し遂げる偉業で、日本のモンスターの次なる戦いに大きな期待が集まります。"
+          ],
+          "takeaway": "最終章と位置づける来年の5階級制覇ロードはボクシング界最大の注目テーマであり、一挙手一投足から目が離せません。",
+          "is_new": true
+        },
+        {
+          "title": "Joris Knapenが語る2026年：Volleringは16勝、Van der Poelの登りは「印象的」",
+          "source": "懂球帝",
+          "pub_date": "01/01 07:32",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55RVBELXBYM2lzcTZMNzdHUXd0bWlCYUhJRkM4S28tY0dmenhFYzdmUUEzZzlVSEtZckpxLUJnVHFycUNlRWZtcEZ3Xzktdlk?oc=5",
+          "sub_tag": "⛸️🚴 氷雪・自転車・卓球",
+          "sub_type": "frontier",
+          "headline": "Knapenが2026年を展望、主要選手を高評価",
+          "points": [
+            "Joris Knapenが2026年について言及し、Volleringは16勝、Van der Poelの登りは「印象的」と高く評価しました。",
+            "ロードレース界で圧倒的な実績を持つVolleringとVan der Poelが、2026年を語る上での重要人物として取り上げられています。",
+            "自転車競技は平坦のスピード勝負だけでなく、急勾配の登りを駆け上がる強靭なスタミナや選手同士の駆け引きが勝敗を分ける過酷なスポーツです。"
+          ],
+          "takeaway": "勝ち星を重ねる絶対的エースの強さと、難所の登り坂で見せる印象的な走りに注目すると自転車レースの奥深さが際立ちます。",
+          "is_new": true
+        },
+        {
+          "title": "エイミール・アブダラー(ジャガーズ)12年目のベテランが大逆転タッチダウン|NFL2026",
+          "source": "ABEMA",
+          "pub_date": "01/01 01:11",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96SmcwNnVoWUtCanZGbTdLZWNFeEtCczR6YUNNYU40SldnSy1zam1YeTE0STNrWDVielJkWUhzUlM5RXA4SHh6YXZrS2g3WGFOYlJMOHJiS2Q?oc=5",
+          "sub_tag": "🏈 NFL・米アメフト",
+          "sub_type": "frontier",
+          "headline": "ジャガーズのベテラン、アブダラーが逆転TD",
+          "points": [
+            "ジャガーズに所属する12年目のベテラン、エイミール・アブダラーが試合を大きく動かす大逆転タッチダウンを決めました。",
+            "長年NFLで戦い続けてきた経験豊富なベテランが勝負どころで結果を出し、2026年のシーズンで強い存在感を示しました。",
+            "NFLは全米で最大の熱狂を生むプロリーグで、1回の攻撃や守備の作戦が勝敗を劇的に左右する『陣取り×頭脳格闘技』です。"
+          ],
+          "takeaway": "キャリア12年目の熟練が土壇場で輝くドラマはNFLの醍醐味であり、大逆転を生む緻密な戦術と勝負強さは必見です。",
+          "is_new": true
+        },
+        {
+          "title": "「ジュードがリーダー」レアル・マドリード、ベリンガムと2032年まで契約延長へ 23歳にして給与はチームトップクラスに",
+          "source": "theWORLD（ザ・ワールド）",
+          "pub_date": "12/31 19:00",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBU3cwVXpZTW53UnVCWDAybTF6V2d3a1JvenVYMU9iTWpxMUtrSUJVZjdUVVhORjY4RjBCT25jeFdfMHh6UXlNai1Td3NhTVJsbHlhaWR3SkJTcy1kUTRkM1N2djQ2MGpaWkpvWmdn?oc=5",
+          "sub_tag": "⚽ 欧州サッカー",
+          "sub_type": "normal",
+          "headline": "レアルがベリンガムと2032年まで契約延長へ",
+          "points": [
+            "レアル・マドリードが「ジュードがリーダー」と高く評価し、ベリンガムとの契約を2032年まで延長する見通しとなりました。",
+            "まだ23歳という若さでありながら、給与面でもチームトップクラスへと引き上げられる破格の待遇が準備されています。",
+            "欧州名門クラブが長期契約と最高峰の年俸を用意する背景には、今後のクラブの顔として長期的にチームを牽引する期待があります。"
+          ],
+          "takeaway": "23歳で名門レアルのリーダーと目される存在感は圧倒的で、2032年までの長期的な活躍とさらなる飛躍から目が離せません。",
+          "is_new": true
+        },
+        {
+          "title": "河村勇輝「NBAにつなげる」 7日に下部Gリーグ開幕戦",
+          "source": "北海道新聞デジタル",
+          "pub_date": "01/01 04:02",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcF9kcmljVEJHb0NTMHdDMjlyVnlWV3JSanFkeEcxd0VyaUpfM3N0YW0yUUJQbVdDdUxVT2FFSzd3emhBT19KdFA3LXRMTHNubk1VZWJObTkxRzdTeXlNOWoyU2phc2hoNWJCaUVOdDAteXVfZ2UwZEhKUlhZdUR3cTY3aEFjSjRB?oc=5",
+          "sub_tag": "🏀 NBA・米バスケ",
+          "sub_type": "normal",
+          "headline": "河村勇輝、7日の下部Gリーグ開幕戦へ決意",
+          "points": [
+            "河村勇輝が7日に控える下部Gリーグの開幕戦に向けて、「NBAにつなげる」と最高峰の舞台を見据えた決意を語りました。",
+            "GリーグはNBA各球団の下部に位置づけられる登竜門であり、そこでの活躍がトップリーグ昇格や出場機会獲得への重要な鍵となります。",
+            "世界最高峰のNBAを目指す選手たちが集う熾烈な競争環境の中、日本人ガードが自らの強みをいかに発揮するかが注目されます。"
+          ],
+          "takeaway": "7日の開幕戦から始まる実戦アピールはNBA昇格への大きな一歩となり、世界を相手に戦う河村勇輝の挑戦に期待が高まります。",
+          "is_new": true
+        }
+      ]
+    }
+  }
+}
