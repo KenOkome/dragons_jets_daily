@@ -1,0 +1,434 @@
+{
+  "date": "2027-01-02",
+  "updated_at": "01月02日 09:53",
+  "categories": {
+    "dragons": {
+      "report": {
+        "analyzed_at": "01/02 09:46",
+        "title": "工藤新監督が始動、中日の組織改革と変革に迫る",
+        "summary": "新生・中日ドラゴンズは工藤公康新監督のもとで始動し、主将白紙化や組織改革など新たな変化が見られている。また、侍ジャパンの井口監督が中日選手への期待を語るなど、球団内外で大きな注目を集める1週間となった。",
+        "key_players": "プロ9年目の決意を語る根尾昂や、侍ジャパン入りが期待される竜の守護神ら中日勢が注目を集める。また、ソフトバンク城島CBOの補強戦略など他球団の動向も話題となった。",
+        "outlook": "工藤新監督の下でベテランから若手までどう意識やチームが変化していくか、ルーキーや若手左腕の動向を含め、春季キャンプに向けたチーム作りのプロセスがファン最大の見どころとなる。"
+      },
+      "news": [
+        {
+          "title": "ファイターズは近未来のドラゴンズ?大谷翔平「二刀流」を生んだフロント主導の組織改革【前編】（CBCテレビ）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "01/02 07:48",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40eS1NM1k4TmlTeHVIY3NTdHpmMERneVVyVDJvd0xpNWYwbWRLMXBXczBOZURlMG5hZFNWOTB3dVlZa0M2TURMVjM5a2VfZDNyQy02eFNSSEVTTENFb0lyUmZua29nem5vSkxvVGVTWFJqRlBVWGtMLVI4QUpzWjg?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "日ハムの組織改革から探る中日の未来",
+          "points": [
+            "ファイターズが「近未来のドラゴンズ」になり得るかという視点で、両球団を比較・考察した特集の前編です。",
+            "大谷翔平選手の「二刀流」を生み出した背景にある、日本ハムのフロント主導による組織改革に注目しています。",
+            "連載の前編として取り上げられており、中日の今後の組織づくりや球団改革を読み解くヒントが示されています。"
+          ],
+          "takeaway": "現場だけでなくフロント主導の組織改革がチームをどう変えるのか、中日の未来像と重ね合わせて読むと非常に興味深い内容です。",
+          "is_new": true
+        },
+        {
+          "title": "ドラフト抽選に見えた球団の覚悟 背広を着た荒木雅博氏が本気で挑む 中日の｢背骨｣作り【中編】",
+          "source": "TBS NEWS DIG",
+          "pub_date": "01/02 07:45",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SZ1FqampaRS1iTUxhMkNDVDZLU1FqdVJ1UDI3ZEJqSlVVRzNQN19URTEyc1N4MHc2d3VfcEpnRFh0Qmw1U09zdUxpT3FwS1dKQWpyTTh6WQ?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "背広組の荒木雅博氏が挑む中日の土台作り",
+          "points": [
+            "ドラフト会議での抽選の場面に見えた中日ドラゴンズの覚悟を掘り下げた、連載特集の中編記事です。",
+            "背広を着たフロント側の立場として、荒木雅博氏が本気で中日の「背骨」作りに取り組む姿に迫っています。",
+            "単なる補強にとどまらず、球団の長期的な強化や編成の軸を固めるための取り組みとして注目される内容です。"
+          ],
+          "takeaway": "背広を着た荒木雅博氏がどのような覚悟で中日の「背骨」を作ろうとしているのか、ドラフト抽選から見えた球団の姿勢に注目です。",
+          "is_new": true
+        },
+        {
+          "title": "侍ジャパン・井口資仁監督が「間違いなく2人は（プレミア12のメンバーに）入ってくる」と語る中日ドラゴンズ選手2人",
+          "source": "ドラ要素＠のもとけ",
+          "pub_date": "01/02 00:15",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wMzhOOVh3dEI4SGY0bzg5RF9QMm5oQ0d5ZjBGNlZEdjhFVUxoTnN6aXV1TjRDZXluaXM1bFRpb1lwaUZpaGZrVThZY0JkM00wcXVrQ1MxSVF1dw?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "井口監督が中日2選手の代表入りを明言",
+          "points": [
+            "侍ジャパンの井口資仁監督が、プレミア12のメンバーに中日から間違いなく2人は入ってくると語りました。",
+            "国際大会の代表選考という重要な局面で、中日ドラゴンズの選手2人が高い評価を受けていることがうかがえます。",
+            "具体的にどの2選手が選出ラインにいるのか、今後のシーズンを通じたアピールやメンバー発表が待たれます。"
+          ],
+          "takeaway": "国際大会でも通用すると指揮官が見込む中日勢の実力が証明されており、本戦に向けた2選手の活躍と選出の行方が大きな見どころです。",
+          "is_new": true
+        },
+        {
+          "title": "工藤監督就任で中日に起きた“変化” ベテランが証言した相違点「増えている」 - Full",
+          "source": "Full-Count",
+          "pub_date": "01/01 17:01",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DVjdpS21QeV84eXhQYkJpNlZWT3RNcjNYZlBicEdkMVZBM2k2MDFUMXR0S1I2UVVnN3ZFc3JXOEtLWF9vQU52cUVVbkZsSzZhRXRMTkZhNDE?oc=5",
+          "sub_tag": "🐉 中日ドラゴンズ",
+          "sub_type": "team",
+          "headline": "工藤監督就任で中日に起きた変化を証言",
+          "points": [
+            "工藤監督の就任に伴って中日ドラゴンズに起きた“変化”について、ベテラン選手が相違点を証言しています。",
+            "これまでとの違いとして「増えている」と語られる点があるなど、チーム内に新たな動きが生じている模様です。",
+            "新体制のもとで何が変化し増えているのか、その具体的な中身がチームの強化や戦い方にどうつながるか注目です。"
+          ],
+          "takeaway": "指揮官の交代によってチームにどのような変化が生まれているのか、ベテランの実感を交えた証言から新体制の色が見えてくる点が注目です。",
+          "is_new": true
+        },
+        {
+          "title": "プロ野球史上初の「V10」を実現させるために ソフトバンク城島健司CBOが考える本当の意味の〝補強〟とは 「小学生や中学生の可能性が」",
+          "source": "au Webポータル",
+          "pub_date": "01/02 07:34",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1ZlRJd2hpSUhrV0ZCbmVrOUZWb1RBcVVhVmRDX1VTbHZaSXBrM3lzcW5ZTTFwaUVTQWxKX3gzSTF0d3VpNU9LNXAxLTVoYjFFek5halJiaXMyTlJUOFp2OTVvZDRnZXVNZ0NEMHp3?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "城島CBOが語るV10への真の補強論",
+          "points": [
+            "プロ野球史上初の「V10」実現に向け、ソフトバンクの城島健司CBOが本当の意味での補強について語りました。",
+            "目先の戦力獲得だけでなく、「小学生や中学生の可能性が」という発言からも長期的な視点がうかがえます。",
+            "常勝軍団をさらに上のステージへ導くため、フロントトップがどのような育成・補強ビジョンを描いているかが焦点です。"
+          ],
+          "takeaway": "史上初のV10という前人未到の目標を見据え、小中学生の可能性まで視野に入れた城島CBOの独創的な補強論に要注目です。",
+          "is_new": true
+        },
+        {
+          "title": "【プロ野球】セ・リーグもDH制導入へ…52年前のパ・リーグは本塁打23本増も完投数は105増の意外な結果（まるスポ）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "01/01 16:30",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kaml5cGRVX2ZGR0JybXotYWV0VlBFNGpkV2xfN2hQaS1KSnRxVXMyclJFMEVpSGlWUWs4VV9tVXdQLVRDNkxvUFBtQmZCdzRmMk11U0Ezcm1qbnc3aGdHa1BXMnlNNS1uU3ZoTlh0Q1hGdldMOTRVWHp1ZnE5UVk?oc=5",
+          "sub_tag": "⚾ NPB全体トレンド",
+          "sub_type": "league",
+          "headline": "DH制導入へ、52年前の意外なデータ",
+          "points": [
+            "セ・リーグでもDH制の導入へ向けた動きがあるなか、52年前のパ・リーグでの導入後のデータが紹介されています。",
+            "当時のパ・リーグでは本塁打が23本増えた一方、投手の完投数は減るどころか105も増える意外な結果でした。",
+            "打撃力の向上だけでなく投手起用にも影響を与えるルール変更だけに、セ・リーグ導入後の数値変化が関心事です。"
+          ],
+          "takeaway": "DH制は打高投低になりがちという印象を覆す完投数105増の歴史データは新鮮で、セ・リーグ導入後にどんな変化が起きるか楽しみです。",
+          "is_new": true
+        }
+      ]
+    },
+    "jets": {
+      "report": {
+        "analyzed_at": "01/02 09:48",
+        "title": "千葉ジェッツ、主力離脱と若手の台頭。後半戦へ向けた総括",
+        "summary": "直近1週間、千葉ジェッツはブランドン・ランドルフがインジュアリーリスト入りとなる厳しい状況に直面。一方で瀬川琉久が自己最多9アシストを記録するなど若手が台頭。Bリーグ全体ではB革新やBプレミアに向けた熱狂が加速している。",
+        "key_players": "千葉の瀬川琉久が川崎戦で自己最多9アシストをマークし、後半戦は自らもスコアに絡む意気込みを語る。また、富樫勇樹の父が監督を務める開志国際が高校バスケで2度目の優勝を果たし、富樫親子の話題も注目を集めた。",
+        "outlook": "得点源を欠く中での琉球戦など厳しい戦いが予想されるが、新戦力や若手の奮起に期待。また、MIXI冠試合や郷ひろみ氏のホーム戦ゲスト出演など、アリーナエンターテインメントとしてのイベント面の見どころも満載である。"
+      },
+      "news": [
+        {
+          "title": "バスケ渡邊雄太選手の妻・久慈暁子、夫婦で“ステイケーション”を満喫「とてもかわいい～」「綺麗です」",
+          "source": "山陽新聞",
+          "pub_date": "01/01 00:09",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zdENNMlFvblZqVjZQMVhNZlNhZkVEellwZUxEZlBKd0ptV2FObGdXQUozeU1QNUNBLXJwdnJ1NTVsdTREckRRMlEtX0w5aGFjcnljaklCMkVfRGtwS3YxWGM0NG9nWTdHYV9oSjhRbw?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "渡邊雄太選手の妻・久慈暁子が夫婦でステイケーションを満喫",
+          "points": [
+            "バスケットボール選手として国内外で活躍する渡邊雄太選手の妻である久慈暁子が、自身のSNSで夫婦のステイケーションの様子を公開した。",
+            "ファンからは「とてもかわいい～」「綺麗です」といった称賛のコメントが寄せられ、仲睦まじい様子が大きな話題となっている。",
+            "トップアスリートのコート外でのリラックスしたプライベートの一面が垣間見える、ファンにとって微笑ましいニュースとなった。"
+          ],
+          "takeaway": "世界を舞台に戦うトッププレイヤーたちの普段はなかなか見られないオフの素顔や、家族仲の良さを知ることでより親近感がわいて応援したくなります。",
+          "is_new": false
+        },
+        {
+          "title": "【バスケ】川崎戦で自己最多9アシストの千葉ジェッツ瀬川琉久 「自分もスコアに絡んでいきたい」後半戦に向け意気込み語る",
+          "source": "Yahoo!ニュース",
+          "pub_date": "12/30 16:11",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BTEhMNUdFbXhuZ09FWTItdnNjVE1JY29IN293SHF6Zm5hcXpCMS1hQnlfQTNkSzU2NnZoQ1BEWW1yYWJQTWk2R2JlbnVBRE1YZzl1ak00NzdwbzhtcDJBNzlWdU1yNDhVZ1pjMkVaU0owT1lfZXMtblcwZ0tGeEU?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "千葉ジェッツの瀬川琉久が川崎戦で自己最多9アシストを記録",
+          "points": [
+            "千葉ジェッツの瀬川琉久が川崎戦に出場し、自身最多となる9アシストをマークしてチームの攻撃を組み立てる見事な活躍を見せた。",
+            "試合後には「自分もスコアに絡んでいきたい」と力強く語り、Bリーグの過酷なシーズン後半戦に向けた高い意気込みを示している。",
+            "若手選手の目覚ましい成長と頼もしいコメントは、チームのさらなる層の厚さと今後の躍進を予感させる大きな希望となっている。"
+          ],
+          "takeaway": "次世代を担う若手プレイヤーが強豪相手に結果を残し、自らも得点に絡む強い意欲を見せる姿は、チームの未来を照らす最高のエキサイトメントです。",
+          "is_new": false
+        },
+        {
+          "title": "【B.PREMIER：琉球ゴールデンキングス対千葉ジェッツ】得点源を欠く千葉がシュート力が武器の新戦力を加えた琉球に挑む",
+          "source": "J SPORTSコラム＆ニュース",
+          "pub_date": "12/30 16:00",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNEx5RGdZZDlMc1BhdVJlQ2FFMk50RlZsdThjSzFGaVExUi1hQ180a0dsb2ExeVZYZVJ6N1FEZDFfZ1pUSTRnaEM2bEdGc1laVGJZTGJTRWJRWE5QazNNUXhlOFlQOVNscEM3S0Fn?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "主軸を欠く千葉ジェッツが新戦力の琉球ゴールデンキングスと激突",
+          "points": [
+            "得点源を負傷などで欠く厳しい状況にある千葉ジェッツが、シュート力が武器の新戦力を補強した強豪・琉球ゴールデンキングスとの一戦に挑む。",
+            "B.PREMIERの舞台において、チームの総合力と戦術的対応力が試される非常に注目度の高いカードとなっている。",
+            "苦しい台所事情の中でチームがどのように結束し、強力なシュート力を持つ琉球のオフェンス陣を抑え込むのかが勝負の分かれ目となる。"
+          ],
+          "takeaway": "主力不在の逆境をチーム一丸となってどう乗り越えるか。戦術の駆け引きや総力戦の泥臭い戦いぶりに、バスケットボールの奥深さとチームの真価が表れます。",
+          "is_new": false
+        },
+        {
+          "title": "郷ひろみ　千葉ジェッツのホーム戦にゲスト出演決定「一緒に最高に盛り上がりたい」",
+          "source": "Infoseek",
+          "pub_date": "12/28 14:25",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZTmhCS1lqOTJzQnRsMnJMSTk5VHBkUmFmWDY1VWRpYm43ZmNpQ1Blckx0cEpScnVkcllTSUEtSjc3WTQzc05fUDdoUTFfLUx0LXRCVm5qOUhBTGlQQUZyRUFROTRGWVZ6QTVKblA3NVV5NGvSAXhBVV95cUxQVjFrbDFrUXo2U2c3MDBHVXUxeTRTc0s1Q0hJcjViekR2ZnRyZElUeWRUXzNDUkVBMl9aajNZMXgyUWQwLWlKSjk0TDJqRmVZRDVBdWVTcDlKQ1BKTGloN2NheS1zeVVsZW5uTV9uTkZXZzBxUHdxZVI?oc=5",
+          "sub_tag": "✈️ 千葉ジェッツ",
+          "sub_type": "team",
+          "headline": "歌手の郷ひろみが千葉ジェッツのホーム戦にゲスト出演決定",
+          "points": [
+            "歌手の郷ひろみが千葉ジェッツのホームゲームにスペシャルゲストとして出演することが正式に決定し、ファンに向けて意気込みを語った。",
+            "「一緒に最高に盛り上がりたい」と本人がコメントしており、アリーナ全体を巻き込んだ盛大なエンターテインメント演出が期待されている。",
+            "Bリーグの試合会場はスポーツ観戦だけでなく、一流アーティストとのコラボレーションなど音楽ライブ並みの熱狂空間を提供している。"
+          ],
+          "takeaway": "スポーツの真剣勝負と豪華エンターテインメントが融合するアリーナは、初めて訪れた人でも圧倒的な非日常感と最高のライブ感を全身で味わえる場所です。",
+          "is_new": false
+        },
+        {
+          "title": "りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2027/01/01 A東京 vs 群馬",
+          "source": "群馬クレインサンダーズ",
+          "pub_date": "01/01 21:49",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVUhPUDJ3dUxnVkljQkxkcnFHSmR5UjFGWFFteG95R3ZvS3VPUVhpbklPRGtXMnFpdVJ0WUYzVzBUcTU3Vi1tUUE4eEtSYVdCM2pSckRJczhEdjRKUWRoNk1yaFlFZWtJbGowY01HTmd6VDZseVlJWkRWT3pfbk1JRi1KMFpGV0dyLUIzbzZxdw?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "B.PREMIER新時代に向けたA東京と群馬のリーグ戦が開催",
+          "points": [
+            "りそなグループが冠協賛するB.LEAGUE PREMIERの2026-27シーズンに向けたリーグ戦として、A東京対群馬のカードが実施された。",
+            "新リーグ「B.革新」の理念のもと、国内トップレベルのクラブ同士がハイレベルな公式戦を通じてしのぎを削っている。",
+            "日本のバスケットボール界が目指す最高峰のステージであり、クラブ経営と競技力が一体となった次世代のプロリーグの姿を体現している。"
+          ],
+          "takeaway": "日本のバスケットボール界が世界基準へと進化を遂げる最前線であり、洗練されたアリーナで繰り広げられる最高峰の技とスピードの応戦は必見です。",
+          "is_new": true
+        },
+        {
+          "title": "「B.革新」初年度の熱狂をさらに加速…Bリーグ島田慎二コミッショナーが新年の挨拶（バスケットボールキング）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "01/01 18:20",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RZk5HWXJweF92WGJCWG9yVWdDWG51Rk9CdDdvM2U0Mk42MDMwQnVLSXhvMUdvS0FkamdEOENGYl9vWlFQYUFXbVR1SDN5NW1hMFhTbENURXdVNTZuaElQQjdOLUVNUjliMjVfdExqa09iak16VVhidzF2VGVMN28?oc=5",
+          "sub_tag": "🏀 Bリーグ全体トレンド",
+          "sub_type": "league",
+          "headline": "Bリーグ島田コミッショナーが新年の挨拶で改革の加速を宣言",
+          "points": [
+            "Bリーグの島田慎二コミッショナーが新年の挨拶を発表し、「B.革新」初年度の熱狂をさらに加速させていく強い決意を表明した。",
+            "日本バスケットボール界の構造改革や新リーグ設立に向けた取り組みが順調に進む中、さらなるファン層の拡大と競技の発展を目指している。",
+            "観客動員数の増加やメディア露出の拡大など、日本国内におけるスポーツビジネスの新しい成功モデルとして大きな注目を集めている。"
+          ],
+          "takeaway": "リーグのトップ自らが先頭に立って未来像を示し、ファンやクラブと共に成長を続ける熱い姿勢こそが、Bリーグ全体の底知れないエネルギーの源泉です。",
+          "is_new": true
+        }
+      ]
+    },
+    "motorsport": {
+      "report": {
+        "analyzed_at": "01/02 09:51",
+        "title": "2026年シーズン回顧と新たな挑戦へ",
+        "summary": "F1では新規則1年目の戦いやアストンマーティン・ホンダへの関心が高まり、WRCでは初代ラリー1時代の幕引きやスバル・インプレッサ生産終了のニュースがファンの感慨を誘うなど、モータースポーツの歴史と進化が交差する1週間となった。",
+        "key_players": "F1ではアントネッリがベストドライバーに選出され、ボッタスやペレスの奮闘も話題に。また角田裕毅の去就や、WRCでの勝田貴元の活躍、豊田章男会長の発言にも熱い視線が注がれた。",
+        "outlook": "新世代PUや新規則への適応が進む中、各チームの体制変更やドライバーの動向、そしてホンダ製パワーユニットを搭載するアストンマーティンをはじめとした各陣営の巻き返しに向けた準備に大きな注目が集まる。"
+      },
+      "news": [
+        {
+          "title": "【2026年F1振り返り】ボッタス、F1復帰の年に11回のリタイア ペレスと予選で接戦、自転車では約420km走破（TopNews）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "01/02 06:30",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSYkp4cEhUbmN3bXJhWURpYUI4bWtCNlpEVFhPZ18yTl8zdmo4eG0tUDFKLXdPeXdmeEN4RVZOeGZTT0xYMFJ3UkVuMXBpU3JxNzRUYlpNZ2s1SFdvQ3VVRXZXRXYwV1F1WktyY0NVNGh5clB1anJ0aWtxZy1maEU?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "ボッタスがF1復帰年の苦闘と自転車挑戦を振り返る",
+          "points": [
+            "ボッタスはF1復帰初年度に11回のリタイアを喫しながらも、予選ではペレスと激しい接戦を繰り広げた。",
+            "モータースポーツの過酷な世界で戦う傍ら、自転車レースでは約420kmを走破するタフさを見せた。",
+            "最高峰の速度と過酷な持久力が求められるF1において、ベテランならではの強い精神力と肉体を示した。"
+          ],
+          "takeaway": "マシンのトラブルや厳しいレースが続く中でも挑戦をやめない、トップアスリートの圧倒的な超人的持久力と不屈の闘志に注目。",
+          "is_new": true
+        },
+        {
+          "title": "アストンマーティン・ホンダの不振に高い関心。角田裕毅の去就にも熱視線／2026年F1記事ランキング",
+          "source": "autosport web",
+          "pub_date": "01/01 16:59",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5aQmw5MVFsZTd1SFdKYWlLUVE3VmZkSmttS2pBbmM3cm5WTGo3YXNWVnlabGhRaEYtY0d6cXlKMmdBVVUzM0dN?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "ホンダタッグの不振と角田の去就にファンが熱視線",
+          "points": [
+            "2026年シーズンの記事ランキングでは、アストンマーティン・ホンダの不振に対する関心が非常に高かった。",
+            "日本人ドライバーである角田裕毅の今後の去就についても、多くのファンやメディアから熱い視線が注がれた。",
+            "新レギュレーション導入の過渡期において、パワーユニット供給とドライバーの動向は常に注目を集める。"
+          ],
+          "takeaway": "最高峰の技術革新が巻き起こる新時代で、日本人ドライバーがどのような運命を辿るのか、目が離せない緊迫感を味わえる。",
+          "is_new": true
+        },
+        {
+          "title": "【写真1】鈴木亜久里（ラルース）が3位",
+          "source": "autosport web",
+          "pub_date": "01/01 13:17",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3OEVsc0FfR2U2QnRNQmd3M3lMeVdnaFF3RllDSzlMT2xjclJKNnJBN0Fac1czczQtRktnNkp1SUlZaFRkamY4VnRGRE8tRHRNcnVBdC1NLXkyek5DMHJxTVZvSmJkQkQwbHk2SllYRVpCVTlWaG1kMHJWQkw?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "鈴木亜久里がラルース時代に3位表彰台を獲得した瞬間",
+          "points": [
+            "日本人ドライバーとしてF1の歴史にその名を刻んだ鈴木亜久里が、ラルース時代に3位表彰台を獲得した。",
+            "世界最高峰の自動車レースにおいて、表彰台に登ることの難しさと偉大さを証明した歴史的なワンシーンである。",
+            "日本motorsportの歴史において、世界と互角に渡り合えることを証明したパイオニアの勇姿が蘇る。"
+          ],
+          "takeaway": "日本人が世界の頂点へと駆け上がり、シャンパンファイトの喜びに浸った歴史的快挙の輝きを改めて実感できる。",
+          "is_new": true
+        },
+        {
+          "title": "F1を開催できる世界のグレード1サーキット。日本は2カ所、最多国はスペインとアメリカ",
+          "source": "autosport web",
+          "pub_date": "01/01 12:55",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBNUHkwdGc4WnEzdmxINFh6bExaZWRHVzRwOUY1QXNYU2NUdFBqR3I5NFhSQUhmRWltOU9JZ05oQURIcUVrbV9n?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "F1開催可能な最高峰グレード1サーキットの勢力図",
+          "points": [
+            "世界中でF1を開催できる国際自動車連盟の最高峰グレード1サーキットは、スペインとアメリカが最多を誇る。",
+            "日本国内には国際基準を満たすグレード1サーキットが2カ所存在し、世界的にも重要な開催地となっている。",
+            "最高時速300km超のマシンを受け止めるため、コースの安全性や設備面で極めて厳格な基準が課されている。"
+          ],
+          "takeaway": "世界各国にある選ばれし最高峰のサーキットの数々を知ることで、それぞれのコースが持つ歴史や難易度の違いが楽しめる。",
+          "is_new": true
+        },
+        {
+          "title": "トップから5.692秒差でチェッカー。F1で日本人ドライバーが最も優勝に近づいた瞬間は？",
+          "source": "autosport web",
+          "pub_date": "01/01 12:30",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OTThVaUZ1QnVNUzBuYzdjWWxBN2lSdVhvV3pISmE5VHpPc0NSUHZkWV83Sk92Wkl1YUdRelFLdXhvZWhsY1VR?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "日本人F1ドライバーが優勝に最も迫った伝説のレース",
+          "points": [
+            "トップからわずか5.692秒差という僅差でチェッカーを受け、優勝に最も近づいた歴史的瞬間が存在する。",
+            "世界の壁が極めて厚いF1の舞台において、日本人が頂点に手が届きかけた貴重な名勝負のデータである。",
+            "コンマ数秒を争う極限のプレッシャーの中で、日本人ファイターが世界の強豪たちと互角に戦った証である。"
+          ],
+          "takeaway": "日の丸を背負ったドライバーが世界一の栄冠へあと一歩まで迫った、歴史的かつ感動的な瞬間を追体験できる。",
+          "is_new": true
+        },
+        {
+          "title": "かつて全盛を誇ったF1のタバコ広告。紙巻きブランドのロゴ掲示は2007年中国GPが最後",
+          "source": "autosport web",
+          "pub_date": "01/01 10:00",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9iVDBvRHlMcnFNMjlZcjBYcGlpOWVJMElhUk1mejhHZG5RZGJrNERYeDg0RVlIN2Utbzltdk41SGNmc1FCOXBF?oc=5",
+          "sub_tag": "🏎️ F1",
+          "sub_type": "normal",
+          "headline": "F1におけるタバコ広告の歴史と最後の掲示レース",
+          "points": [
+            "かつてF1マシンを彩り全盛期を築いたタバコブランドのロゴ掲示は、2007年の中国GPが最後となった。",
+            "巨大なスポンサーシップがモータースポーツの発展を支えた一方で、時代の変化とともに広告規制が進んだ。",
+            "マシンのデザインやチームの財政基盤に大きな影響を与えた、F1のスポンサービジネスの歴史的転換点である。"
+          ],
+          "takeaway": "時代の移り変わりとともに変化してきたF1のビジュアルやビジネスの裏側を知ることで、モータースポーツの深みがより増していく。",
+          "is_new": true
+        }
+      ]
+    },
+    "world": {
+      "report": {
+        "analyzed_at": "01/02 09:53",
+        "title": "新年を迎えた世界のメジャースポーツ動向と多彩な競技のハイライト",
+        "summary": "直近1週間は欧州サッカーでレアル・マドリードが15連勝を目指し、MLBの高額契約ランキングが話題に。NHLでは若手の初ゴールや負傷者発生、格闘技では井上尚弥の5階級挑戦など多岐にわたる競技で熱戦が繰り広げられた。",
+        "key_players": "ボクシングの井上尚弥がキャリア最終章となる5階級制覇へ意欲を見せ、NHLではShakir Mukhamadullinの負傷離脱やRieger Lorenzの初ゴールが記録された。またゴルフでは松山英樹が今季を振り返り来季の複数回勝利を誓った。",
+        "outlook": "レアル・マドリードの連勝街道やNHLの激しい順位争い、さらに井上尚弥の次なる挑戦に向けた動向など、新年も各競技のトップアスリートたちのパフォーマンスと今後の展開から目が離せない。"
+      },
+      "news": [
+        {
+          "title": "レクサム vs ボルトン : 第25節 (伊藤敦樹) をライブ 中継 | DAZN JP",
+          "source": "DAZN",
+          "pub_date": "01/02 00:00",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSGtWZUpqQWN2UkQ2NEVEZFViV2xSbllSUFRFdkVrRHpMeEgyZWJGRzdiWU9pYkZnQzJYSlhHeWYyNG5hSWVYd1kzdGpXZlRsTFg0VXBaZmZlSXVBMGFnYnpTaU1tdUl5em5SbkMtQnVtWWZmbVJJRGNHMzZOdW9IYUNjTFdZenViaWk2Tw?oc=5",
+          "sub_tag": "🌏 地域熱狂：オージーボール(豪州)",
+          "sub_type": "unique",
+          "headline": "レクサム対ボルトン第25節をDAZNで中継",
+          "points": [
+            "レクサム対ボルトンの第25節（伊藤敦樹関連）がDAZN JPにてライブ中継されることが配信情報で案内されている。",
+            "第25節というシーズンの重要な節目の対戦であり、スポーツ配信サービスを通じてリアルタイムで試合を視聴できる。",
+            "なお本枠の豪州国技AFLは巨大楕円球場で空中戦とタックルを繰り広げる豪州観客動員数No.1の熱狂競技である。"
+          ],
+          "takeaway": "第25節の一戦をライブ配信で見届けつつ、豪州最大の人気を誇るオージーボールの迫力ある空中戦にも注目したい。",
+          "is_new": true
+        },
+        {
+          "title": "Edmonton OilersのShakir Mukhamadullinが負傷者リスト入り、Josh Norrisは「少なくとも1カ月」欠場へ",
+          "source": "懂球帝",
+          "pub_date": "01/01 17:19",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1XzRrZzV6QUpZazh5bVlTY1JUdHltRnpyWlY2TVNIclljMC1vLUFUUFY2Zm43ODd2dWpRQm92QVdOSjNCOGxodHQ2SFMzWnc?oc=5",
+          "sub_tag": "🏒 NHL・氷上ホッケー",
+          "sub_type": "frontier",
+          "headline": "NHLで負傷者リスト入りと長期欠場が判明",
+          "points": [
+            "エドモントン・オイラーズのシャキル・ムハマドゥリンが負傷者リストに入り、ジョシュ・ノリスは最低1カ月の欠場となる。",
+            "北米プロアイスホッケー最高峰NHLの長いレギュラーシーズンにおいて、複数選手の離脱はチームの戦力編成に影響する。",
+            "NHLは北米4大スポーツの一つで、高速で飛び交うパックと激しいボディチェックが魅力の氷上の格闘技だ。"
+          ],
+          "takeaway": "負傷による長期離脱という逆境をチームがどう乗り切るか、激しい攻防が続く氷上ホッケーの選手起用から目が離せない。",
+          "is_new": true
+        },
+        {
+          "title": "33歳・井上尚弥の5階級挑戦は“越えてはならない一線”か？ 王者キャリントンとの12センチの壁に向かうシナリオは「打たせないで打つ」【現地発】（CoCoKARAnext）",
+          "source": "Yahoo!ニュース",
+          "pub_date": "01/01 16:00",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MdUFKRlNXRVRkRHNmRlh1UFR2VERIR0FTU0hjZDVHcXhLa2E4YTRlbDVrb0VNTlQ0UENSNmhnTkk4MnBHSkRibjQ0Wjh1cmdUUmNQQ29QWi1ueHBIMm1GX0JPTWtYVUltcVZvMWQ5YVVoY1lib2V1WnB0OURFZm8?oc=5",
+          "sub_tag": "🥊🥋 UFC・世界格闘技",
+          "sub_type": "frontier",
+          "headline": "33歳・井上尚弥の5階級挑戦と攻略シナリオ",
+          "points": [
+            "33歳となる井上尚弥の5階級挑戦は“越えてはならない一線”なのか、王者キャリントンとの12センチ差に迫る報道。",
+            "体格差という大きな壁に対し、現地発の記事では「打たせないで打つ」という攻略のシナリオが取り上げられている。",
+            "世界の格闘技シーンが注目する複数階級制覇への挑戦であり、階級を上げるごとに増す体格差を技術でどう埋めるかが焦点。"
+          ],
+          "takeaway": "12センチの体格差という壁に対し、トップ選手が見せる「打たせないで打つ」高度な技術戦の行方に注目が集まる。",
+          "is_new": true
+        },
+        {
+          "title": "テネシーLB Amare Campbellが2027年NFLドラフトへ、Zenitz氏が報道",
+          "source": "懂球帝",
+          "pub_date": "01/02 08:32",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UckowdjAtcEd6elRST3lPalBxRTg5LWdURURYNkp0a0NwM3dEVHV3RkU1MlpLYzU4RFB5SUhLUE92RzI3M093SkwzS241MVU?oc=5",
+          "sub_tag": "🏈 NFL・米アメフト",
+          "sub_type": "frontier",
+          "headline": "テネシーLBキャンベルが2027年ドラフトへ",
+          "points": [
+            "テネシーのラインバッカー（LB）、アマレ・キャンベルが2027年のNFLドラフトに向かうとゼニッツ氏が報じた。",
+            "NFLは全米で圧倒的人気を誇るプロアメフトリーグであり、将来の戦力を占うドラフト動向は早くも大きな注目を集める。",
+            "LBは守備の要として相手攻撃を止める重要ポジションで、NFLの緻密な頭脳戦と激しい肉弾戦を支える花形の一つである。"
+          ],
+          "takeaway": "全米最大の熱狂を生むNFLの未来を担う有望株の動向であり、守備の要LBとしての今後の成長と評価に期待したい。",
+          "is_new": true
+        },
+        {
+          "title": "レアル・マドリード-ラ・ラグーナ・テネリフェ: リーダーがリーガで15連勝で新年をスタートを目指す - Real Madrid CF",
+          "source": "Real Madrid CF | Web Oficial",
+          "pub_date": "01/02 09:00",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMmRCcWtLS2xkV25RdzFuZlRGa0JJUmkwN2lTb2hiTmZHa2F2QzJtUDNQM2xMOWlUVkxuSmdlNndZVExxbXp2OVhUWlROU2dSSHZPMHFLWW1mNG5KSkJPLV90aVBxa2JCcVVFRDZ6NjcxRkw0TUJyNFkxSGQtSWxNbjlGX3RNUWlJYnNIY1I4V1BqRG83RjM1YVVXcm4xb09GZXNHN1Fid1k2aHFuTUxlbDlUUUR5d3pjN1pUMHlvazRZeDdFYXBNSVY3aXBhckdSRWIxRFJJMkJZS1dNNmxyWklCRkdMcWFEcWQxUVEzTGdIZ3JCLXVR?oc=5",
+          "sub_tag": "⚽ 欧州サッカー",
+          "sub_type": "normal",
+          "headline": "首位レアルがリーガ15連勝で新年発進を狙う",
+          "points": [
+            "レアル・マドリードがラ・ラグーナ・テネリフェと対戦し、リーガでの15連勝をかけて新年のスタートを目指す。",
+            "公式情報によれば首位の座に立つレアル・マドリードにとって、新年の初戦から連勝記録をさらに伸ばす重要な一戦となる。",
+            "名門クラブが圧倒的な強さで首位を快走しており、年をまたいだ連勝記録がどこまで続くかに大きな関心が寄せられている。"
+          ],
+          "takeaway": "新年最初の戦いでリーガ15連勝達成なるか、首位を走る名門レアル・マドリードの勝負強さと試合運びに注目だ。",
+          "is_new": true
+        },
+        {
+          "title": "日本人選手は何位？ MLB、今オフの高額契約ランキング第7位 わずか1年で契約“破棄”…新契約は総額約53億円増",
+          "source": "ベースボールチャンネル",
+          "pub_date": "01/02 06:30",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RWmk0OXg0eFRJQnFWOFhrc3pEZ2hVRGR5YjlTWWxLVUFkQjVOLVBvX0pGRktkQXNfQ0lXeHN5TUstRjJ2U2Y5S2Vwbks2MHdRNGxqVg?oc=5",
+          "sub_tag": "⚾ MLB・米野球",
+          "sub_type": "normal",
+          "headline": "MLBオフ高額契約7位は53億円増の新契約",
+          "points": [
+            "MLB今オフの高額契約ランキング第7位に関する記事で、日本人選手の順位や注目契約の内訳が取り上げられている。",
+            "第7位となった選手はわずか1年で契約を“破棄”しており、新たに結んだ契約は総額約53億円増の大型条件となった。",
+            "選手が自ら契約を見直して市場で再評価を勝ち取るMLB特有の契約システムが、今オフの高額マネーゲームを象徴している。"
+          ],
+          "takeaway": "契約破棄から約53億円増を勝ち取った選手の顔ぶれと、日本人選手のランキング順位というストーブリーグの核心が見どころ。",
+          "is_new": true
+        }
+      ]
+    }
+  }
+}

@@ -1,7 +1,13 @@
 {
-  "latest_date": "2027-01-01",
-  "total_days": 100,
+  "latest_date": "2027-01-02",
+  "total_days": 101,
   "dates": [
+    {
+      "date": "2027-01-02",
+      "updated_at": "01月02日 09:53",
+      "label": "1/2",
+      "summary_title": "工藤新監督が始動、中日の組織改革と変革に迫る"
+    },
     {
       "date": "2027-01-01",
       "updated_at": "01月01日 09:47",
